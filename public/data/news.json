@@ -1,48 +1,116 @@
 {
-  "generated_at": "2026-11-28T21:44:53.550736+09:00",
-  "generated_at_formatted": "2026/11/28 21:44",
-  "target_date": "2026-11-28",
-  "yesterday_date": "2026-11-27",
-  "total_articles": 137,
-  "today_articles_count": 62,
+  "generated_at": "2026-11-29T05:46:26.397922+09:00",
+  "generated_at_formatted": "2026/11/29 05:46",
+  "target_date": "2026-11-29",
+  "yesterday_date": "2026-11-28",
+  "total_articles": 81,
+  "today_articles_count": 0,
   "genres": [
     {
       "id": "all",
       "name": "すべて",
-      "count": 137
+      "count": 81
     },
     {
       "id": "tech",
       "name": "テクノロジー・AI",
-      "count": 65
+      "count": 41
     },
     {
       "id": "mobile",
       "name": "モバイル・通信",
-      "count": 27
+      "count": 19
     },
     {
       "id": "camera",
       "name": "カメラ・写真",
-      "count": 20
+      "count": 9
     },
     {
       "id": "music",
       "name": "音楽・DJ",
-      "count": 14
+      "count": 12
     },
     {
       "id": "car",
       "name": "自動車・モビリティ",
-      "count": 6
+      "count": 0
     },
     {
       "id": "appliance",
       "name": "家電・ライフ",
-      "count": 5
+      "count": 0
     }
   ],
   "articles": [
+    {
+      "id": "80d69fda9511",
+      "title": "頭に乗せるの、もう卒業。磁力でどこでも“メガネ置き場”が作れる999円グッズ",
+      "url": "https://www.gizmodo.jp/article/2611-yibooom-magnetic-glasses-holder/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/07/05/b4c335a8-18d7-4679-9251-1ce5fc820e66/original.png?w=1200",
+      "summary": "YIBOOOM「メガネホルダー」は、強力なネオジム磁石で服の好きな場所にメガネを固定できる便利グッズ。前かがみでも落下を気にせずメガネを掛けておけます。",
+      "summary_bullets": [
+        "YIBOOOM「メガネホルダー」は、強力なネオジム磁石で服の好きな場所にメガネを固定できる便利グッズ。前かがみでも落下を気にせずメガネを掛けておけます。"
+      ],
+      "published_at": "2026-11-28T23:00:00+09:00",
+      "published_date": "2026-11-28",
+      "published_time": "23:00",
+      "is_today": false
+    },
+    {
+      "id": "1f87c8468980",
+      "title": "ゴムバンド並みに軽く、布のようになめらか。Apple Watch「チタニウムミラネーゼループ」は最高の純正バンドです",
+      "url": "https://www.gizmodo.jp/article/2611-apple-watch-ultra-titanium-milanese-loop/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/11/12/53ae69d5-15f9-4470-9cc4-a27fb2847a3f/original.jpg?w=1200",
+      "summary": "Apple Watch Ultra 4へ乗り換えた筆者が購入した、税込3万3,800円の純正バンド「チタニウムミラネーゼループ」の使用感。Sサイズの重さ30gという軽さと通気性の高さに加え、細かなサイズ調整ができる実用性をレビューする。",
+      "summary_bullets": [
+        "Apple Watch Ultra 4へ乗り換えた筆者が購入した、税込3万3,800円の純正バンド「チタニウムミラネーゼループ」の使用感。Sサイズの重さ30gという軽さと通気性の高さに加え、細かなサイズ調整ができる実用性をレビューする。"
+      ],
+      "published_at": "2026-11-28T22:30:00+09:00",
+      "published_date": "2026-11-28",
+      "published_time": "22:30",
+      "is_today": false
+    },
+    {
+      "id": "6738e6519f00",
+      "title": "充電ストレスを軽減。ケーブルを「マグネット化」する手があった",
+      "url": "https://www.gizmodo.jp/article/306452-2611-amazon-cio-magnethenkanadaptor/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/gizmodo/dist/images/2025/07/23/1.jpg?w=1200",
+      "summary": "CIOの変換アダプタで、USB-Cケーブルをマグネット式に。L字設計で抜き差しやすく、スマホやPC周りもスッキリ整えたい人にピッタリ。",
+      "summary_bullets": [
+        "CIOの変換アダプタで、USB-Cケーブルをマグネット式に。L字設計で抜き差しやすく、スマホやPC周りもスッキリ整えたい人にピッタリ。"
+      ],
+      "published_at": "2026-11-28T22:15:00+09:00",
+      "published_date": "2026-11-28",
+      "published_time": "22:15",
+      "is_today": false
+    },
+    {
+      "id": "b573e8522201",
+      "title": "【動画追加】「Nape Pro」はDJもできます。DJ機材専門店・OTAIRECORDに売り込んできた【設定ファイル公開】",
+      "url": "https://www.gizmodo.jp/article/nape-pro-se-dj/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/11/28/23c04181-aecf-4a55-bf59-2192bcada13c/original.png?w=1200",
+      "summary": "「Nape Pro」をDJ機材専門店ORAIRECORDに持ち込み、DJコントローラーとしてプレイを実演。はたして、ORAIRECORD ようすけさんの反応は？",
+      "summary_bullets": [
+        "「Nape Pro」をDJ機材専門店ORAIRECORDに持ち込み、DJコントローラーとしてプレイを実演。はたして、ORAIRECORD ようすけさんの反応は？"
+      ],
+      "published_at": "2026-11-28T22:00:00+09:00",
+      "published_date": "2026-11-28",
+      "published_time": "22:00",
+      "is_today": false
+    },
     {
       "id": "a025584b61d9",
       "title": "トランプ氏の投稿を「数ミリ秒はやく読む権利」が売れているらしい。月額最大1600万円",
@@ -58,7 +126,7 @@
       "published_at": "2026-11-28T21:00:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "21:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "0a3d59057b06",
@@ -75,7 +143,7 @@
       "published_at": "2026-11-28T20:30:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "20:30",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "a481049b505c",
@@ -92,7 +160,7 @@
       "published_at": "2026-11-28T20:00:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "20:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "2d00ee67e6dd",
@@ -109,7 +177,7 @@
       "published_at": "2026-11-28T20:00:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "20:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "09b23afe826a",
@@ -126,7 +194,7 @@
       "published_at": "2026-11-28T19:30:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "19:30",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "ed8279de877d",
@@ -143,7 +211,7 @@
       "published_at": "2026-11-28T19:15:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "19:15",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "de80341ab300",
@@ -160,7 +228,7 @@
       "published_at": "2026-11-28T19:00:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "19:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "020d319275de",
@@ -177,7 +245,7 @@
       "published_at": "2026-11-28T19:00:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "19:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "c08547c1ce31",
@@ -194,7 +262,7 @@
       "published_at": "2026-11-28T18:30:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "18:30",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "7bb0e6bd92de",
@@ -211,7 +279,7 @@
       "published_at": "2026-11-28T18:00:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "18:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "a3ab2a7e3972",
@@ -228,7 +296,7 @@
       "published_at": "2026-11-28T17:35:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "17:35",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "a80cdc8c9bc7",
@@ -245,7 +313,7 @@
       "published_at": "2026-11-28T17:00:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "17:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "be935e9a4d06",
@@ -262,7 +330,7 @@
       "published_at": "2026-11-28T16:35:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "16:35",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "e6df074e643a",
@@ -279,7 +347,7 @@
       "published_at": "2026-11-28T16:21:02+09:00",
       "published_date": "2026-11-28",
       "published_time": "16:21",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "961228a7993f",
@@ -296,7 +364,7 @@
       "published_at": "2026-11-28T16:14:02+09:00",
       "published_date": "2026-11-28",
       "published_time": "16:14",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "363c31ad54d6",
@@ -313,7 +381,7 @@
       "published_at": "2026-11-28T16:00:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "16:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "5651eaa519ac",
@@ -330,7 +398,7 @@
       "published_at": "2026-11-28T15:00:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "15:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "4498f49fc6a4",
@@ -347,7 +415,7 @@
       "published_at": "2026-11-28T15:00:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "15:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "d9a88923b3d5",
@@ -364,7 +432,7 @@
       "published_at": "2026-11-28T14:35:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "14:35",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "09f2eafbbc70",
@@ -381,7 +449,7 @@
       "published_at": "2026-11-28T14:31:49+09:00",
       "published_date": "2026-11-28",
       "published_time": "14:31",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "f3b80fde0757",
@@ -398,7 +466,7 @@
       "published_at": "2026-11-28T14:18:13+09:00",
       "published_date": "2026-11-28",
       "published_time": "14:18",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "c237d6b9dcb9",
@@ -415,7 +483,7 @@
       "published_at": "2026-11-28T14:16:04+09:00",
       "published_date": "2026-11-28",
       "published_time": "14:16",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "dba2c23715ba",
@@ -432,7 +500,7 @@
       "published_at": "2026-11-28T14:00:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "14:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "881c1322baad",
@@ -449,7 +517,7 @@
       "published_at": "2026-11-28T13:31:52+09:00",
       "published_date": "2026-11-28",
       "published_time": "13:31",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "77b401b36782",
@@ -466,7 +534,7 @@
       "published_at": "2026-11-28T13:16:56+09:00",
       "published_date": "2026-11-28",
       "published_time": "13:16",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "accb911f399a",
@@ -483,7 +551,7 @@
       "published_at": "2026-11-28T13:01:55+09:00",
       "published_date": "2026-11-28",
       "published_time": "13:01",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "500e3af0a320",
@@ -500,7 +568,7 @@
       "published_at": "2026-11-28T13:00:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "13:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "bd3b43415539",
@@ -517,7 +585,7 @@
       "published_at": "2026-11-28T12:46:22+09:00",
       "published_date": "2026-11-28",
       "published_time": "12:46",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "5a20adb6d7d0",
@@ -534,7 +602,7 @@
       "published_at": "2026-11-28T12:31:37+09:00",
       "published_date": "2026-11-28",
       "published_time": "12:31",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "1cf73e4e6a24",
@@ -551,7 +619,7 @@
       "published_at": "2026-11-28T12:30:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "12:30",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "142139d2d2a9",
@@ -568,7 +636,7 @@
       "published_at": "2026-11-28T12:21:26+09:00",
       "published_date": "2026-11-28",
       "published_time": "12:21",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "9a0b76f37085",
@@ -585,7 +653,7 @@
       "published_at": "2026-11-28T12:05:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "12:05",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "c4a29154402b",
@@ -602,41 +670,7 @@
       "published_at": "2026-11-28T12:00:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "12:00",
-      "is_today": true
-    },
-    {
-      "id": "f03f7263ecd8",
-      "title": "【あと3日】「Nape Pro SE」にまつわるコンテンツ、まとめました。",
-      "url": "https://www.gizmodo.jp/article/2611-nape-pro-se-three-days-left/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/11/26/3aa0f6ca-b11c-4c3a-ae5d-bfaa6191121a/original.jpg?w=1200",
-      "summary": "CoSTORYで販売中のKeychron「Nape Pro SE」に関わるコンテンツをまとめました。受付期間はあと3日！",
-      "summary_bullets": [
-        "CoSTORYで販売中のKeychron「Nape Pro SE」に関わるコンテンツをまとめました。受付期間はあと3日！"
-      ],
-      "published_at": "2026-11-28T12:00:00+09:00",
-      "published_date": "2026-11-28",
-      "published_time": "12:00",
-      "is_today": true
-    },
-    {
-      "id": "ce36c94d8447",
-      "title": "世界初のナトリウムイオン搭載モバイルバッテリー。冷凍庫で凍らせてみました",
-      "url": "https://www.gizmodo.jp/article/2611-sodium-ion-mobile-battery/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/gizmodo/dist/images/2025/12/13/251213_ELECOM_01.jpg?w=1200",
-      "summary": "エレコムの世界初ナトリウムイオン搭載モバイルバッテリーをレビュー。冷凍庫での耐寒実験や、従来品とのサイズ・寿命の比較から見えた実力を解説します。",
-      "summary_bullets": [
-        "エレコムの世界初ナトリウムイオン搭載モバイルバッテリーをレビュー。冷凍庫での耐寒実験や、従来品とのサイズ・寿命の比較から見えた実力を解説します。"
-      ],
-      "published_at": "2026-11-28T11:35:00+09:00",
-      "published_date": "2026-11-28",
-      "published_time": "11:35",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "d8cf1f214c10",
@@ -653,7 +687,7 @@
       "published_at": "2026-11-28T11:33:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "11:33",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "26c4fa5a62e6",
@@ -670,7 +704,7 @@
       "published_at": "2026-11-28T11:18:14+09:00",
       "published_date": "2026-11-28",
       "published_time": "11:18",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "407a4724f1ff",
@@ -687,41 +721,7 @@
       "published_at": "2026-11-28T11:00:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "11:00",
-      "is_today": true
-    },
-    {
-      "id": "bf9c5ee646ce",
-      "title": "MSIのモニタが27インチ4K＆USB-C（98W）で2万4800円。これはコスパの暴力",
-      "url": "https://www.gizmodo.jp/article/2611-msi-27-inch-4k-monitor-deal/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/11/27/5ad7fd1f-647c-484b-8fdc-fd02e272ed75/original.jpg?w=1200",
-      "summary": "MSIの27インチ4KモニタがAmazonで2万4800円にて販売中。IPSパネルを採用し、最大98WのUSB-C充電でこの値段はもはや暴力",
-      "summary_bullets": [
-        "MSIの27インチ4KモニタがAmazonで2万4800円にて販売中。IPSパネルを採用し、最大98WのUSB-C充電でこの値段はもはや暴力"
-      ],
-      "published_at": "2026-11-28T11:00:00+09:00",
-      "published_date": "2026-11-28",
-      "published_time": "11:00",
-      "is_today": true
-    },
-    {
-      "id": "1bf8a23aa9b3",
-      "title": "「知り合いの顔」でだますビデオ詐欺で約640億円の被害。FBIが押収した録画は900本超",
-      "url": "https://www.gizmodo.jp/article/2611-video-conference-scam-deepfake-fbi/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/11/16/a492966c-06ac-4bed-9b71-2cc7c80c2485/original.jpg?w=1200",
-      "summary": "米連邦捜査局が公開した手口により、18カ月間で約640億円の暗号資産が盗まれた。知人の録画映像やAIによる偽動画で信用させ、不正なソフトウェアをインストールさせるビデオ会議詐欺が確認されている。",
-      "summary_bullets": [
-        "米連邦捜査局が公開した手口により、18カ月間で約640億円の暗号資産が盗まれた。知人の録画映像やAIによる偽動画で信用させ、不正なソフトウェアをインストールさせるビデオ会議詐欺が確認されている。"
-      ],
-      "published_at": "2026-11-28T11:00:00+09:00",
-      "published_date": "2026-11-28",
-      "published_time": "11:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "fa5de2cbe868",
@@ -738,7 +738,7 @@
       "published_at": "2026-11-28T10:22:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "10:22",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "955fc7b1fef1",
@@ -755,7 +755,7 @@
       "published_at": "2026-11-28T10:00:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "10:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "f2f291aba5f9",
@@ -772,7 +772,7 @@
       "published_at": "2026-11-28T10:00:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "10:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "a60189433e9b",
@@ -789,7 +789,7 @@
       "published_at": "2026-11-28T09:57:35+09:00",
       "published_date": "2026-11-28",
       "published_time": "09:57",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "bab35044a73d",
@@ -806,7 +806,7 @@
       "published_at": "2026-11-28T09:56:43+09:00",
       "published_date": "2026-11-28",
       "published_time": "09:56",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "9823a6488d8c",
@@ -823,7 +823,7 @@
       "published_at": "2026-11-28T09:31:03+09:00",
       "published_date": "2026-11-28",
       "published_time": "09:31",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "1566d60dfb86",
@@ -840,7 +840,7 @@
       "published_at": "2026-11-28T09:18:07+09:00",
       "published_date": "2026-11-28",
       "published_time": "09:18",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "725a3ede9d32",
@@ -857,7 +857,7 @@
       "published_at": "2026-11-28T09:00:26+09:00",
       "published_date": "2026-11-28",
       "published_time": "09:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "0e5cef58a547",
@@ -874,7 +874,7 @@
       "published_at": "2026-11-28T09:00:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "09:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "380765be9a64",
@@ -891,7 +891,7 @@
       "published_at": "2026-11-28T08:59:03+09:00",
       "published_date": "2026-11-28",
       "published_time": "08:59",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "361a229d56fd",
@@ -908,7 +908,7 @@
       "published_at": "2026-11-28T08:00:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "08:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "d7d089591dbd",
@@ -925,7 +925,7 @@
       "published_at": "2026-11-28T08:00:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "08:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "6dd97a97bbf7",
@@ -942,7 +942,7 @@
       "published_at": "2026-11-28T08:00:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "08:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "f074f9401303",
@@ -959,7 +959,7 @@
       "published_at": "2026-11-28T07:00:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "07:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "0f0039540770",
@@ -976,7 +976,7 @@
       "published_at": "2026-11-28T06:16:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "06:16",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "7f988041c885",
@@ -993,7 +993,7 @@
       "published_at": "2026-11-28T06:13:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "06:13",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "77da1b2c89da",
@@ -1010,7 +1010,7 @@
       "published_at": "2026-11-28T06:00:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "06:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "268b50b89152",
@@ -1027,7 +1027,7 @@
       "published_at": "2026-11-28T06:00:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "06:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "1a906f205258",
@@ -1044,7 +1044,7 @@
       "published_at": "2026-11-28T06:00:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "06:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "c997d740614b",
@@ -1061,7 +1061,7 @@
       "published_at": "2026-11-28T06:00:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "06:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "bb268623ec62",
@@ -1078,7 +1078,7 @@
       "published_at": "2026-11-28T06:00:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "06:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "8167a9b1e2f8",
@@ -1095,7 +1095,7 @@
       "published_at": "2026-11-28T06:00:00+09:00",
       "published_date": "2026-11-28",
       "published_time": "06:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "a3d008607cb2",
@@ -1418,958 +1418,6 @@
       "published_at": "2026-11-27T17:55:00+09:00",
       "published_date": "2026-11-27",
       "published_time": "17:55",
-      "is_today": false
-    },
-    {
-      "id": "5398d0467367",
-      "title": "【本日みつけたお買い得品】240HzのQD-OLEDが1万8千円引き。ASUS製ゲーミングモニターがセール",
-      "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2160047.html",
-      "media": "PC Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2160/047/001.jpg",
-      "summary": "Amazonのブラックフライデー先行セールにおいて、ASUSのゲーミングモニター「ROG Strix OLED XG27AQDMES-J」が、直近価格から1万8,555円引きの5万4,980円で販売されている。550ポイントも還元される。",
-      "summary_bullets": [
-        "Amazonのブラックフライデー先行セールにおいて、ASUSのゲーミングモニター「ROG Strix OLED XG27AQDMES-J」が、直近価格から1万8,555円引きの5万4,980円で販売されている。550ポイントも還元される。"
-      ],
-      "published_at": "2026-11-27T17:45:35+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "17:45",
-      "is_today": false
-    },
-    {
-      "id": "ec2408ca277d",
-      "title": "キャンペーン：AmazonブラックフライデーでH&Yフィルター製品がセールに　最大19%OFF　可変ND+CPLなど主力製品をラインアップ",
-      "url": "https://dc.watch.impress.co.jp/docs/news/campaign/2160053.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2160/053/01.jpg",
-      "summary": "H&Y Filters JAPANは、開催中の「Amazon ブラックフライデー」に先行セールから参加。同社が取り扱うH&YブランドおよびSMDVブランドの対象製品をセール価格で販売している。",
-      "summary_bullets": [
-        "H&Y Filters JAPANは、開催中の「Amazon ブラックフライデー」に先行セールから参加。同社が取り扱うH&YブランドおよびSMDVブランドの対象製品をセール価格で販売している。"
-      ],
-      "published_at": "2026-11-27T17:42:23+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "17:42",
-      "is_today": false
-    },
-    {
-      "id": "9fa4f90745dd",
-      "title": "Prime Video、12月は嵐やHANAのライブ映像など",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2160050.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/050/main.jpg",
-      "summary": "Amazonは、動画配信サービス「Prime Video（プライム・ビデオ）」で12月に配信する作品を発表した。",
-      "summary_bullets": [
-        "Amazonは、動画配信サービス「Prime Video（プライム・ビデオ）」で12月に配信する作品を発表した。"
-      ],
-      "published_at": "2026-11-27T17:41:09+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "17:41",
-      "is_today": false
-    },
-    {
-      "id": "c6054c62cc55",
-      "title": "高市総理、AI関連企業との意見交換会でフィジカルAIを強力に推進する意向を改めて表明",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2160057.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2160/057/0301.jpg",
-      "summary": "国内のフィジカルAI・ロボティクス関連の企業6社が参加した政府関連の意見交換会「フィジカルAI関連企業との意見交換会」が首相官邸で11月12日に開催された。この中には、現在進行中のマルチモーダル基盤モデルの開発をメインとしたプロジェクト「FRONTia」で開発を担当しているNoetraなどが参加している。",
-      "summary_bullets": [
-        "国内のフィジカルAI・ロボティクス関連の企業6社が参加した政府関連の意見交換会「フィジカルAI関連企業との意見交換会」が首相官邸で11月12日に開催された。この中には、現在進行中のマルチモーダル基盤モデルの開発をメインとしたプロジェクト「FRONTia」で開発を担当しているNoetraなどが参加している。"
-      ],
-      "published_at": "2026-11-27T17:28:34+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "17:28",
-      "is_today": false
-    },
-    {
-      "id": "5a1b58b2fb45",
-      "title": "キャンペーン：対象製品20%OFFの「ワンダード オータムセール 2026」が12月6日（日）まで延長",
-      "url": "https://dc.watch.impress.co.jp/docs/news/campaign/2160058.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2160/058/01.jpg",
-      "summary": "銀一株式会社は、現在開催中の「ワンダード オータムセール 2026」の実施期間を、当初予定していた11月29日（日）から12月6日（日）まで延長すると発表した。",
-      "summary_bullets": [
-        "銀一株式会社は、現在開催中の「ワンダード オータムセール 2026」の実施期間を、当初予定していた11月29日（日）から12月6日（日）まで延長すると発表した。"
-      ],
-      "published_at": "2026-11-27T17:24:57+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "17:24",
-      "is_today": false
-    },
-    {
-      "id": "2e4c79cb7d28",
-      "title": "キャンペーン：焦点工房、「Amazonブラックフライデー」でAF単焦点レンズなどセール中",
-      "url": "https://dc.watch.impress.co.jp/docs/news/campaign/2160040.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2160/040/01.jpg",
-      "summary": "株式会社焦点工房は、「Amazonブラックフライデー」および先行セールに参加し、同社が取り扱う交換レンズやシネマレンズ、マウントアダプター、カメラストラップ、カメラバッグなどを特別価格で販売する。",
-      "summary_bullets": [
-        "株式会社焦点工房は、「Amazonブラックフライデー」および先行セールに参加し、同社が取り扱う交換レンズやシネマレンズ、マウントアダプター、カメラストラップ、カメラバッグなどを特別価格で販売する。"
-      ],
-      "published_at": "2026-11-27T17:18:33+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "17:18",
-      "is_today": false
-    },
-    {
-      "id": "94a70465c98d",
-      "title": "本日のお買い得商品 発表直後の大口径双眼鏡が早くもセールに",
-      "url": "https://dc.watch.impress.co.jp/docs/news/saleitem/2159874.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2159/874/01.jpg",
-      "summary": "ケンコーの双眼鏡「ミラージュEX 7×50」が、Amazonで9%OFFのセールになっている。11月27日（金）現在、参考価格1万2,100円のところ、1万1,000円で購入できる。",
-      "summary_bullets": [
-        "ケンコーの双眼鏡「ミラージュEX 7×50」が、Amazonで9%OFFのセールになっている。11月27日（金）現在、参考価格1万2,100円のところ、1万1,000円で購入できる。"
-      ],
-      "published_at": "2026-11-27T17:00:00+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "17:00",
-      "is_today": false
-    },
-    {
-      "id": "c5f165400f81",
-      "title": "Waves、音を色付けできるアナログ・プリアンプ・プラグイン、「Rogue Pre Focus」をリリース…… キャラクターや特性が異なる6種類の“Amp Module”を搭載",
-      "url": "https://icon.jp/archives/28832",
-      "media": "ICON",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://icon.jp/wp-content/uploads/2026/11/28832.jpg",
-      "summary": "Wavesが新作プラグイン、「Rogue Pre Focus（ローグ・プリ・フォーカス）」をリリース。サウンドに色付けできる“アナログ・プリアンプ・プラグイン”の登場です。 Waves「Rogue Pre Focus」 […]",
-      "summary_bullets": [
-        "Wavesが新作プラグイン、「Rogue Pre Focus（ローグ・プリ・フォーカス）」をリリース。サウンドに色付けできる“アナログ・プリアンプ・プラグイン”の登場です。 Waves「Rogue Pre Focus」 […]"
-      ],
-      "published_at": "2026-11-27T17:00:00+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "17:00",
-      "is_today": false
-    },
-    {
-      "id": "80f445b25db0",
-      "title": "NVIDIAのローカルAI向けPC「RTX Spark コンパクト デスクトップ」発売、ASUSなど3社から",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2160029.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2160/029/00.jpg",
-      "summary": "NVIDIAは11月27日、ローカルAIモデルや常時稼働するAIエージェント向けに設計されたPC「NVIDIA RTX Spark コンパクト デスクトップ」が、ASUS、Dell、MSIから発売されたと発表した。",
-      "summary_bullets": [
-        "NVIDIAは11月27日、ローカルAIモデルや常時稼働するAIエージェント向けに設計されたPC「NVIDIA RTX Spark コンパクト デスクトップ」が、ASUS、Dell、MSIから発売されたと発表した。"
-      ],
-      "published_at": "2026-11-27T16:50:16+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "16:50",
-      "is_today": false
-    },
-    {
-      "id": "8078fd9dfbb7",
-      "title": "NTTドコモビジネスなど、WiGigとMECで自動運転バス実証 ディーゼルバス「エルガ」で大阪シティバスの一部区間を運行",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2160003.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2160/003/0.jpg",
-      "summary": "NTTドコモビジネスは、大阪市高速電気軌道を代表機関とするコンソーシアムの一員として、大阪シティバス25号系統の一部区間で、自動運転バスの通信安定化・路車協調の実証実験を12月17日～2027年1月18日まで実施する。この実証実験では、運転士が乗務する自動運転レベル2で運行し、将来の自動運転レベル4の実現に必要な要素技術を検証する。",
-      "summary_bullets": [
-        "NTTドコモビジネスは、大阪市高速電気軌道を代表機関とするコンソーシアムの一員として、大阪シティバス25号系統の一部区間で、自動運転バスの通信安定化・路車協調の実証実験を12月17日～2027年1月18日まで実施する。この実証実験では、運転士が乗務する自動運転レベル2で運行し、将来の自動運転レベル4の実現に必要な要素技術を検証する。"
-      ],
-      "published_at": "2026-11-27T16:08:36+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "16:08",
-      "is_today": false
-    },
-    {
-      "id": "7f7f3422bf13",
-      "title": "ソフトバンクの「AQUOS sense11」、MNPだと2年24円に【スマホお得情報】",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2611/26/news081.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2611/26/l_asa_sumaotoku_01.jpg",
-      "summary": "ソフトバンクが「AQUOS sense11」を安価に販売。通常9万9360円のところMNPかつ「新トクするサポート＋」を利用して25カ月目に端末を返却すると実質負担額が2年間24円になる。",
-      "summary_bullets": [
-        "ソフトバンクが「AQUOS sense11」を安価に販売。通常9万9360円のところMNPかつ「新トクするサポート＋」を利用して25カ月目に端末を返却すると実質負担額が2年間24円になる。"
-      ],
-      "published_at": "2026-11-27T16:00:00+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "16:00",
-      "is_today": false
-    },
-    {
-      "id": "c2ccd5c40441",
-      "title": "【本日みつけたお買い得品】マウスのRadeon RX 9060 XT搭載ゲーミングPCが約4万円引き",
-      "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2159995.html",
-      "media": "PC Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2159/995/001.jpg",
-      "summary": "Amazonのブラックフライデー先行セールにおいて、マウスコンピューターのゲーミングデスクトップPC「G TUNE DG(DGI5A6XB83SJW116AZ)」が、11月24日時点の価格から4万175円引きの29万7,330円で販売されている。",
-      "summary_bullets": [
-        "Amazonのブラックフライデー先行セールにおいて、マウスコンピューターのゲーミングデスクトップPC「G TUNE DG(DGI5A6XB83SJW116AZ)」が、11月24日時点の価格から4万175円引きの29万7,330円で販売されている。"
-      ],
-      "published_at": "2026-11-27T15:50:19+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "15:50",
-      "is_today": false
-    },
-    {
-      "id": "20b862754ba6",
-      "title": "ノンフライヤーはからあげだけじゃない　夕飯作りラクにしてくれるかも",
-      "url": "https://kaden.watch.impress.co.jp/docs/column/iikoto/2160002.html",
-      "media": "家電 Watch",
-      "genre": "appliance",
-      "genre_name": "家電・ライフ",
-      "thumbnail": "https://kaden.watch.impress.co.jp/img/kdw/list/2160/002/3.JPG",
-      "summary": "ここ1～2年で新製品が続々と登場しているのがノンフライヤー(エアフライヤー)。編集部でも発表会を取材したり、からあげ選手権を開催したりと注目しているカテゴリです。",
-      "summary_bullets": [
-        "ここ1～2年で新製品が続々と登場しているのがノンフライヤー(エアフライヤー)。編集部でも発表会を取材したり、からあげ選手権を開催したりと注目しているカテゴリです。"
-      ],
-      "published_at": "2026-11-27T15:49:52+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "15:49",
-      "is_today": false
-    },
-    {
-      "id": "f0e3fc45344f",
-      "title": "Windows「ベースライン保護」発表。8つの保護を1つの検証可能な状態に",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2159994.html",
-      "media": "PC Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2159/994/1.jpg",
-      "summary": "自分のPCのセキュリティ機能がちゃんと全部有効になっているか、すぐに答えられるだろうか。Microsoftは11月17日(現地時間)、Windowsの基盤セキュリティ保護8項目をひとまとめにし、1つの検証可能なセキュリティ状態として扱う「Windowsベースライン保護」を発表した。現在Windows Insider Programを通じてプレビュー版を提供しており、一般提供は2027年を予定している。",
-      "summary_bullets": [
-        "自分のPCのセキュリティ機能がちゃんと全部有効になっているか、すぐに答えられるだろうか。Microsoftは11月17日(現地時間)、Windowsの基盤セキュリティ保護8項目をひとまとめにし、1つの検証可能なセキュリティ状態として扱う「Windowsベースライン保護」を発表した。現在Windows Insider Programを通じてプレビュー版を..."
-      ],
-      "published_at": "2026-11-27T15:41:19+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "15:41",
-      "is_today": false
-    },
-    {
-      "id": "9fac866f4c7e",
-      "title": "ライカとビリンガム、カメラバッグを共同開発",
-      "url": "https://dc.watch.impress.co.jp/docs/news/2159970.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2159/970/03.jpg",
-      "summary": "ライカカメラジャパン株式会社は11月27日（金）、英国のカメラバッグメーカー・ビリンガム社と共同開発したカメラバッグを発表した。発売は12月の予定。",
-      "summary_bullets": [
-        "ライカカメラジャパン株式会社は11月27日（金）、英国のカメラバッグメーカー・ビリンガム社と共同開発したカメラバッグを発表した。発売は12月の予定。"
-      ],
-      "published_at": "2026-11-27T15:30:00+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "15:30",
-      "is_today": false
-    },
-    {
-      "id": "902b53677d72",
-      "title": "【本日みつけたお買い得品】最大180型対応のプロジェクタが1万3,280円引き。単体でYouTubeも視聴できる",
-      "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2159982.html",
-      "media": "PC Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2159/982/01.jpg",
-      "summary": "Amazonにて、最大180型の表示ができるプロジェクタ「WIMIUS K14」がブラックフライデー先行セールの対象となっており、商品ページのクーポン適用で、直近価格から1万3,280円引きの4万3,520円にて購入できる。",
-      "summary_bullets": [
-        "Amazonにて、最大180型の表示ができるプロジェクタ「WIMIUS K14」がブラックフライデー先行セールの対象となっており、商品ページのクーポン適用で、直近価格から1万3,280円引きの4万3,520円にて購入できる。"
-      ],
-      "published_at": "2026-11-27T15:26:24+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "15:26",
-      "is_today": false
-    },
-    {
-      "id": "e30e1182f88b",
-      "title": "キャンペーン：SDXC UHS-IIなどProGrade Digital製品が最大35%OFF　本日スタートのAmazonブラックフライデー先行セールで　本セールにも参加",
-      "url": "https://dc.watch.impress.co.jp/docs/news/campaign/2159971.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2159/971/01.jpg",
-      "summary": "ProGrade Digital（プログレードデジタル）は、Amazonで11月27日（金）から始まった「ブラックフライデー先行セール」および11月30日（月）からの「ブラックフライデーセール」に参加。メモリーカードやポータブルSSDなど40製品を、通常価格から10～35%OFFで販売している。",
-      "summary_bullets": [
-        "ProGrade Digital（プログレードデジタル）は、Amazonで11月27日（金）から始まった「ブラックフライデー先行セール」および11月30日（月）からの「ブラックフライデーセール」に参加。メモリーカードやポータブルSSDなど40製品を、通常価格から10～35%OFFで販売している。"
-      ],
-      "published_at": "2026-11-27T15:25:21+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "15:25",
-      "is_today": false
-    },
-    {
-      "id": "c90e6e3ae908",
-      "title": "初期iPhoneは「携帯電話としてあり得ない」と思った　ガングロギャルが教えてくれた“技術普及の絶対条件”",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2611/27/news079.html",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2611/27/cover_news079.jpg",
-      "summary": "かつてガジェットオタクだった筆者が、ギャル向けコンテンツ開発を経て「使いやすさ」の重要性に開眼した。iPhoneの登場には驚かされたが、初期は誰もが使う上で課題が多かった。AIの台頭をへた今、モバイルは革新的な技術から生活に不可欠な社会インフラへと進化した。",
-      "summary_bullets": [
-        "かつてガジェットオタクだった筆者が、ギャル向けコンテンツ開発を経て「使いやすさ」の重要性に開眼した。iPhoneの登場には驚かされたが、初期は誰もが使う上で課題が多かった。AIの台頭をへた今、モバイルは革新的な技術から生活に不可欠な社会インフラへと進化した。"
-      ],
-      "published_at": "2026-11-27T15:22:00+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "15:22",
-      "is_today": false
-    },
-    {
-      "id": "23e607434c5e",
-      "title": "auの「AQUOS sense10」がMNP契約や18歳以下の新規契約で負担金47円に",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2159984.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2159/984/main.jpg",
-      "summary": "KDDI、沖縄セルラーは11月26日より「AQUOS sense10（SHG15）」の残価を変更した。",
-      "summary_bullets": [
-        "KDDI、沖縄セルラーは11月26日より「AQUOS sense10（SHG15）」の残価を変更した。"
-      ],
-      "published_at": "2026-11-27T15:18:30+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "15:18",
-      "is_today": false
-    },
-    {
-      "id": "776b123af8e9",
-      "title": "光り輝く装飾で駅舎と列車を彩る「小湊鐵道イルミネーション2026」が開催中",
-      "url": "https://dc.watch.impress.co.jp/docs/news/event/2159898.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2159/898/01.jpg",
-      "summary": "千葉県市原市で「小湊鐵道イルミネーション2026」が12月27日（日）まで開催されている。",
-      "summary_bullets": [
-        "千葉県市原市で「小湊鐵道イルミネーション2026」が12月27日（日）まで開催されている。"
-      ],
-      "published_at": "2026-11-27T15:14:21+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "15:14",
-      "is_today": false
-    },
-    {
-      "id": "2cf4e2fe093b",
-      "title": "なぜ現場の作業員は保護ケースを外してしまうのか　TOUGHBOOK初のCopilot+ PC「FZ-G3」が挑んだ“頑丈／軽量／長時間駆動“の同時実現",
-      "url": "https://www.itmedia.co.jp/pcuser/articles/2611/27/news028.html",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://image.itmedia.co.jp/pcuser/articles/2611/27/cover_news028.jpg",
-      "summary": "パナソニック コネクトが、Copilot+ PCに対応した10.1型タブレット「FZ-G3」を発表した。10月に発売した2in1「FZ-34」と並び、ブランド誕生30周年の節目に、エッジAIと徹底した軽量化、長時間駆動で異常気象下の現場DXを支える。",
-      "summary_bullets": [
-        "パナソニック コネクトが、Copilot+ PCに対応した10.1型タブレット「FZ-G3」を発表した。10月に発売した2in1「FZ-34」と並び、ブランド誕生30周年の節目に、エッジAIと徹底した軽量化、長時間駆動で異常気象下の現場DXを支える。"
-      ],
-      "published_at": "2026-11-27T15:00:00+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "15:00",
-      "is_today": false
-    },
-    {
-      "id": "a83e7b319b73",
-      "title": "【本日みつけたお買い得品】GEEKOMのRyzen搭載ミニPCが8万円切り。ブラックフライデー先行セール",
-      "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2159961.html",
-      "media": "PC Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2159/961/1.jpg",
-      "summary": "GEEKOMは、Amazonでブラックフライデー先行セールを開催している。例として、Ryzen 7 7730U、16GBメモリ、500GB SSDを搭載した「A5」が10%オフの7万9,191円で購入可能。アルミ筐体の採用や3基のM.2スロットの搭載などが特徴だ。",
-      "summary_bullets": [
-        "GEEKOMは、Amazonでブラックフライデー先行セールを開催している。例として、Ryzen 7 7730U、16GBメモリ、500GB SSDを搭載した「A5」が10%オフの7万9,191円で購入可能。アルミ筐体の採用や3基のM.2スロットの搭載などが特徴だ。"
-      ],
-      "published_at": "2026-11-27T14:52:29+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "14:52",
-      "is_today": false
-    },
-    {
-      "id": "14118cfa1b96",
-      "title": "羽田空港でAIコンシェルジュ「miniMORK AI」の実証実験を開始",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2159967.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2159/967/0200.jpg",
-      "summary": "インディ・アソシエイツは、生成AIを活用したAI案内ロボット「miniMORK AI（ミニモークAI）」の販売を開始するとともに、羽田空港第1ターミナルにおいて、AIコンシェルジュの社会実装に向けた実証実験を開始した。",
-      "summary_bullets": [
-        "インディ・アソシエイツは、生成AIを活用したAI案内ロボット「miniMORK AI（ミニモークAI）」の販売を開始するとともに、羽田空港第1ターミナルにおいて、AIコンシェルジュの社会実装に向けた実証実験を開始した。"
-      ],
-      "published_at": "2026-11-27T14:48:24+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "14:48",
-      "is_today": false
-    },
-    {
-      "id": "4ee2a8282ef0",
-      "title": "KDDIら、AIが約11,600枚の画像からクマを識別し対策実証 au Starlink Direct for IoTとドローン活用で遠隔確認",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2159968.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2159/968/0.jpg",
-      "summary": "KDDIとKDDIスマートドローンは10月1日から11月26日まで、北海道上砂川町および南富良野町で、Starlink衛星とIoTデバイスが直接通信する「au Starlink Direct for IoT」に接続したセンサーカメラや、地域常設のドローンポート「Skydio Dock for X10」を活用したクマ対策の実証実験を実施した。",
-      "summary_bullets": [
-        "KDDIとKDDIスマートドローンは10月1日から11月26日まで、北海道上砂川町および南富良野町で、Starlink衛星とIoTデバイスが直接通信する「au Starlink Direct for IoT」に接続したセンサーカメラや、地域常設のドローンポート「Skydio Dock for X10」を活用したクマ対策の実証実験を実施した。"
-      ],
-      "published_at": "2026-11-27T14:46:43+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "14:46",
-      "is_today": false
-    },
-    {
-      "id": "011949f2acab",
-      "title": "【本日みつけたお買い得品】REGZAの34型湾曲ゲーミングモニターが1万4,200円引き",
-      "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2159951.html",
-      "media": "PC Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2159/951/001.jpg",
-      "summary": "Amazonのブラックフライデー先行セールにおいて、REGZAの34型湾曲ゲーミングモニター「RM-34G6SE」が、直近価格から1万4,200円オフの4万1,600円で販売されている。",
-      "summary_bullets": [
-        "Amazonのブラックフライデー先行セールにおいて、REGZAの34型湾曲ゲーミングモニター「RM-34G6SE」が、直近価格から1万4,200円オフの4万1,600円で販売されている。"
-      ],
-      "published_at": "2026-11-27T14:23:18+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "14:23",
-      "is_today": false
-    },
-    {
-      "id": "0cb6000546c5",
-      "title": "通話とSMSだけの「INFOBAR ZERO」は若者に刺さるか？　米国のダムフォンブームが日本で起きない理由",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2611/27/news076.html",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2611/27/cover_news076.jpg",
-      "summary": "通話やSMSなど、機能を大胆に絞ったKDDIの「INFOBAR ZERO」。スマホが当たり前の若者の目には、どのように映るのでしょうか。",
-      "summary_bullets": [
-        "通話やSMSなど、機能を大胆に絞ったKDDIの「INFOBAR ZERO」。スマホが当たり前の若者の目には、どのように映るのでしょうか。"
-      ],
-      "published_at": "2026-11-27T14:15:00+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "14:15",
-      "is_today": false
-    },
-    {
-      "id": "e576457342b8",
-      "title": "マッチョモード付き体組成計　左右部位別の筋量わかる",
-      "url": "https://kaden.watch.impress.co.jp/docs/news/2159841.html",
-      "media": "家電 Watch",
-      "genre": "appliance",
-      "genre_name": "家電・ライフ",
-      "thumbnail": "https://kaden.watch.impress.co.jp/img/kdw/list/2159/841/001.jpg",
-      "summary": "エレコムは、全身と5つの部位の体組成を測定できる体組成計「Wi-Fi通信機能搭載 左右部位別体組成計 HCS-BTWLFS01BK」を、11月下旬に発売する。直販価格は20,980円。",
-      "summary_bullets": [
-        "エレコムは、全身と5つの部位の体組成を測定できる体組成計「Wi-Fi通信機能搭載 左右部位別体組成計 HCS-BTWLFS01BK」を、11月下旬に発売する。直販価格は20,980円。"
-      ],
-      "published_at": "2026-11-27T13:57:41+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "13:57",
-      "is_today": false
-    },
-    {
-      "id": "713ed5d9e927",
-      "title": "衛星通信とドローン活用で圏外エリアでもクマ検知、KDDIが実証成功",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2159910.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2159/910/main.png",
-      "summary": "KDDIとKDDIスマートドローンは、北海道上砂川町および南富良野町で衛星通信やドローンを活用し、地上系の通信網が圏外となる山間部でも、クマの出現を検知して確認する実証実験を実施した。",
-      "summary_bullets": [
-        "KDDIとKDDIスマートドローンは、北海道上砂川町および南富良野町で衛星通信やドローンを活用し、地上系の通信網が圏外となる山間部でも、クマの出現を検知して確認する実証実験を実施した。"
-      ],
-      "published_at": "2026-11-27T13:54:19+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "13:54",
-      "is_today": false
-    },
-    {
-      "id": "ea8d2af11284",
-      "title": "ソフトバンクのAIクラウドOS、日本初のCNCF認証取得",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2159940.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2159/940/0.jpg",
-      "summary": "ソフトバンクは11月27日、AIデータセンター向けソフトウエアスタック「Infrinia（インフリニア） AI Cloud OS」が、Cloud Native Computing Foundation（以下、CNCF）の運営する「Kubernetes Conformance」および「Kubernetes AI Conformance」の二つの認証を取得したと発表した。日本企業の製品で初めてである。",
-      "summary_bullets": [
-        "ソフトバンクは11月27日、AIデータセンター向けソフトウエアスタック「Infrinia（インフリニア） AI Cloud OS」が、Cloud Native Computing Foundation（以下、CNCF）の運営する「Kubernetes Conformance」および「Kubernetes AI Conformance」の二つの認証を取得..."
-      ],
-      "published_at": "2026-11-27T13:53:33+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "13:53",
-      "is_today": false
-    },
-    {
-      "id": "7ddcdb4dd77c",
-      "title": "日産、中国の東風日産が新型PHEVモデル「NX7」発売 最大総航続距離1666kmを実現",
-      "url": "https://car.watch.impress.co.jp/docs/news/2159938.html",
-      "media": "Car Watch",
-      "genre": "car",
-      "genre_name": "自動車・モビリティ",
-      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2159/938/01.jpg",
-      "summary": "日産自動車は11月27日、同社の中国合弁会社である東風日産（東風日産乗用車公司）が新型PHEV（プラグインハイブリッド）モデルのSUV「NX7」を中国市場で発売したと発表した。「NX7」は、EV（電気自動車）セダン「N7」、PHEVセダン「N6」、電動SUV「NX8」に続くNシリーズ第4弾となるモデルで、価格は12万9900元〜14万9900元。",
-      "summary_bullets": [
-        "日産自動車は11月27日、同社の中国合弁会社である東風日産（東風日産乗用車公司）が新型PHEV（プラグインハイブリッド）モデルのSUV「NX7」を中国市場で発売したと発表した。「NX7」は、EV（電気自動車）セダン「N7」、PHEVセダン「N6」、電動SUV「NX8」に続くNシリーズ第4弾となるモデルで、価格は12万9900元〜14万9900元。"
-      ],
-      "published_at": "2026-11-27T13:52:13+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "13:52",
-      "is_today": false
-    },
-    {
-      "id": "eb1bf42dca8e",
-      "title": "KDDIアイレット、自社データでDatabricksを短期検証する新サービス",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2159931.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2159/931/00.jpg",
-      "summary": "KDDIアイレットは11月27日、Databricksの環境導入から、ユーザーのデータを使ったAI/BIダッシュボードとGenie（日本語で質問できるデータ分析機能）の構築までを短期間で行なう「AIDD MVP for Databricks」の提供を開始した。",
-      "summary_bullets": [
-        "KDDIアイレットは11月27日、Databricksの環境導入から、ユーザーのデータを使ったAI/BIダッシュボードとGenie（日本語で質問できるデータ分析機能）の構築までを短期間で行なう「AIDD MVP for Databricks」の提供を開始した。"
-      ],
-      "published_at": "2026-11-27T13:48:19+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "13:48",
-      "is_today": false
-    },
-    {
-      "id": "7a31b84198fe",
-      "title": "CSP、天然木を使用した「木製カメラ収納ボックス」を発売　普段使いのカメラを手の届く場所に、防湿庫とは異なる収納スタイルを提案",
-      "url": "https://dc.watch.impress.co.jp/docs/news/2159917.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2159/917/08.jpg",
-      "summary": "キャプテンスタッグ株式会社は、カメラアクセサリーブランド「CSP（Captain Stag Photo）」から、「CSP 木製カメラ収納ボックス」を発売する。11月20日（金）よりヨドバシ・ドット・コムで先行予約を開始しており、12月4日（金）に販売を開始する。",
-      "summary_bullets": [
-        "キャプテンスタッグ株式会社は、カメラアクセサリーブランド「CSP（Captain Stag Photo）」から、「CSP 木製カメラ収納ボックス」を発売する。11月20日（金）よりヨドバシ・ドット・コムで先行予約を開始しており、12月4日（金）に販売を開始する。"
-      ],
-      "published_at": "2026-11-27T13:21:49+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "13:21",
-      "is_today": false
-    },
-    {
-      "id": "0d1b58d8dabf",
-      "title": "新型「NX」用にレクサスブランド向けスポーツパーツ「F SPORT PARTS」発売",
-      "url": "https://car.watch.impress.co.jp/docs/news/2159915.html",
-      "media": "Car Watch",
-      "genre": "car",
-      "genre_name": "自動車・モビリティ",
-      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2159/915/09.jpg",
-      "summary": "トヨタカスタマイジング＆ディベロップメントは11月26日、レクサス「NX」の一部改良に伴い、レクサスブランド向けスポーツパーツ「F SPORT PARTS」を発売した。全国のレクサス販売店にて11月26日より順次販売される。価格は6万1600円〜74万8000円。",
-      "summary_bullets": [
-        "トヨタカスタマイジング＆ディベロップメントは11月26日、レクサス「NX」の一部改良に伴い、レクサスブランド向けスポーツパーツ「F SPORT PARTS」を発売した。全国のレクサス販売店にて11月26日より順次販売される。価格は6万1600円〜74万8000円。"
-      ],
-      "published_at": "2026-11-27T13:19:52+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "13:19",
-      "is_today": false
-    },
-    {
-      "id": "7db2500ba56a",
-      "title": "キャンペーン：OWC、メモリーカードなど30アイテムを最大26%OFFに　「Amazonブラックフライデー」セールに参加中",
-      "url": "https://dc.watch.impress.co.jp/docs/news/campaign/2159895.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2159/895/01.jpg",
-      "summary": "Other World Computing（OWC）は、11月27日（金）にAmazonでスタートした「Amazonブラックフライデー先行セール」およびその後の本セールに参加。メモリーカード、カードリーダー、ドッキングステーションなど対象アイテムを通常価格から10〜26%OFFで販売している。",
-      "summary_bullets": [
-        "Other World Computing（OWC）は、11月27日（金）にAmazonでスタートした「Amazonブラックフライデー先行セール」およびその後の本セールに参加。メモリーカード、カードリーダー、ドッキングステーションなど対象アイテムを通常価格から10〜26%OFFで販売している。"
-      ],
-      "published_at": "2026-11-27T13:17:48+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "13:17",
-      "is_today": false
-    },
-    {
-      "id": "d20b17f337ee",
-      "title": "Android版「東京消防庁公式アプリ」に脆弱性、アップデートを呼びかけ",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2159885.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2159/885/01.png",
-      "summary": "東京消防庁公式アプリのAndroid版に脆弱性が見つかった。悪用された場合、アプリ内の重要な情報が外部に盗み取られる可能性がある。対象となるのは、Android版「東京消防庁公式アプリ」のバージョン1.3.12およびそれ以前。",
-      "summary_bullets": [
-        "東京消防庁公式アプリのAndroid版に脆弱性が見つかった。悪用された場合、アプリ内の重要な情報が外部に盗み取られる可能性がある。対象となるのは、Android版「東京消防庁公式アプリ」のバージョン1.3.12およびそれ以前。"
-      ],
-      "published_at": "2026-11-27T12:54:38+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "12:54",
-      "is_today": false
-    },
-    {
-      "id": "a5a87955a9e2",
-      "title": "「iFLYTEK ブラックフライデーセール」で全10製品が最大37%OFF Amazon.co.jp、全国家電量販店、公式オンラインストアで販売",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2159883.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2159/883/0.jpg",
-      "summary": "iFLYTEK JAPAN AI SOLUTIONSは、11月27日～12月9日23時59分まで、「iFLYTEK AINOTE」シリーズ、翻訳機、ボイスレコーダー、Dictionary Pen等、全10製品を対象とした「iFLYTEK ブラックフライデーセール」を開催する。販売チャネルは、公式オンラインストア、Amazon.co.jp、全国家電量販店（ビックカメラ、ヤマダ電機、ヨドバシカメラ等）。",
-      "summary_bullets": [
-        "iFLYTEK JAPAN AI SOLUTIONSは、11月27日～12月9日23時59分まで、「iFLYTEK AINOTE」シリーズ、翻訳機、ボイスレコーダー、Dictionary Pen等、全10製品を対象とした「iFLYTEK ブラックフライデーセール」を開催する。販売チャネルは、公式オンラインストア、Amazon.co.jp、全国家電量販店..."
-      ],
-      "published_at": "2026-11-27T12:41:05+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "12:41",
-      "is_today": false
-    },
-    {
-      "id": "0180a211f5ce",
-      "title": "キャンペーン：ATOMOSのモニターレコーダーがAmazonブラックフライデーで最大20%OFF",
-      "url": "https://dc.watch.impress.co.jp/docs/news/campaign/2159642.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2159/642/01.jpg",
-      "summary": "Nextorage株式会社は、Amazonで開催される「ブラックフライデー」でATOMOS製品の一部をセール価格で販売する。本セールに先立ち、11月27日（金）からの先行セールにも参加する。",
-      "summary_bullets": [
-        "Nextorage株式会社は、Amazonで開催される「ブラックフライデー」でATOMOS製品の一部をセール価格で販売する。本セールに先立ち、11月27日（金）からの先行セールにも参加する。"
-      ],
-      "published_at": "2026-11-27T12:36:29+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "12:36",
-      "is_today": false
-    },
-    {
-      "id": "67f8c1101bd9",
-      "title": "スーパー戦隊コラボ、鮭パイシチュー作れる家電",
-      "url": "https://kaden.watch.impress.co.jp/docs/news/2159559.html",
-      "media": "家電 Watch",
-      "genre": "appliance",
-      "genre_name": "家電・ライフ",
-      "thumbnail": "https://kaden.watch.impress.co.jp/img/kdw/list/2159/559/001.jpg",
-      "summary": "サンコーは、「快盗戦隊ルパンレンジャーVS警察戦隊パトレンジャー」とコラボした自家製シャケパイメーカー「飢えたシャケのように Une faim de Saumon Tourte」を、数量限定で11月25日に発売した。価格は7,480円。",
-      "summary_bullets": [
-        "サンコーは、「快盗戦隊ルパンレンジャーVS警察戦隊パトレンジャー」とコラボした自家製シャケパイメーカー「飢えたシャケのように Une faim de Saumon Tourte」を、数量限定で11月25日に発売した。価格は7,480円。"
-      ],
-      "published_at": "2026-11-27T12:29:40+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "12:29",
-      "is_today": false
-    },
-    {
-      "id": "c2cc0d9f78b9",
-      "title": "組み立て・校正済みの二足歩行ロボット「DRADUCK」予約開始",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2159872.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2159/872/00.jpg",
-      "summary": "開成は11月27日、ロボット開発者向けオンラインショップ「ドラゴンロボットラボ」にて、二足歩行ロボット「DRADUCK カメラ・マイク・スピーカー・ToF 搭載モデル」の予約受付を開始したことを発表した。価格は154,000円。注文から約20日で発送される。",
-      "summary_bullets": [
-        "開成は11月27日、ロボット開発者向けオンラインショップ「ドラゴンロボットラボ」にて、二足歩行ロボット「DRADUCK カメラ・マイク・スピーカー・ToF 搭載モデル」の予約受付を開始したことを発表した。価格は154,000円。注文から約20日で発送される。"
-      ],
-      "published_at": "2026-11-27T12:24:58+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "12:24",
-      "is_today": false
-    },
-    {
-      "id": "b1ee6929fd3d",
-      "title": "メルセデス・ベンツ、新型「Sクラス」のPHEVモデル「S 580 e 4MATIC long」追加発売 価格は2330万円",
-      "url": "https://car.watch.impress.co.jp/docs/news/2159877.html",
-      "media": "Car Watch",
-      "genre": "car",
-      "genre_name": "自動車・モビリティ",
-      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2159/877/01.jpg",
-      "summary": "メルセデス・ベンツ日本は11月27日、フラッグシップモデルである新型「Sクラス」にPHEV（プラグインハイブリッド）モデル「S 580 e 4MATIC long」を追加して発売した。価格は2330万円。",
-      "summary_bullets": [
-        "メルセデス・ベンツ日本は11月27日、フラッグシップモデルである新型「Sクラス」にPHEV（プラグインハイブリッド）モデル「S 580 e 4MATIC long」を追加して発売した。価格は2330万円。"
-      ],
-      "published_at": "2026-11-27T12:20:55+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "12:20",
-      "is_today": false
-    },
-    {
-      "id": "575c6e0301fe",
-      "title": "シャオミの「Xiaomi 18 Pro」シリーズが本日27日に発売、学割や下取りキャンペーンも",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2159875.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2159/875/01.jpeg",
-      "summary": "小米技術日本（シャオミ・ジャパン）は、「Xiaomi 18 Pro」シリーズを本日11月27日に発売した。",
-      "summary_bullets": [
-        "小米技術日本（シャオミ・ジャパン）は、「Xiaomi 18 Pro」シリーズを本日11月27日に発売した。"
-      ],
-      "published_at": "2026-11-27T12:17:39+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "12:17",
-      "is_today": false
-    },
-    {
-      "id": "b99171b5df4e",
-      "title": "キャンペーン：DJI、Amazonと公式ストアで「ブラックフライデーセール」を開催　Osmo Pocket 3やOsmo Action 4、DJI Neoなどが特別価格に",
-      "url": "https://dc.watch.impress.co.jp/docs/news/campaign/2159210.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2159/210/01.jpg",
-      "summary": "DJI JAPAN株式会社は11月24日（火）、「Amazonブラックフライデー」および「DJI公式オンラインストア ブラックフライデーセール」を開催すると発表した。セール期間はいずれも11月27日（金）～12月7日（月）。",
-      "summary_bullets": [
-        "DJI JAPAN株式会社は11月24日（火）、「Amazonブラックフライデー」および「DJI公式オンラインストア ブラックフライデーセール」を開催すると発表した。セール期間はいずれも11月27日（金）～12月7日（月）。"
-      ],
-      "published_at": "2026-11-27T12:15:41+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "12:15",
-      "is_today": false
-    },
-    {
-      "id": "ec498d8ce6e7",
-      "title": "セール中の「Echo Dot（第6世代）」は買いか？　Echo Dot MaxやEcho Timeとの違いは？　スマートホームハブ内蔵＆Alexa+対応の進化点を実機検証",
-      "url": "https://www.itmedia.co.jp/pcuser/articles/2611/27/news056.html",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://image.itmedia.co.jp/pcuser/articles/2611/27/cover_news056.jpg",
-      "summary": "Amazonのスマートスピーカー「Echo Dot」に第6世代モデルが登場した。外見は従来とほぼ同じだが、出荷時点で新しい音声アシスタント「Alexa+」を利用でき、スマートホームハブも内蔵する。価格が大きく上がった新モデルは何が変わったのか。実機で確かめた。",
-      "summary_bullets": [
-        "Amazonのスマートスピーカー「Echo Dot」に第6世代モデルが登場した。外見は従来とほぼ同じだが、出荷時点で新しい音声アシスタント「Alexa+」を利用でき、スマートホームハブも内蔵する。価格が大きく上がった新モデルは何が変わったのか。実機で確かめた。"
-      ],
-      "published_at": "2026-11-27T12:10:00+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "12:10",
-      "is_today": false
-    },
-    {
-      "id": "a964c4887d4e",
-      "title": "ニューヨーク州でAIチャットボット搭載おもちゃの販売を5年間禁止 キャシー・ホークル州知事が法案にサイン",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2159855.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2159/855/0100.jpg",
-      "summary": "米国、ニューヨーク州のキャシー・ホークル知事は、AIチャットボット玩具の販売を5年間停止する法案に署名した。",
-      "summary_bullets": [
-        "米国、ニューヨーク州のキャシー・ホークル知事は、AIチャットボット玩具の販売を5年間停止する法案に署名した。"
-      ],
-      "published_at": "2026-11-27T11:41:43+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "11:41",
-      "is_today": false
-    },
-    {
-      "id": "5b631ff4af12",
-      "title": "「Xiaomi 18 Pro／18 Pro Max」投入の狙い　なぜMaxのみFeliCa？　ただの飛び道具ではない背面ディスプレイ",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2611/27/news062.html",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2611/27/cover_news062.jpg",
-      "summary": "Xiaomiは背面ディスプレイを備えたフラグシップ機「Xiaomi 18 Pro」と「Xiaomi 18 Pro Max」を日本に初投入する。日本市場の需要に応えるため上位のPro Maxのみにおサイフケータイを搭載し、ドコモの周波数帯にも準拠させた。Proは基本的にグローバル仕様に準拠しており、提供しやすい形で導入している。",
-      "summary_bullets": [
-        "Xiaomiは背面ディスプレイを備えたフラグシップ機「Xiaomi 18 Pro」と「Xiaomi 18 Pro Max」を日本に初投入する。日本市場の需要に応えるため上位のPro Maxのみにおサイフケータイを搭載し、ドコモの周波数帯にも準拠させた。Proは基本的にグローバル仕様に準拠しており、提供しやすい形で導入している。"
-      ],
-      "published_at": "2026-11-27T11:37:00+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "11:37",
-      "is_today": false
-    },
-    {
-      "id": "48f8d0d6bd1a",
-      "title": "JAIA、輸入電動車の普及促進に向け「未来へ、MOVE！ JAIA モビリティイベント in 東京・神奈川」開催",
-      "url": "https://car.watch.impress.co.jp/docs/news/2159801.html",
-      "media": "Car Watch",
-      "genre": "car",
-      "genre_name": "自動車・モビリティ",
-      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2159/801/015.jpg",
-      "summary": "JAIA（日本自動車輸入組合）は11月26日、東京プリンスホテル（東京都港区）をメイン会場とした「未来へ、MOVE！ JAIA モビリティイベント in 東京・神奈川」を開催した。このイベントでは輸入電動車の同乗試乗会や車両展示、トークセッションが実施された。",
-      "summary_bullets": [
-        "JAIA（日本自動車輸入組合）は11月26日、東京プリンスホテル（東京都港区）をメイン会場とした「未来へ、MOVE！ JAIA モビリティイベント in 東京・神奈川」を開催した。このイベントでは輸入電動車の同乗試乗会や車両展示、トークセッションが実施された。"
-      ],
-      "published_at": "2026-11-27T11:20:17+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "11:20",
-      "is_today": false
-    },
-    {
-      "id": "95de81e62949",
-      "title": "フォルクスワーゲン、「バレンタインストロベリーツーリング」2027年2月14日開催 参加者募集中",
-      "url": "https://car.watch.impress.co.jp/docs/news/2159778.html",
-      "media": "Car Watch",
-      "genre": "car",
-      "genre_name": "自動車・モビリティ",
-      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2159/778/001.jpg",
-      "summary": "フォルクスワーゲン（Audi Volkswagen Retail Japan）は、フォルクスワーゲン車と共に特別なバレンタインを過ごすツーリングイベント「バレンタイン ストロベリー ツーリング（Valentine Strawberry Touring）」を、2027年2月14日（日）に開催する。",
-      "summary_bullets": [
-        "フォルクスワーゲン（Audi Volkswagen Retail Japan）は、フォルクスワーゲン車と共に特別なバレンタインを過ごすツーリングイベント「バレンタイン ストロベリー ツーリング（Valentine Strawberry Touring）」を、2027年2月14日（日）に開催する。"
-      ],
-      "published_at": "2026-11-27T11:15:53+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "11:15",
-      "is_today": false
-    },
-    {
-      "id": "0c8f35f2f24a",
-      "title": "BMW、「X5」フルモデルチェンジ 直6ディーゼルに48Vハイブリッドの組み合わせで価格は1311万円",
-      "url": "https://car.watch.impress.co.jp/docs/news/2159831.html",
-      "media": "Car Watch",
-      "genre": "car",
-      "genre_name": "自動車・モビリティ",
-      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2159/831/006.jpg",
-      "summary": "ビー・エム・ダブリューは11月27日、プレミアムSUV「X5」をフルモデルチェンジして発売した。国内導入モデルは直列6気筒3.0リッターディーゼルに48Vハイブリッドシステムを組み合わせた「X5 40d xDrive M Sport」。右ハンドルの8速AT仕様で価格は1311万円。",
-      "summary_bullets": [
-        "ビー・エム・ダブリューは11月27日、プレミアムSUV「X5」をフルモデルチェンジして発売した。国内導入モデルは直列6気筒3.0リッターディーゼルに48Vハイブリッドシステムを組み合わせた「X5 40d xDrive M Sport」。右ハンドルの8速AT仕様で価格は1311万円。"
-      ],
-      "published_at": "2026-11-27T11:12:44+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "11:12",
-      "is_today": false
-    },
-    {
-      "id": "eda0bbaf0d9c",
-      "title": "ニトリの小さいドライヤー　海外でも使える",
-      "url": "https://kaden.watch.impress.co.jp/docs/news/2159161.html",
-      "media": "家電 Watch",
-      "genre": "appliance",
-      "genre_name": "家電・ライフ",
-      "thumbnail": "https://kaden.watch.impress.co.jp/img/kdw/list/2159/161/00-top.jpg",
-      "summary": "ニトリは、手のひらサイズで重さ約310gながら大風速を実現し、海外でも使用できる「コンパクトサイズヘアケアドライヤー NQ898」を、11月中旬に発売した。価格は7,990円。",
-      "summary_bullets": [
-        "ニトリは、手のひらサイズで重さ約310gながら大風速を実現し、海外でも使用できる「コンパクトサイズヘアケアドライヤー NQ898」を、11月中旬に発売した。価格は7,990円。"
-      ],
-      "published_at": "2026-11-27T11:04:00+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "11:04",
-      "is_today": false
-    },
-    {
-      "id": "64ca8ee8b73c",
-      "title": "楽天モバイルへのauローミングが更新、12月からのエリア公開",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2159826.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2159/826/rktn.jpg",
-      "summary": "KDDIは、楽天モバイル向けのローミングで、12月以降のエリアマップを公開した。",
-      "summary_bullets": [
-        "KDDIは、楽天モバイル向けのローミングで、12月以降のエリアマップを公開した。"
-      ],
-      "published_at": "2026-11-27T11:00:49+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "11:00",
-      "is_today": false
-    },
-    {
-      "id": "63fb0c7096a2",
-      "title": "過酷な猛暑や豪雨でも現場を止めない！　31時間駆動するAI対応タブレット「FZ-G3」",
-      "url": "https://built.itmedia.co.jp/bt/articles/2611/27/news059.html",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://image.itmedia.co.jp/bt/articles/2611/27/l_is20261126panasonic01.jpg",
-      "summary": "パナソニック コネクトは、過酷な現場を支える10.1型堅牢タブレット「タフブック」の新モデル「FZ-G3」を発表した。新製品は過酷化する異常気象や人手不足に対し、IP66の防塵／防滴や高い耐落下性能、最長約31時間の駆動で「現場を止めない」デジタル環境の実現に貢献する。",
-      "summary_bullets": [
-        "パナソニック コネクトは、過酷な現場を支える10.1型堅牢タブレット「タフブック」の新モデル「FZ-G3」を発表した。新製品は過酷化する異常気象や人手不足に対し、IP66の防塵／防滴や高い耐落下性能、最長約31時間の駆動で「現場を止めない」デジタル環境の実現に貢献する。"
-      ],
-      "published_at": "2026-11-27T10:52:00+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "10:52",
-      "is_today": false
-    },
-    {
-      "id": "670a75825ab4",
-      "title": "LINEヤフーと秋田市が連携協定、生成AI活用も推進",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2159809.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2159/809/00.jpg",
-      "summary": "LINEヤフーは11月26日、秋田市の地域課題の解決と地域経済の活性化を目的に、「AX・DXを通じた地域活性化に関する包括連携協定」を締結したと発表した。",
-      "summary_bullets": [
-        "LINEヤフーは11月26日、秋田市の地域課題の解決と地域経済の活性化を目的に、「AX・DXを通じた地域活性化に関する包括連携協定」を締結したと発表した。"
-      ],
-      "published_at": "2026-11-27T10:51:18+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "10:51",
-      "is_today": false
-    },
-    {
-      "id": "15f5b49b5938",
-      "title": "暖炉みたいなセラミックヒーター",
-      "url": "https://kaden.watch.impress.co.jp/docs/news/2159120.html",
-      "media": "家電 Watch",
-      "genre": "appliance",
-      "genre_name": "家電・ライフ",
-      "thumbnail": "https://kaden.watch.impress.co.jp/img/kdw/list/2159/120/top1126.jpg",
-      "summary": "小泉成器は、暖炉のような炎のゆらぎを再現する疑似炎パネルを備えた「セラミックヒーター KPH-1226A/K」を発売した。価格はオープンで、直販価格は19,800円。",
-      "summary_bullets": [
-        "小泉成器は、暖炉のような炎のゆらぎを再現する疑似炎パネルを備えた「セラミックヒーター KPH-1226A/K」を発売した。価格はオープンで、直販価格は19,800円。"
-      ],
-      "published_at": "2026-11-27T10:30:00+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "10:30",
-      "is_today": false
-    },
-    {
-      "id": "3896b119b12e",
-      "title": "日沼諭史の「AI活用入門塾」 日々の定型作業はGeminiの「タスク」機能にお任せ",
-      "url": "https://ai.watch.impress.co.jp/docs/serial/beginner/2159793.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2159/793/0400.jpg",
-      "summary": "今や当たり前の存在になってきたスマホやパソコンで使えるAIツール。まだ本格的に触れたことがない人でも、便利に使いこなすためのヒントをお届けします。",
-      "summary_bullets": [
-        "今や当たり前の存在になってきたスマホやパソコンで使えるAIツール。まだ本格的に触れたことがない人でも、便利に使いこなすためのヒントをお届けします。"
-      ],
-      "published_at": "2026-11-27T10:11:00+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "10:11",
-      "is_today": false
-    },
-    {
-      "id": "f84f97cb5b38",
-      "title": "Xiaomi 18 Pro Maxが超絶ほしいッ!?　IIJmioの“4万円引き＆お得なキャンペーン”で長く賢く使おう!![Sponsored]",
-      "url": "https://k-tai.watch.impress.co.jp/docs/topic/special/2157637.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2157/637/001.jpg",
-      "summary": "皆さんお楽しみの「新型スマートフォンの発表」。今回の新型はどう進化したのか？ 何が便利になるのか？ 驚くような新機能は？ などと期待して新機種の登場に注目していると思う。",
-      "summary_bullets": [
-        "皆さんお楽しみの「新型スマートフォンの発表」。今回の新型はどう進化したのか？ 何が便利になるのか？ 驚くような新機能は？ などと期待して新機種の登場に注目していると思う。"
-      ],
-      "published_at": "2026-11-27T10:00:00+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "10:00",
-      "is_today": false
-    },
-    {
-      "id": "203326ca7c30",
-      "title": "teenage engineering、OP-1 fieldやTX-6といった人気製品を25％OFFで販売する年末プロモをスタート…… OP-XYは107,000円OFF",
-      "url": "https://icon.jp/archives/28824",
-      "media": "ICON",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://icon.jp/wp-content/uploads/2026/11/28824.jpg",
-      "summary": "teenage engineeringが、年末セール『“time to play” year end』プロモーションを開始。人気のOP-XYやfieldシリーズが25％OFFで販売されています。 待望のteenage e […]",
-      "summary_bullets": [
-        "teenage engineeringが、年末セール『“time to play” year end』プロモーションを開始。人気のOP-XYやfieldシリーズが25％OFFで販売されています。 待望のteenage e […]"
-      ],
-      "published_at": "2026-11-27T10:00:00+09:00",
-      "published_date": "2026-11-27",
-      "published_time": "10:00",
       "is_today": false
     }
   ]
