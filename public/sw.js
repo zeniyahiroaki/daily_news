@@ -1,5 +1,5 @@
 // Daily News PWA Service Worker
-const CACHE_NAME = 'daily-news-v7';
+const CACHE_NAME = 'daily-news-v8';
 const STATIC_ASSETS = [
   './',
   './index.html',

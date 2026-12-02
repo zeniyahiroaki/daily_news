@@ -2,8 +2,8 @@ name: Daily News Collector & Deploy
 
 on:
   schedule:
-    # 毎日日本時間 7:00〜22:00（3時間おき: 7, 10, 13, 16, 19, 22時）に自動実行
-    - cron: '0 1,4,7,10,13,22 * * *'
+    # 毎日日本時間 7:27〜23:27（2時間おき）に自動実行 ※00分はGitHubが混雑しスキップされやすいため27分にオフセット
+    - cron: '27 22,0,2,4,6,8,10,12,14 * * *'
   workflow_dispatch: # GitHubの画面から手動実行可能
   push:
     branches:
