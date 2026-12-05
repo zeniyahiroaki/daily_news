@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-05T10:12:26.523173+09:00",
-  "generated_at_formatted": "2026/12/05 10:12",
+  "generated_at": "2026-12-05T20:00:23.245359+09:00",
+  "generated_at_formatted": "2026/12/05 20:00",
   "target_date": "2026-12-05",
   "yesterday_date": "2026-12-04",
-  "total_articles": 165,
-  "today_articles_count": 25,
+  "total_articles": 153,
+  "today_articles_count": 66,
   "genres": [
     {
       "id": "all",
       "name": "すべて",
-      "count": 165
+      "count": 153
     },
     {
       "id": "tech",
       "name": "テクノロジー・AI",
-      "count": 78
+      "count": 74
     },
     {
       "id": "mobile",
       "name": "モバイル・通信",
-      "count": 38
+      "count": 29
     },
     {
       "id": "camera",
@@ -29,86 +29,953 @@
     {
       "id": "music",
       "name": "音楽・DJ",
-      "count": 13
+      "count": 14
     },
     {
       "id": "car",
       "name": "自動車・モビリティ",
-      "count": 10
+      "count": 12
     },
     {
       "id": "appliance",
       "name": "家電・ライフ",
-      "count": 8
+      "count": 6
     }
   ],
   "articles": [
     {
-      "id": "a2698d0d3a0d",
-      "title": "【ブラックフライデーセール】プロフェッショナルなマスタリングを実現する120種類以上の本格的なハードウェア・エミュレーション、Analog Legends「DeLorean 2」が90%OFF！",
-      "url": "https://computermusic.jp/2026/12/analog-legends-delorean-2/",
-      "media": "Computer Music Japan",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://computermusic.jp/wp-content/uploads/2026/12/DeLorean-2-by-Analog-Legends-1.jpg",
-      "summary": "プロフェッショナルなマスタリングを実現する120種類以上の本格的なハードウェア・エミュレーション、Analog Legends「DeLorean 2」が90%OFFとなっています。 Audio Plugin Dealsで... The post 【ブラックフライデーセール】プロフェッショナルなマスタリングを実現する120種類以上の本格的なハードウェア・エミュレーション、Analog Legends「DeLorean 2」が90%OFF！ first appeared on Computer Music Japan .",
-      "summary_bullets": [
-        "プロフェッショナルなマスタリングを実現する120種類以上の本格的なハードウェア・エミュレーション、Analog Legends「DeLorean 2」が90%OFFとなっています。 Audio Plugin Dealsで... The post 【ブラックフライデーセール】プロフェッショナルなマスタリングを実現する120種類以上の本格的なハードウェア・..."
-      ],
-      "published_at": "2026-12-05T10:01:27+09:00",
-      "published_date": "2026-12-05",
-      "published_time": "10:01",
-      "is_today": true
-    },
-    {
-      "id": "b210643aba6e",
-      "title": "こう見えて機能素材。ランニング時のストレスを究極までカバーするウエア",
-      "url": "https://www.gizmodo.jp/article/mountain-martial-arts_running_racing-wear/",
+      "id": "95762b563de4",
+      "title": "GPU72基を積んだAIサーバー、丸ごと宇宙へ打ち上げます。NVIDIAとSpaceXのぶっとび計画",
+      "url": "https://www.gizmodo.jp/article/2612-nvidia-spacex-ai-server-space/",
       "media": "ギズモード・ジャパン",
       "genre": "tech",
       "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/11/18/717348f7-dbe0-4d9f-b3a6-99c9ef64e6b3/original.jpg?w=1200",
-      "summary": "日本発ブランドのマウンテンマーシャルアーツが、レーシング スリーブレス（税込12,100円）とレーシング ラン ショーツ（税込22,000円）を発売した。COOLMAXや東レのDotAirを採用し、通気性や吸水速乾性、大容量ポケットを備える。",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/02/d92c04c2-46d0-497e-a66e-3a351f81e0cf/original.png?w=1200",
+      "summary": "NVIDIAとSpaceXはGPU72基を搭載するAIサーバー「Kyber Galaxy」を衛星に載せて宇宙へ打ち上げる計画を2027年に予定している。宇宙空間での冷却には放熱板を用いた液冷を採用し、山火事などの災害データを地上へ送る前にその場で分析するシステムを見据える。",
       "summary_bullets": [
-        "日本発ブランドのマウンテンマーシャルアーツが、レーシング スリーブレス（税込12,100円）とレーシング ラン ショーツ（税込22,000円）を発売した。COOLMAXや東レのDotAirを採用し、通気性や吸水速乾性、大容量ポケットを備える。"
+        "NVIDIAとSpaceXはGPU72基を搭載するAIサーバー「Kyber Galaxy」を衛星に載せて宇宙へ打ち上げる計画を2027年に予定している。宇宙空間での冷却には放熱板を用いた液冷を採用し、山火事などの災害データを地上へ送る前にその場で分析するシステムを見据える。"
+      ],
+      "published_at": "2026-12-05T19:30:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "19:30",
+      "is_today": true
+    },
+    {
+      "id": "e43c85daee1c",
+      "title": "そのクルマ、閉じ込められたときに脱出できますか？",
+      "url": "https://www.gizmodo.jp/article/2612-amazon-basic-emergency-escape-hammer/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/11/24/1a8e5e7e-2c87-4e7e-be3e-12ff64d3d7c7/original.jpg?w=1200",
+      "summary": "Amazonベーシックの緊急脱出用ハンマーは全長約19cm・重量約136gの2個セット。タングステン製ハンマーとシートベルトカッターを備え、事故や冠水時の脱出に備えられる車載ツール。",
+      "summary_bullets": [
+        "Amazonベーシックの緊急脱出用ハンマーは全長約19cm・重量約136gの2個セット。タングステン製ハンマーとシートベルトカッターを備え、事故や冠水時の脱出に備えられる車載ツール。"
+      ],
+      "published_at": "2026-12-05T19:00:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "19:00",
+      "is_today": true
+    },
+    {
+      "id": "5ec9abbe4915",
+      "title": "Apple Logic Pro 13のテーマを変更できるアプリ、“I See Logic Pro”が公開…… Logic Pro 12のような色調に戻すことも可能",
+      "url": "https://icon.jp/archives/28959",
+      "media": "ICON",
+      "genre": "music",
+      "genre_name": "音楽・DJ",
+      "thumbnail": "https://icon.jp/wp-content/uploads/2026/12/28959.jpg",
+      "summary": "Apple Logic Pro 13のテーマを変更できるアプリ、“I See Logic Pro”が公開されています。 I See Logic Pro 先月リリースされたLogic Proの最新バージョン、Logic P […]",
+      "summary_bullets": [
+        "Apple Logic Pro 13のテーマを変更できるアプリ、“I See Logic Pro”が公開されています。 I See Logic Pro 先月リリースされたLogic Proの最新バージョン、Logic P […]"
+      ],
+      "published_at": "2026-12-05T19:00:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "19:00",
+      "is_today": true
+    },
+    {
+      "id": "6c6df7522b51",
+      "title": "単体の稼働時間はAirPodsの3倍。「Beats Solo Buds」という最高の携帯性が7,981円で手に入る",
+      "url": "https://www.gizmodo.jp/article/2612-beats-solo-buds-review/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/05/a24d588d-ad82-41e9-a76a-fe5d2265f17a/original.jpg?w=1200",
+      "summary": "AmazonのセールでBeats Solo Budsが42％オフの7,981円で販売中。とにかく小さい。それが最大の特長です。",
+      "summary_bullets": [
+        "AmazonのセールでBeats Solo Budsが42％オフの7,981円で販売中。とにかく小さい。それが最大の特長です。"
+      ],
+      "published_at": "2026-12-05T18:30:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "18:30",
+      "is_today": true
+    },
+    {
+      "id": "16411875b275",
+      "title": "HRC、「グランツーリスモ7」公式世界大会「グランツーリスモ ワールドシリーズ」のオフィシャルパートナーに 2027年シーズンから参画",
+      "url": "https://car.watch.impress.co.jp/docs/news/2161800.html",
+      "media": "Car Watch",
+      "genre": "car",
+      "genre_name": "自動車・モビリティ",
+      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2161/800/04.jpg",
+      "summary": "ホンダ・レーシング（HRC）は12月5日、PS5/PS4用ソフトウェア「グランツーリスモ7」の公式世界大会「グランツーリスモ ワールドシリーズ」のオフィシャルパートナーに就任したと発表した。",
+      "summary_bullets": [
+        "ホンダ・レーシング（HRC）は12月5日、PS5/PS4用ソフトウェア「グランツーリスモ7」の公式世界大会「グランツーリスモ ワールドシリーズ」のオフィシャルパートナーに就任したと発表した。"
+      ],
+      "published_at": "2026-12-05T18:00:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "18:00",
+      "is_today": true
+    },
+    {
+      "id": "472e6648fbec",
+      "title": "250円のコスパよ…。わずかレンチン1分で目玉焼きや温泉卵が作れるカインズの調理器具",
+      "url": "https://www.gizmodo.jp/article/cainz_microwave-egg-cooker/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/11/27/8261a6d3-edf5-48a3-8479-5188523418bf/original.jpg?w=1200",
+      "summary": "カインズの目玉焼き＆温泉卵メーカーはレンジで約1分加熱するだけで卵料理が作れる調理器具。フライパンを使わず洗い物も減るため、料理に手軽に卵を添えられる。",
+      "summary_bullets": [
+        "カインズの目玉焼き＆温泉卵メーカーはレンジで約1分加熱するだけで卵料理が作れる調理器具。フライパンを使わず洗い物も減るため、料理に手軽に卵を添えられる。"
+      ],
+      "published_at": "2026-12-05T18:00:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "18:00",
+      "is_today": true
+    },
+    {
+      "id": "d92c2617e34a",
+      "title": "カブアンド株主は退会できない――表記巡り炎上　「誤解を招く表記となっておりました」と運営元",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news040.html",
+      "media": "ITmedia Mobile",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
+      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/05/cover_news040.jpg",
+      "summary": "前澤友作氏が社長を務めるカブ＆ピースが運営する「カブアンド」を巡り、株主のユーザーが退会できないとする画面をXに投稿したことで批判が広がった。同社は12月5日に誤解を招く表記だったと謝罪し、案内文言を修正したと発表した。あわせてサービスの解約と退会の違いや、12月16日に予定する自社による株式の有償買い取り手続きを説明した。",
+      "summary_bullets": [
+        "前澤友作氏が社長を務めるカブ＆ピースが運営する「カブアンド」を巡り、株主のユーザーが退会できないとする画面をXに投稿したことで批判が広がった。同社は12月5日に誤解を招く表記だったと謝罪し、案内文言を修正したと発表した。あわせてサービスの解約と退会の違いや、12月16日に予定する自社による株式の有償買い取り手続きを説明した。"
+      ],
+      "published_at": "2026-12-05T17:20:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "17:20",
+      "is_today": true
+    },
+    {
+      "id": "3214eb866f59",
+      "title": "【12/7まで】オーディオリペア業界標準ソフトウェアのスタンダードバージョン、iZotope「RX 12 Standard」が最大35%OFF！",
+      "url": "https://computermusic.jp/2026/12/rx12-standard/",
+      "media": "Computer Music Japan",
+      "genre": "music",
+      "genre_name": "音楽・DJ",
+      "thumbnail": "https://computermusic.jp/wp-content/uploads/2026/09/rx-12-standard-izotope.jpg",
+      "summary": "オーディオリペア業界標準ソフトウェアのスタンダードバージョン、iZotope「RX 12 Standard」が最大35%OFFとなっています。 多数の製品、バンドル各種がブラックフライデー価格で登場しています。年に一度の... The post 【12/7まで】オーディオリペア業界標準ソフトウェアのスタンダードバージョン、iZotope「RX 12 Standard」が最大35%OFF！ first appeared on Computer Music Japan .",
+      "summary_bullets": [
+        "オーディオリペア業界標準ソフトウェアのスタンダードバージョン、iZotope「RX 12 Standard」が最大35%OFFとなっています。 多数の製品、バンドル各種がブラックフライデー価格で登場しています。年に一度の... The post 【12/7まで】オーディオリペア業界標準ソフトウェアのスタンダードバージョン、iZotope「RX 12 S..."
+      ],
+      "published_at": "2026-12-05T17:00:06+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "17:00",
+      "is_today": true
+    },
+    {
+      "id": "cd43e2bd8a9a",
+      "title": "壊れるタイミングって被る、火星でも。NASAの探査車と探査機が同時にストップ",
+      "url": "https://www.gizmodo.jp/article/nasa-mars-mission-trouble/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/04/f2d4a1b2-f618-4b9a-befb-913539111d93/original.jpg?w=1200",
+      "summary": "米NASAは2026年11月19日、火星探査車パーサヴィアランスと周回機オデッセイで発生した不具合により活動を一時停止したと発表。パーサヴィアランスは通信量制限、オデッセイは姿勢制御用の推進剤残量が課題となっている。",
+      "summary_bullets": [
+        "米NASAは2026年11月19日、火星探査車パーサヴィアランスと周回機オデッセイで発生した不具合により活動を一時停止したと発表。パーサヴィアランスは通信量制限、オデッセイは姿勢制御用の推進剤残量が課題となっている。"
+      ],
+      "published_at": "2026-12-05T17:00:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "17:00",
+      "is_today": true
+    },
+    {
+      "id": "a723691a43fc",
+      "title": "【12/6まで】伝説の「SuperSAW」サウンドを現代の技術で忠実に再現するシンセサイザー、HAHMO DSP「SuperClassic」が37%OFF！",
+      "url": "https://computermusic.jp/2026/12/harmodsp-superclassic/",
+      "media": "Computer Music Japan",
+      "genre": "music",
+      "genre_name": "音楽・DJ",
+      "thumbnail": "https://computermusic.jp/wp-content/uploads/2026/11/gui-v121.jpg",
+      "summary": "伝説の「SuperSAW」サウンドを現代の技術で忠実に再現するシンセサイザー、HAHMO DSP「SuperClassic」が37%OFFとなっています。 SuperClassic SuperClassicは、伝説の「S... The post 【12/6まで】伝説の「SuperSAW」サウンドを現代の技術で忠実に再現するシンセサイザー、HAHMO DSP「SuperClassic」が37%OFF！ first appeared on Computer Music Japan .",
+      "summary_bullets": [
+        "伝説の「SuperSAW」サウンドを現代の技術で忠実に再現するシンセサイザー、HAHMO DSP「SuperClassic」が37%OFFとなっています。 SuperClassic SuperClassicは、伝説の「S... The post 【12/6まで】伝説の「SuperSAW」サウンドを現代の技術で忠実に再現するシンセサイザー、HAHMO D..."
+      ],
+      "published_at": "2026-12-05T16:58:35+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "16:58",
+      "is_today": true
+    },
+    {
+      "id": "ade3aa1ee53e",
+      "title": "楽天証券の情報漏えい、原因は「ステージ環境の脆弱性」と「申請の不備」　補償についても検討へ",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news039.html",
+      "media": "ITmedia Mobile",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
+      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/05/l_st52693_rakusec-01.jpg",
+      "summary": "楽天証券は12月4日、ユーザー情報漏えいに関する経緯と今後の対応について第3報を発表した。検証環境の脆弱性を突かれた不正アクセスにより、試験用に保存していた無加工の本番データの一部が外部へ持ち出された。同社は全サーバの停止や24時間体制の監視を進め、再発防止と被害補償を検討している。",
+      "summary_bullets": [
+        "楽天証券は12月4日、ユーザー情報漏えいに関する経緯と今後の対応について第3報を発表した。検証環境の脆弱性を突かれた不正アクセスにより、試験用に保存していた無加工の本番データの一部が外部へ持ち出された。同社は全サーバの停止や24時間体制の監視を進め、再発防止と被害補償を検討している。"
+      ],
+      "published_at": "2026-12-05T16:56:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "16:56",
+      "is_today": true
+    },
+    {
+      "id": "3570710d6df4",
+      "title": "【12/6まで】Spaces IIとVoices of the Empire(通常合計87,600円相当)プレゼント！永久保存版！迫真のストリングス・ライブラリ、EastWest「HOLLYWOOD STRINGS 2」が77%OFF！",
+      "url": "https://computermusic.jp/2026/12/hollywood-strings-2-2/",
+      "media": "Computer Music Japan",
+      "genre": "music",
+      "genre_name": "音楽・DJ",
+      "thumbnail": "https://computermusic.jp/wp-content/uploads/2025/07/hollywood-strings-2_banner_2-scaled-1.jpg",
+      "summary": "永久保存版！迫真のストリングス・ライブラリ、EastWest「HOLLYWOOD STRINGS 2」が77%OFFとなっています。 さらに、EastWest総帥Doug RogersとNick Phoenixによって制... The post 【12/6まで】Spaces IIとVoices of the Empire(通常合計87,600円相当)プレゼント！永久保存版！迫真のストリングス・ライブラリ、EastWest「HOLLYWOOD STRINGS 2」が77%OFF！ first appeared on Computer Music Japan .",
+      "summary_bullets": [
+        "永久保存版！迫真のストリングス・ライブラリ、EastWest「HOLLYWOOD STRINGS 2」が77%OFFとなっています。 さらに、EastWest総帥Doug RogersとNick Phoenixによって制... The post 【12/6まで】Spaces IIとVoices of the Empire(通常合計87,600円相当)プ..."
+      ],
+      "published_at": "2026-12-05T16:55:43+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "16:55",
+      "is_today": true
+    },
+    {
+      "id": "bacee4d0e813",
+      "title": "【本日の価格バグ】ベルキン20,000mAhバッテリーが2,247円。10,000ｍAhモデルより安いミラクル",
+      "url": "https://www.gizmodo.jp/article/2612-belkin-20000mah-battery-sale/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/05/fb86a7a0-c8a2-4f56-bd71-ba4c51cb4f9e/original.jpg?w=1200",
+      "summary": "Amazonブラックフライデーにて、ベルキンの20,000mAhモバイルバッテリーが2,247円で販売中。容量が半分の10,000mAhモデルより安いんだぜー",
+      "summary_bullets": [
+        "Amazonブラックフライデーにて、ベルキンの20,000mAhモバイルバッテリーが2,247円で販売中。容量が半分の10,000mAhモデルより安いんだぜー"
+      ],
+      "published_at": "2026-12-05T16:30:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "16:30",
+      "is_today": true
+    },
+    {
+      "id": "1a7928ea970a",
+      "title": "冬から始めるランニング、虎の巻",
+      "url": "https://www.gizmodo.jp/article/317298/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/04/33052701-820f-4966-97ea-755cb121837a/original.jpg?w=1200",
+      "summary": "ランニングシーズン真っ只中〜！気温が下がってきてだいぶ走りやすくなりました。（ランニングは少し寒いくらいの方が走りやすいです）いまならAmazonブラックフライデーも開催中なので、お得にグッズを揃えられるいい機会です。ここで紹介したいのは、…",
+      "summary_bullets": [
+        "ランニングシーズン真っ只中〜！気温が下がってきてだいぶ走りやすくなりました。（ランニングは少し寒いくらいの方が走りやすいです）いまならAmazonブラックフライデーも開催中なので、お得にグッズを揃えられるいい機会です。ここで紹介したいのは、…"
+      ],
+      "published_at": "2026-12-05T16:00:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "16:00",
+      "is_today": true
+    },
+    {
+      "id": "3e4682d1d7fe",
+      "title": "Yahoo!関連アプリから外部送信の不具合　最長7年間、不審なメールへの警戒を呼びかけ",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news038.html",
+      "media": "ITmedia Mobile",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
+      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/05/l_st52693_ly-01.jpg",
+      "summary": "LINEヤフーは、Yahoo!関連アプリから外部の広告効果測定サービスへ不要な情報が送信されていたと発表した。設定不備が原因で、Yahoo!メールの件名や各アプリのログイン用トークンなどが対象となった。修正対応は完了しており、二次被害は確認されていない。",
+      "summary_bullets": [
+        "LINEヤフーは、Yahoo!関連アプリから外部の広告効果測定サービスへ不要な情報が送信されていたと発表した。設定不備が原因で、Yahoo!メールの件名や各アプリのログイン用トークンなどが対象となった。修正対応は完了しており、二次被害は確認されていない。"
+      ],
+      "published_at": "2026-12-05T15:25:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "15:25",
+      "is_today": true
+    },
+    {
+      "id": "8a775c9a6b2b",
+      "title": "大人でもお菓子、食べたいよね。編集部の好きなお菓子",
+      "url": "https://www.gizmodo.jp/article/2612-editorial-favorite-snacks/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/05/5456e3c1-96e3-4c05-a13f-83b682303835/original.jpg?w=1200",
+      "summary": "ギズモード編集部員が愛してやまない定番お菓子です。見てやってください！",
+      "summary_bullets": [
+        "ギズモード編集部員が愛してやまない定番お菓子です。見てやってください！"
+      ],
+      "published_at": "2026-12-05T15:15:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "15:15",
+      "is_today": true
+    },
+    {
+      "id": "793989998d84",
+      "title": "忘れられない1台～私の愛したデジタルカメラ～富士フイルム FinePix F31fd",
+      "url": "https://dc.watch.impress.co.jp/docs/reader/memory/2162158.html",
+      "media": "デジカメ Watch",
+      "genre": "camera",
+      "genre_name": "カメラ・写真",
+      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2162/158/01.jpg",
+      "summary": "忘れられない1台～私の愛したデジタルカメラ～富士フイルム FinePix F31fd",
+      "summary_bullets": [
+        "（本文リンク先をご覧ください）"
+      ],
+      "published_at": "2026-12-05T15:00:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "15:00",
+      "is_today": true
+    },
+    {
+      "id": "f95f74fc911b",
+      "title": "大滝詠一、宇多田ヒカル、ウータンクランなどが登場。コクヨのキャンパスノートに",
+      "url": "https://www.gizmodo.jp/article/kokuyo_campus-note_artists_collaboration/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/11/25/03152d40-269c-456e-a151-8ddb1d176962/original.jpg?w=1200",
+      "summary": "ソニー・ミュージックレーベルズとコクヨのコラボにより、ウータンクランや宇多田ヒカルなどのデザインが施されたキャンパスノートが登場した。原宿の期間限定ショップにて2026年12月25日まで販売されている。",
+      "summary_bullets": [
+        "ソニー・ミュージックレーベルズとコクヨのコラボにより、ウータンクランや宇多田ヒカルなどのデザインが施されたキャンパスノートが登場した。原宿の期間限定ショップにて2026年12月25日まで販売されている。"
+      ],
+      "published_at": "2026-12-05T15:00:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "15:00",
+      "is_today": true
+    },
+    {
+      "id": "fbf71f69224f",
+      "title": "そのまま詰められて、後片づけもスムーズ。無印良品のコレでお弁当づくりがぐっと気楽になったよ",
+      "url": "https://www.gizmodo.jp/article/2612-muji-bento-box-review/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/04/3b1b8457-2e21-4a9a-be29-8ebeca075f5f/original.jpg?w=1200",
+      "summary": "無印良品の約670mLの洗いやすい弁当箱。ドーム状のフタにより普段のおかずやサンドイッチをそのまま詰められます。食洗機対応や外しやすいパッキンで後片付けもスムーズ。",
+      "summary_bullets": [
+        "無印良品の約670mLの洗いやすい弁当箱。ドーム状のフタにより普段のおかずやサンドイッチをそのまま詰められます。食洗機対応や外しやすいパッキンで後片付けもスムーズ。"
+      ],
+      "published_at": "2026-12-05T14:35:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "14:35",
+      "is_today": true
+    },
+    {
+      "id": "c6ed234e4c4b",
+      "title": "【12/6まで】単旋律の斉唱を得意とする8人編成の女性クワイア音源、 Best Service「MYSTICA」が50%OFF！",
+      "url": "https://computermusic.jp/2026/12/mystica/",
+      "media": "Computer Music Japan",
+      "genre": "music",
+      "genre_name": "音楽・DJ",
+      "thumbnail": "https://computermusic.jp/wp-content/uploads/2026/05/mystica.jpg",
+      "summary": "単旋律の斉唱を得意とする8人編成の女性クワイア音源、 Best Service「MYSTICA」が50%OFFとなっています。 Best Serviceではサイバーシーズンセールを開催中です。合わせてチェックしてみてくだ... The post 【12/6まで】単旋律の斉唱を得意とする8人編成の女性クワイア音源、 Best Service「MYSTICA」が50%OFF！ first appeared on Computer Music Japan .",
+      "summary_bullets": [
+        "単旋律の斉唱を得意とする8人編成の女性クワイア音源、 Best Service「MYSTICA」が50%OFFとなっています。 Best Serviceではサイバーシーズンセールを開催中です。合わせてチェックしてみてくだ... The post 【12/6まで】単旋律の斉唱を得意とする8人編成の女性クワイア音源、 Best Service「MYSTIC..."
+      ],
+      "published_at": "2026-12-05T14:31:28+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "14:31",
+      "is_today": true
+    },
+    {
+      "id": "3e3ea39359f6",
+      "title": "爆速起動の新型Fire TV Stick、まさかの3,980円。買うなら今でしょ！",
+      "url": "https://www.gizmodo.jp/article/2612-fire-tv-stick-sale-3980/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/05/28d9a8c8-0621-4ecf-9e8d-cf424239d354/original.jpg?w=1200",
+      "summary": "新型Fire TV Stickが過去最安の3,980円。テレビから直接給電できるので配線スッキリ。",
+      "summary_bullets": [
+        "新型Fire TV Stickが過去最安の3,980円。テレビから直接給電できるので配線スッキリ。"
+      ],
+      "published_at": "2026-12-05T14:00:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "14:00",
+      "is_today": true
+    },
+    {
+      "id": "2e786b121cac",
+      "title": "「グランツーリスモ7」クリエイター山内一典氏インタビュー、初代ジャケット撮影地「SUGO」収録の思い出を語る",
+      "url": "https://car.watch.impress.co.jp/docs/news/2162238.html",
+      "media": "Car Watch",
+      "genre": "car",
+      "genre_name": "自動車・モビリティ",
+      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2162/238/01.jpg",
+      "summary": "「グランツーリスモ7」の世界大会決勝「GTワールドシリーズ 2026 ワールドファイナル - 東京」が東京・渋谷の「Shibuya LOVEZ」において12月5日〜6日の2日間開催される。同会場で「グランツーリスモ7」クリエイターの山内一典氏が国内メディアのグループインタビューに応じた。",
+      "summary_bullets": [
+        "「グランツーリスモ7」の世界大会決勝「GTワールドシリーズ 2026 ワールドファイナル - 東京」が東京・渋谷の「Shibuya LOVEZ」において12月5日〜6日の2日間開催される。同会場で「グランツーリスモ7」クリエイターの山内一典氏が国内メディアのグループインタビューに応じた。"
+      ],
+      "published_at": "2026-12-05T13:43:59+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "13:43",
+      "is_today": true
+    },
+    {
+      "id": "3f85d2a85bad",
+      "title": "【12/6まで】最高の音質と豊富なアーティキュレーションを併せ持ったストリングス音源、Best Service「Chris Hein Ensemble Strings」が50%OFF！",
+      "url": "https://computermusic.jp/2026/12/chris-hein-ensemble-strings/",
+      "media": "Computer Music Japan",
+      "genre": "music",
+      "genre_name": "音楽・DJ",
+      "thumbnail": "https://computermusic.jp/wp-content/uploads/2024/10/ch-ensemble-strings-606.png",
+      "summary": "最高の音質と豊富なアーティキュレーションを併せ持ったストリングス音源、Best Service「Chris Hein Ensemble Strings」が50%OFFとなっています。 Best Serviceではサイバー... The post 【12/6まで】最高の音質と豊富なアーティキュレーションを併せ持ったストリングス音源、Best Service「Chris Hein Ensemble Strings」が50%OFF！ first appeared on Computer Music Japan .",
+      "summary_bullets": [
+        "最高の音質と豊富なアーティキュレーションを併せ持ったストリングス音源、Best Service「Chris Hein Ensemble Strings」が50%OFFとなっています。 Best Serviceではサイバー... The post 【12/6まで】最高の音質と豊富なアーティキュレーションを併せ持ったストリングス音源、Best Servic..."
+      ],
+      "published_at": "2026-12-05T13:31:29+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "13:31",
+      "is_today": true
+    },
+    {
+      "id": "21426aad3563",
+      "title": "Muse使うなら「スペース」機能を使い倒せ。毎日開きたくなるアプリが簡単に作れた",
+      "url": "https://www.gizmodo.jp/article/2612-muse-spaces-guide/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/04/5fa37b70-cc1d-42a9-bc07-0f3c479dbbe1/original.png?w=1200",
+      "summary": "MetaのAIアプリ「Muse」のスペース機能を活用し、引っ越し物件の自動検索や新製品情報の収集、Googleマップのピン整理など自分専用のミニアプリを作る方法。",
+      "summary_bullets": [
+        "MetaのAIアプリ「Muse」のスペース機能を活用し、引っ越し物件の自動検索や新製品情報の収集、Googleマップのピン整理など自分専用のミニアプリを作る方法。"
+      ],
+      "published_at": "2026-12-05T13:30:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "13:30",
+      "is_today": true
+    },
+    {
+      "id": "6ea0311515b3",
+      "title": "ドコモの料金プラン改定　ahamoのリニューアル感を高めた理由は？",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news036.html",
+      "media": "ITmedia Top",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/05/cover_news036.jpg",
+      "summary": "12月1日付で、ドコモのほぼ全ての料金プランで価格改定がありました。特にahamoはプランの内容が大きめに変更されています。",
+      "summary_bullets": [
+        "12月1日付で、ドコモのほぼ全ての料金プランで価格改定がありました。特にahamoはプランの内容が大きめに変更されています。"
+      ],
+      "published_at": "2026-12-05T13:15:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "13:15",
+      "is_today": true
+    },
+    {
+      "id": "02d5229545ca",
+      "title": "2月18日発売の『ペルソナ4 リバイバル』Amazonの予約は18%OFF",
+      "url": "https://www.gizmodo.jp/article/2612-persona-4-revival-ps5-discount/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/05/b89c0863-bdc1-450c-9b72-87a3c14b6de6/original.png?w=1200",
+      "summary": "2027年2月18日発売のPS5用ソフト『ペルソナ4 リバイバル』が、Amazonブラックフライデーで公式価格から1,800円値引きされた価格で事前予約を受付中。グラフィックのフルリメイクやイベントのフルボイス化など新要素が追加されている。",
+      "summary_bullets": [
+        "2027年2月18日発売のPS5用ソフト『ペルソナ4 リバイバル』が、Amazonブラックフライデーで公式価格から1,800円値引きされた価格で事前予約を受付中。グラフィックのフルリメイクやイベントのフルボイス化など新要素が追加されている。"
+      ],
+      "published_at": "2026-12-05T13:15:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "13:15",
+      "is_today": true
+    },
+    {
+      "id": "d763760bcc54",
+      "title": "スタンド、手持ち、三脚接続の3つのモードで使える「UGREEN MagSafe対応スマホスタンド」がセールで31％オフの2079円に",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news035.html",
+      "media": "ITmedia Mobile",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
+      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/05/cover_news035.jpg",
+      "summary": "スタンド、手持ち、三脚接続の3つのモードで使えるMagSafe対応のスマホスタンド「UGREEN MagSafe対応スマホスタンド」が、Amazon.co.jpのブラックフライデーセールで31％オフの2079円となっている。重さ118gの折りたたみ式だ。",
+      "summary_bullets": [
+        "スタンド、手持ち、三脚接続の3つのモードで使えるMagSafe対応のスマホスタンド「UGREEN MagSafe対応スマホスタンド」が、Amazon.co.jpのブラックフライデーセールで31％オフの2079円となっている。重さ118gの折りたたみ式だ。"
+      ],
+      "published_at": "2026-12-05T13:11:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "13:11",
+      "is_today": true
+    },
+    {
+      "id": "22e2040c60d7",
+      "title": "フルマラソンから日常の健康管理までサポートする「HUAWEI WATCH GT Runner 2」が36％オフ",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news034.html",
+      "media": "ITmedia Mobile",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
+      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/05/l_amazon_K7xP2mN9130400-01.jpg",
+      "summary": "Amazon.co.jpのブラックフライデーセールで、「HUAWEI WATCH GT Runner 2」が定価の5万4780円から36％オフの3万4800円で販売中だ。約34.5gの軽量ボディーに高精度GPSや心電図計測機能を備えている。",
+      "summary_bullets": [
+        "Amazon.co.jpのブラックフライデーセールで、「HUAWEI WATCH GT Runner 2」が定価の5万4780円から36％オフの3万4800円で販売中だ。約34.5gの軽量ボディーに高精度GPSや心電図計測機能を備えている。"
+      ],
+      "published_at": "2026-12-05T13:05:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "13:05",
+      "is_today": true
+    },
+    {
+      "id": "3d3eb7dd84f3",
+      "title": "ポケモンのイーブイをデザインしたオープンイヤー型イヤフォン「Soundcore C50i イーブイモデル」がセールで21％オフの1万990円に",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news033.html",
+      "media": "ITmedia Mobile",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
+      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/05/cover_news033.jpg",
+      "summary": "ポケモンのイーブイをモチーフにしたイヤーカフ型ワイヤレスイヤフォン「Soundcore C50i イーブイモデル」が、Amazon.co.jpのブラックフライデーセールで21％オフの1万990円となっている。充電ケース併用で最大約28時間の再生に対応する。",
+      "summary_bullets": [
+        "ポケモンのイーブイをモチーフにしたイヤーカフ型ワイヤレスイヤフォン「Soundcore C50i イーブイモデル」が、Amazon.co.jpのブラックフライデーセールで21％オフの1万990円となっている。充電ケース併用で最大約28時間の再生に対応する。"
+      ],
+      "published_at": "2026-12-05T13:03:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "13:03",
+      "is_today": true
+    },
+    {
+      "id": "45b988c958ff",
+      "title": "名器Bösendorfer 290を完全新規収録したプレミアム・ピアノ音源、Synthogy「Ivory 3 Imperial Grand」リリース！",
+      "url": "https://computermusic.jp/2026/12/ivory-3-imperial-grand/",
+      "media": "Computer Music Japan",
+      "genre": "music",
+      "genre_name": "音楽・DJ",
+      "thumbnail": "https://computermusic.jp/wp-content/uploads/2026/12/5205617b32e4a5f4a16c659ccde04024.jpg",
+      "summary": "名器Bösendorfer 290を完全新規収録したプレミアム・ピアノ音源、Synthogy「Ivory 3 Imperial Grand」リリースです。 Synthogyでは、定番ピアノ音源Ivory IIが半額以下と... The post 名器Bösendorfer 290を完全新規収録したプレミアム・ピアノ音源、Synthogy「Ivory 3 Imperial Grand」リリース！ first appeared on Computer Music Japan .",
+      "summary_bullets": [
+        "名器Bösendorfer 290を完全新規収録したプレミアム・ピアノ音源、Synthogy「Ivory 3 Imperial Grand」リリースです。 Synthogyでは、定番ピアノ音源Ivory IIが半額以下と... The post 名器Bösendorfer 290を完全新規収録したプレミアム・ピアノ音源、Synthogy「Ivory 3..."
+      ],
+      "published_at": "2026-12-05T13:01:24+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "13:01",
+      "is_today": true
+    },
+    {
+      "id": "63f591f17ffe",
+      "title": "忘れ物タグのエンドゲーム。UGREENの「7年使えるタグ」で完結です",
+      "url": "https://www.gizmodo.jp/article/2612-ugreen-finetrack-mini-duo-2/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/04/83caf409-56d1-4422-b899-d0b9c2848504/original.jpg?w=1200",
+      "summary": "忘れ物タグ、特殊なニーズがないならUGREENの「FineTrack Mini Duo 2」がマジおすすめ。ブラックフライデーでセール中です。",
+      "summary_bullets": [
+        "忘れ物タグ、特殊なニーズがないならUGREENの「FineTrack Mini Duo 2」がマジおすすめ。ブラックフライデーでセール中です。"
+      ],
+      "published_at": "2026-12-05T13:00:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "13:00",
+      "is_today": true
+    },
+    {
+      "id": "127abc9a4e34",
+      "title": "周囲の音を聞きながら音楽やオンライン会議を楽しむのに適したイヤーカフ型イヤフォン「ゼンハイザー ACCENTUM Clip」がセールで19％オフの2万5800円に",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news032.html",
+      "media": "ITmedia Mobile",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
+      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/05/cover_news032.jpg",
+      "summary": "耳をふさがずに装着できるゼンハイザーのイヤーカフ型ワイヤレスイヤフォン「ゼンハイザー ACCENTUM Clip」が、Amazon.co.jpのブラックフライデーセールで19％オフの2万5800円となっている。LDACコーデックと最大約36時間の再生に対応する。",
+      "summary_bullets": [
+        "耳をふさがずに装着できるゼンハイザーのイヤーカフ型ワイヤレスイヤフォン「ゼンハイザー ACCENTUM Clip」が、Amazon.co.jpのブラックフライデーセールで19％オフの2万5800円となっている。LDACコーデックと最大約36時間の再生に対応する。"
+      ],
+      "published_at": "2026-12-05T12:59:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "12:59",
+      "is_today": true
+    },
+    {
+      "id": "e3401539876e",
+      "title": "睡眠・情緒計測できる軽量スマートウォッチ「HUAWEI Band 11 Pro」が23％オフの9158円に",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news031.html",
+      "media": "ITmedia Mobile",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
+      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/05/l_amazon_k8m3p9w2125500-01.jpg",
+      "summary": "Amazon.co.jpのブラックフライデーセールで、スマートウォッチ「HUAWEI Band 11 Pro」が定価の1万1880円から23％オフの9158円で販売中だ。約1.62型の高輝度ディスプレイや約14日間持続するバッテリーを備える。",
+      "summary_bullets": [
+        "Amazon.co.jpのブラックフライデーセールで、スマートウォッチ「HUAWEI Band 11 Pro」が定価の1万1880円から23％オフの9158円で販売中だ。約1.62型の高輝度ディスプレイや約14日間持続するバッテリーを備える。"
+      ],
+      "published_at": "2026-12-05T12:57:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "12:57",
+      "is_today": true
+    },
+    {
+      "id": "473c3c95ad35",
+      "title": "リュックやバッグに取り付けたままケーブルを手元まで伸ばして充電できる「TORRAS FlexLine PearlGo」がセールで16％オフの9190円に",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news030.html",
+      "media": "ITmedia Mobile",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
+      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/05/cover_news030.jpg",
+      "summary": "最長約70cmの巻取式USB Type-Cケーブルを内蔵したモバイルバッテリー「TORRAS FlexLine PearlGo」が、Amazon.co.jpのブラックフライデーセールで16％オフの9190円となっている。容量は1万mAhで、最大45W出力に対応する。",
+      "summary_bullets": [
+        "最長約70cmの巻取式USB Type-Cケーブルを内蔵したモバイルバッテリー「TORRAS FlexLine PearlGo」が、Amazon.co.jpのブラックフライデーセールで16％オフの9190円となっている。容量は1万mAhで、最大45W出力に対応する。"
+      ],
+      "published_at": "2026-12-05T12:54:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "12:54",
+      "is_today": true
+    },
+    {
+      "id": "6b807b9fe9e8",
+      "title": "約21日間使えるスマートウォッチ「HUAWEI WATCH GT 6 Pro」が31％オフの3万3120円に",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news029.html",
+      "media": "ITmedia Mobile",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
+      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/05/l_amazon_k8m3p9w2124800-01.jpg",
+      "summary": "Amazon.co.jpのブラックフライデーセールで、「HUAWEI WATCH GT 6 Pro」が31％オフの3万3120円で販売中だ。1回のフル充電で約21日間連続使用できる他、心電図測定や100種類以上のワークアウトモードを備える。",
+      "summary_bullets": [
+        "Amazon.co.jpのブラックフライデーセールで、「HUAWEI WATCH GT 6 Pro」が31％オフの3万3120円で販売中だ。1回のフル充電で約21日間連続使用できる他、心電図測定や100種類以上のワークアウトモードを備える。"
+      ],
+      "published_at": "2026-12-05T12:51:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "12:51",
+      "is_today": true
+    },
+    {
+      "id": "712223915c1c",
+      "title": "周りを気にせず音楽を聴きながら外出やランニングをするのに適したオープンイヤーイヤフォン「JVCケンウッド Victor HA-NP80T」がセールで11％オフの1万6000円に",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news028.html",
+      "media": "ITmedia Mobile",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
+      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/05/cover_news028.jpg",
+      "summary": "音漏れを抑える設計を採用したオープンイヤー型ワイヤレスイヤフォン「JVCケンウッド Victor HA-NP80T」が、Amazon.co.jpのブラックフライデーセールで11％オフの1万6000円となっている。Bluetooth 6.0とIP55の防水／防じんに対応する。",
+      "summary_bullets": [
+        "音漏れを抑える設計を採用したオープンイヤー型ワイヤレスイヤフォン「JVCケンウッド Victor HA-NP80T」が、Amazon.co.jpのブラックフライデーセールで11％オフの1万6000円となっている。Bluetooth 6.0とIP55の防水／防じんに対応する。"
+      ],
+      "published_at": "2026-12-05T12:50:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "12:50",
+      "is_today": true
+    },
+    {
+      "id": "cf7dba4cb5c3",
+      "title": "【12/6まで】モノフォニック・オーディオの音色やピッチを劇的に変化させるヴォーカル・トランスフォーミンクグ・プロセッサー、Polyverse「Manipulator」が34%OFF！",
+      "url": "https://computermusic.jp/2026/12/manipulator-2/",
+      "media": "Computer Music Japan",
+      "genre": "music",
+      "genre_name": "音楽・DJ",
+      "thumbnail": "https://computermusic.jp/wp-content/uploads/2020/03/polyverse_website_productpage_manipulator_PluginBoutique-e1584969231449.jpg",
+      "summary": "モノフォニック・オーディオの音色やピッチを劇的に変化させるヴォーカル・トランスフォーミンクグ・プロセッサー、Polyverse「Manipulator」が34%OFFとなっています。 POLYVERSEでは、ブラックフラ... The post 【12/6まで】モノフォニック・オーディオの音色やピッチを劇的に変化させるヴォーカル・トランスフォーミンクグ・プロセッサー、Polyverse「Manipulator」が34%OFF！ first appeared on Computer Music Japan .",
+      "summary_bullets": [
+        "モノフォニック・オーディオの音色やピッチを劇的に変化させるヴォーカル・トランスフォーミンクグ・プロセッサー、Polyverse「Manipulator」が34%OFFとなっています。 POLYVERSEでは、ブラックフラ... The post 【12/6まで】モノフォニック・オーディオの音色やピッチを劇的に変化させるヴォーカル・トランスフォーミンクグ..."
+      ],
+      "published_at": "2026-12-05T12:46:31+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "12:46",
+      "is_today": true
+    },
+    {
+      "id": "105a245401b7",
+      "title": "散らかりがちなスマホの充電場所を壁面にまとめたい人に適した「山崎実業 ウォール モバイル充電＆収納ラック 3段 タワー 1877」がセールで15％オフの2063円に",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news027.html",
+      "media": "ITmedia Mobile",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
+      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/05/cover_news027.jpg",
+      "summary": "壁面に取り付けてスマートフォンなどを充電しながら収納できる「山崎実業 ウォール モバイル充電＆収納ラック 3段 タワー 1877」が、Amazon.co.jpのブラックフライデーセールで15％オフの2063円となっている。石こうボード壁にも対応する。",
+      "summary_bullets": [
+        "壁面に取り付けてスマートフォンなどを充電しながら収納できる「山崎実業 ウォール モバイル充電＆収納ラック 3段 タワー 1877」が、Amazon.co.jpのブラックフライデーセールで15％オフの2063円となっている。石こうボード壁にも対応する。"
+      ],
+      "published_at": "2026-12-05T12:44:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "12:44",
+      "is_today": true
+    },
+    {
+      "id": "b8d50d18324b",
+      "title": "【12/6まで】4つのユニークな民族のソロ管楽器音源、Eduardo Tarilonte「Desert Winds」が50%OFF！",
+      "url": "https://computermusic.jp/2026/12/eduardo-tarilonte-desert-winds/",
+      "media": "Computer Music Japan",
+      "genre": "music",
+      "genre_name": "音楽・DJ",
+      "thumbnail": "https://computermusic.jp/wp-content/uploads/2017/05/DesertWinds-1920x1440-1024x768.jpg",
+      "summary": "4つのユニークな民族のソロ管楽器音源、Eduardo Tarilonte「Desert Winds」が50%OFFとなっています。 Best Serviceではサイバーシーズンセールを開催中です。合わせてチェックしてみて... The post 【12/6まで】4つのユニークな民族のソロ管楽器音源、Eduardo Tarilonte「Desert Winds」が50%OFF！ first appeared on Computer Music Japan .",
+      "summary_bullets": [
+        "4つのユニークな民族のソロ管楽器音源、Eduardo Tarilonte「Desert Winds」が50%OFFとなっています。 Best Serviceではサイバーシーズンセールを開催中です。合わせてチェックしてみて... The post 【12/6まで】4つのユニークな民族のソロ管楽器音源、Eduardo Tarilonte「Desert Wi..."
+      ],
+      "published_at": "2026-12-05T12:31:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "12:31",
+      "is_today": true
+    },
+    {
+      "id": "34b8b8347929",
+      "title": "【超早割はあと2日】厚切りになったOrca echo。通常プロファイルになると何が変わるの？",
+      "url": "https://www.gizmodo.jp/article/2612-keychron-orca-echo-normal-profile/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/04/c7a1d1e3-31fb-4069-92ca-3ef4692f2e0e/original.jpg?w=1200",
+      "summary": "Keychronとギズモードが共同開発した「Keychron Orca echo」。通常プロファイル版の15%OFF、超早割は12月7日12:00までとなっています！",
+      "summary_bullets": [
+        "Keychronとギズモードが共同開発した「Keychron Orca echo」。通常プロファイル版の15%OFF、超早割は12月7日12:00までとなっています！"
+      ],
+      "published_at": "2026-12-05T12:30:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "12:30",
+      "is_today": true
+    },
+    {
+      "id": "3a6590de2418",
+      "title": "トミーテック、ミニカーを走らせながら展示できるディスプレイケース 2027年8月発売",
+      "url": "https://car.watch.impress.co.jp/docs/news/2162216.html",
+      "media": "Car Watch",
+      "genre": "car",
+      "genre_name": "自動車・モビリティ",
+      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2162/216/001.jpg",
+      "summary": "トミーテック（タカラトミーグループ）は、大人のためのコレクションミニカー「トミカリミテッド ヴィンテージ」から、ミニカーを走らせながら展示できるディスプレイケース「トミカリミテッド ヴィンテージ デスクトップクルーズ」を2027年8月に発売する。価格は1万780円で、12月10日16時から予約受付を開始する。",
+      "summary_bullets": [
+        "トミーテック（タカラトミーグループ）は、大人のためのコレクションミニカー「トミカリミテッド ヴィンテージ」から、ミニカーを走らせながら展示できるディスプレイケース「トミカリミテッド ヴィンテージ デスクトップクルーズ」を2027年8月に発売する。価格は1万780円で、12月10日16時から予約受付を開始する。"
+      ],
+      "published_at": "2026-12-05T12:29:48+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "12:29",
+      "is_today": true
+    },
+    {
+      "id": "8bd9fd35d995",
+      "title": "BYD、最高速503.17km/hの電動スーパーカー「ヤンワン U9 エクストリーム」実車を日本初公開",
+      "url": "https://car.watch.impress.co.jp/docs/news/2162237.html",
+      "media": "Car Watch",
+      "genre": "car",
+      "genre_name": "自動車・モビリティ",
+      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2162/237/01.jpg",
+      "summary": "BYD Auto Japanは12月5日、BYDのハイエンドブランド「YANGWANG（仰望：ヤンワン）」の電動スーパーカー「U9 Xtreme（ユーナイン エクストリーム）」を、12月5日・6日に東京・渋谷で開催される「グランツーリスモワールドシリーズ 2026 ワールドファイナル 東京大会」で、実車を日本初公開した。",
+      "summary_bullets": [
+        "BYD Auto Japanは12月5日、BYDのハイエンドブランド「YANGWANG（仰望：ヤンワン）」の電動スーパーカー「U9 Xtreme（ユーナイン エクストリーム）」を、12月5日・6日に東京・渋谷で開催される「グランツーリスモワールドシリーズ 2026 ワールドファイナル 東京大会」で、実車を日本初公開した。"
+      ],
+      "published_at": "2026-12-05T12:17:58+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "12:17",
+      "is_today": true
+    },
+    {
+      "id": "cd02336a4024",
+      "title": "【ブラックフライデーセール】ダイナミクス、リバーブ、ディレイなどを網羅する13種類の専門的なプラグインを収録した、Vitric Audio「The Vitric Collection」が95%OFF！",
+      "url": "https://computermusic.jp/2026/12/vitric-audio-the-vitric-collection/",
+      "media": "Computer Music Japan",
+      "genre": "music",
+      "genre_name": "音楽・DJ",
+      "thumbnail": "https://computermusic.jp/wp-content/uploads/2026/12/The-Vitric-Collection-by-Vitric-Audio-13-plugins-1.jpg",
+      "summary": "ダイナミクス、リバーブ、ディレイなどを網羅する13種類の専門的なプラグインを収録した、Vitric Audio「The Vitric Collection」が95%OFFとなっています。 Audio Plugin Dea... The post 【ブラックフライデーセール】ダイナミクス、リバーブ、ディレイなどを網羅する13種類の専門的なプラグインを収録した、Vitric Audio「The Vitric Collection」が95%OFF！ first appeared on Computer Music Japan .",
+      "summary_bullets": [
+        "ダイナミクス、リバーブ、ディレイなどを網羅する13種類の専門的なプラグインを収録した、Vitric Audio「The Vitric Collection」が95%OFFとなっています。 Audio Plugin Dea... The post 【ブラックフライデーセール】ダイナミクス、リバーブ、ディレイなどを網羅する13種類の専門的なプラグインを収録..."
+      ],
+      "published_at": "2026-12-05T12:16:35+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "12:16",
+      "is_today": true
+    },
+    {
+      "id": "9627fba23094",
+      "title": "iPad・iPhone Duo仕事の相棒に。222gの極薄キーボード「KEYS TO GO 2」が今安い",
+      "url": "https://www.gizmodo.jp/article/2612-keys-to-go-2-review/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/05/beeb8cb5-3a79-434a-bd98-b43f21eae981/original.jpg?w=1200",
+      "summary": "ロジクールの「KEYS TO GO 2」が、Amazonブラックフライデーでお安くなっています。222gの薄型キーボード、モバイルのお供に。",
+      "summary_bullets": [
+        "ロジクールの「KEYS TO GO 2」が、Amazonブラックフライデーでお安くなっています。222gの薄型キーボード、モバイルのお供に。"
+      ],
+      "published_at": "2026-12-05T12:15:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "12:15",
+      "is_today": true
+    },
+    {
+      "id": "d3dc5dc7bc16",
+      "title": "【12/6まで】オールインワンAIミュージックワークステーション、ACE Studioが最大27%OFF！",
+      "url": "https://computermusic.jp/2026/12/ace-studio/",
+      "media": "Computer Music Japan",
+      "genre": "music",
+      "genre_name": "音楽・DJ",
+      "thumbnail": "https://computermusic.jp/wp-content/uploads/2025/12/ACE-Studio-interface.png",
+      "summary": "オールインワンAIミュージックワークステーション、ACE Studioが最大25%OFFとなっています。 ACE Studio ACE Studioは、ミュージシャンがAI時代の最前線に立ち続けるための強力なサポートを提... The post 【12/6まで】オールインワンAIミュージックワークステーション、ACE Studioが最大27%OFF！ first appeared on Computer Music Japan .",
+      "summary_bullets": [
+        "オールインワンAIミュージックワークステーション、ACE Studioが最大25%OFFとなっています。 ACE Studio ACE Studioは、ミュージシャンがAI時代の最前線に立ち続けるための強力なサポートを提... The post 【12/6まで】オールインワンAIミュージックワークステーション、ACE Studioが最大27%OFF！ ..."
+      ],
+      "published_at": "2026-12-05T12:01:17+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "12:01",
+      "is_today": true
+    },
+    {
+      "id": "8178524a62fa",
+      "title": "キヤノン「GRAPHGATE」第4回グランプリはいぬ氏に決定　淀川河川敷に集う人々の姿を記録",
+      "url": "https://dc.watch.impress.co.jp/docs/news/2161792.html",
+      "media": "デジカメ Watch",
+      "genre": "camera",
+      "genre_name": "カメラ・写真",
+      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2161/792/08.jpg",
+      "summary": "キヤノンマーケティングジャパンは、写真・映像作家発掘オーディション「GRAPHGATE（グラフゲート）」のグランプリ選考会を11月28日（土）に東京・品川のキヤノンSタワーで開催した。",
+      "summary_bullets": [
+        "キヤノンマーケティングジャパンは、写真・映像作家発掘オーディション「GRAPHGATE（グラフゲート）」のグランプリ選考会を11月28日（土）に東京・品川のキヤノンSタワーで開催した。"
+      ],
+      "published_at": "2026-12-05T12:00:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "12:00",
+      "is_today": true
+    },
+    {
+      "id": "3e8fefcef256",
+      "title": "AI時代のマウスは「機械式時計」に近づく？　創業45年のロジクールが見据える5年後の仕事風景と製品作りを事業統括者に聞く",
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/05/news002.html",
+      "media": "ITmedia Top",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://image.itmedia.co.jp/pcuser/articles/2612/05/cover_news002.jpg",
+      "summary": "便利さを追うテクノロジー製品には、体や心への負担という代償が伴いがちだ。マウスやキーボードで知られるLogitech（ロジクール）は、その負担に正面から向き合ってきた。同社でマウスとキーボードの事業を統括するアート・オグニーブ氏に、製品作りの考え方とAI時代の展望を聞いた。",
+      "summary_bullets": [
+        "便利さを追うテクノロジー製品には、体や心への負担という代償が伴いがちだ。マウスやキーボードで知られるLogitech（ロジクール）は、その負担に正面から向き合ってきた。同社でマウスとキーボードの事業を統括するアート・オグニーブ氏に、製品作りの考え方とAI時代の展望を聞いた。"
+      ],
+      "published_at": "2026-12-05T12:00:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "12:00",
+      "is_today": true
+    },
+    {
+      "id": "24f52f25adc9",
+      "title": "サラダがおいしくない理由がわかった。サラダスピナーを使ってみたら…",
+      "url": "https://www.gizmodo.jp/article/2612-amazon-salad-spinner-review/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/11/24/9cccedc3-83f7-489a-b086-a387b3c736c3/original.jpg?w=1200",
+      "summary": "Amazonベーシックのサラダスピナーは4.0Lの大容量、10秒ほどハンドルを回すだけで葉物野菜の水分をしっかり飛ばせました。",
+      "summary_bullets": [
+        "Amazonベーシックのサラダスピナーは4.0Lの大容量、10秒ほどハンドルを回すだけで葉物野菜の水分をしっかり飛ばせました。"
+      ],
+      "published_at": "2026-12-05T12:00:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "12:00",
+      "is_today": true
+    },
+    {
+      "id": "76255bbcdeff",
+      "title": "WAON POINTやAEON Payのキャンペーンまとめ【12月5日最新版】　トップバリュ購入で3％還元、5日はポイント利用で20％還元も",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news020.html",
+      "media": "ITmedia Mobile",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
+      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/05/cover_news020.jpg",
+      "summary": "イオングループで12月に利用できるキャンペーンをまとめた。対象のトップバリュ商品をAEON Payのコード決済で購入すると、税別購入額の3％分のWAON POINTを付与する。毎月5日に対象店舗でWAON POINTを利用すると20％分を還元する特典や、毎月25日に対象スーパーなどでポイントを利用すると10％分を還元するキャンペーンもある。",
+      "summary_bullets": [
+        "イオングループで12月に利用できるキャンペーンをまとめた。対象のトップバリュ商品をAEON Payのコード決済で購入すると、税別購入額の3％分のWAON POINTを付与する。毎月5日に対象店舗でWAON POINTを利用すると20％分を還元する特典や、毎月25日に対象スーパーなどでポイントを利用すると10％分を還元するキャンペーンもある。"
+      ],
+      "published_at": "2026-12-05T11:44:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "11:44",
+      "is_today": true
+    },
+    {
+      "id": "463008554b63",
+      "title": "劣化せず、燃えず、ほぼ永久の液体バッテリー。世界最大の「レドックスフロー電池」建設中",
+      "url": "https://www.gizmodo.jp/article/2612-redox-flow-battery-switzerland/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/05/25/6afac25c-c063-4e46-af7c-f035e4c20343/original.jpg?w=1200",
+      "summary": "リチウムイオン電池と異なり液体を循環させるため劣化しにくいレドックスフロー電池。再エネの普及やAIデータセンターの電力需要を支える技術として市場が急拡大しています。",
+      "summary_bullets": [
+        "リチウムイオン電池と異なり液体を循環させるため劣化しにくいレドックスフロー電池。再エネの普及やAIデータセンターの電力需要を支える技術として市場が急拡大しています。"
+      ],
+      "published_at": "2026-12-05T11:35:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "11:35",
+      "is_today": true
+    },
+    {
+      "id": "a9096296e6a5",
+      "title": "4キャリアの“無料海外ローミング競争”が激化　楽天モバイルが10GBに増量できた理由と狙い",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news019.html",
+      "media": "ITmedia Top",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/05/cover_news019.jpg",
+      "summary": "楽天モバイルは海外ローミングの無料データ容量を従来の5倍となる10GBへ拡大した。世界各国のキャリアとの直接交渉による調達コスト削減がこの大幅増量を支えている。他社も無料化を進める中、十分な容量を武器に魅力を高めていく。",
+      "summary_bullets": [
+        "楽天モバイルは海外ローミングの無料データ容量を従来の5倍となる10GBへ拡大した。世界各国のキャリアとの直接交渉による調達コスト削減がこの大幅増量を支えている。他社も無料化を進める中、十分な容量を武器に魅力を高めていく。"
+      ],
+      "published_at": "2026-12-05T11:28:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "11:28",
+      "is_today": true
+    },
+    {
+      "id": "3f007aa70291",
+      "title": "開くか閉じるか、それとも――「iPhone Duo」のカメラはどう撮るのがベスト？",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news018.html",
+      "media": "ITmedia Top",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/05/cover_news018.jpg",
+      "summary": "Apple初のフォルダブルスマートフォン「iPhone Duo」は、同時に発表された「iPhone 18 Pro」シリーズと比べると、カメラ機能が若干弱い……のだが、その折りたたみ可能なボディーを生かした面白い撮影機能を備えている。どう撮るといいのか、探ってみよう。",
+      "summary_bullets": [
+        "Apple初のフォルダブルスマートフォン「iPhone Duo」は、同時に発表された「iPhone 18 Pro」シリーズと比べると、カメラ機能が若干弱い……のだが、その折りたたみ可能なボディーを生かした面白い撮影機能を備えている。どう撮るといいのか、探ってみよう。"
+      ],
+      "published_at": "2026-12-05T11:00:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "11:00",
+      "is_today": true
+    },
+    {
+      "id": "3f2cd65acdaf",
+      "title": "5,500円の3色ボールペン。使ってみたら、その価格にも納得した",
+      "url": "https://www.gizmodo.jp/article/2612-uniball-zento-3color-pen-review/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/10/06/d4e1f62b-267e-4cd3-b257-145f5ef7d3bf/original.jpg?w=1200",
+      "summary": "三菱鉛筆のuniball ZENTO シグニチャーモデル 回転繰り出し式3色ボールペンは税込5,500円。キャップを付けたまま回して色を変えられるギミックを搭載し、持ち歩き用の一本として優れた使い心地を実現している。",
+      "summary_bullets": [
+        "三菱鉛筆のuniball ZENTO シグニチャーモデル 回転繰り出し式3色ボールペンは税込5,500円。キャップを付けたまま回して色を変えられるギミックを搭載し、持ち歩き用の一本として優れた使い心地を実現している。"
+      ],
+      "published_at": "2026-12-05T11:00:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "11:00",
+      "is_today": true
+    },
+    {
+      "id": "8ede04d38c4b",
+      "title": "クリッピーを着る勇気。毎年恒例のマイクロソフトのダサセーター",
+      "url": "https://www.gizmodo.jp/article/microsoft-ugly-christmas-sweater-2026/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/04/754d632d-5979-48e4-a883-cad218c176bf/original.jpg?w=1200",
+      "summary": "マイクロソフトが毎年恒例のダサいクリスマスセーターの新作4種類を発表。WordのクリッピーやWindows 95ロゴなどをあしらい、価格は75ドルから95ドルで販売されてます。",
+      "summary_bullets": [
+        "マイクロソフトが毎年恒例のダサいクリスマスセーターの新作4種類を発表。WordのクリッピーやWindows 95ロゴなどをあしらい、価格は75ドルから95ドルで販売されてます。"
+      ],
+      "published_at": "2026-12-05T10:30:00+09:00",
+      "published_date": "2026-12-05",
+      "published_time": "10:30",
+      "is_today": true
+    },
+    {
+      "id": "b7f8c281016e",
+      "title": "最長21日駆動のスマートウォッチ「Xiaomi Smart Band 11」がAmazonブラックフライデーで13％オフ",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/05/news007.html",
+      "media": "ITmedia Mobile",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
+      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/05/l_asa_amazon_01.jpg",
+      "summary": "Xiaomiのスマートウォッチ「Xiaomi Smart Band 11」がAmazonで販売されている。1.72型AMOLEDディスプレイを備え、心拍や睡眠HRVを計測可能。ブラックフライデー期間は13％オフの7981円で提供中だ。",
+      "summary_bullets": [
+        "Xiaomiのスマートウォッチ「Xiaomi Smart Band 11」がAmazonで販売されている。1.72型AMOLEDディスプレイを備え、心拍や睡眠HRVを計測可能。ブラックフライデー期間は13％オフの7981円で提供中だ。"
       ],
       "published_at": "2026-12-05T10:00:00+09:00",
       "published_date": "2026-12-05",
       "published_time": "10:00",
-      "is_today": true
-    },
-    {
-      "id": "74f01381867a",
-      "title": "【12/7まで】入門者からプロフェッショナルな現場まで対応する、究極のマスタリングツール、iZotope「Ozone 12 Advanced」が最大35%OFF！",
-      "url": "https://computermusic.jp/2026/12/ozone-12-ad/",
-      "media": "Computer Music Japan",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://computermusic.jp/wp-content/uploads/2025/09/Ozone-12-Advanced-boxhot-web.png",
-      "summary": "入門者からプロフェッショナルな現場まで対応する、究極のマスタリングツール、iZotope「Ozone 12 Advanced」が最大35%OFFとなっています。 多数の製品、バンドル各種がブラックフライデー価格で登場して... The post 【12/7まで】入門者からプロフェッショナルな現場まで対応する、究極のマスタリングツール、iZotope「Ozone 12 Advanced」が最大35%OFF！ first appeared on Computer Music Japan .",
-      "summary_bullets": [
-        "入門者からプロフェッショナルな現場まで対応する、究極のマスタリングツール、iZotope「Ozone 12 Advanced」が最大35%OFFとなっています。 多数の製品、バンドル各種がブラックフライデー価格で登場して... The post 【12/7まで】入門者からプロフェッショナルな現場まで対応する、究極のマスタリングツール、iZotope「O..."
-      ],
-      "published_at": "2026-12-05T09:46:44+09:00",
-      "published_date": "2026-12-05",
-      "published_time": "09:46",
-      "is_today": true
-    },
-    {
-      "id": "342c55c0428d",
-      "title": "【ブラックフライデーセール】低価格ながら充実の収録内容のコンパクトな金管＆木管音源、Best Service「Chris Hein Horns Compact」が50%OFF！",
-      "url": "https://computermusic.jp/2026/12/chris-hein-horns-compact/",
-      "media": "Computer Music Japan",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://computermusic.jp/wp-content/uploads/2018/01/chris_hein_horns_compact-2.jpg",
-      "summary": "低価格ながら充実の収録内容のコンパクトな金管＆木管音源、Best Service「Chris Hein Horns Compact」が50%OFFとなっています。 Best Serviceではサイバーシーズンセールを開催... The post 【ブラックフライデーセール】低価格ながら充実の収録内容のコンパクトな金管＆木管音源、Best Service「Chris Hein Horns Compact」が50%OFF！ first appeared on Computer Music Japan .",
-      "summary_bullets": [
-        "低価格ながら充実の収録内容のコンパクトな金管＆木管音源、Best Service「Chris Hein Horns Compact」が50%OFFとなっています。 Best Serviceではサイバーシーズンセールを開催... The post 【ブラックフライデーセール】低価格ながら充実の収録内容のコンパクトな金管＆木管音源、Best Service..."
-      ],
-      "published_at": "2026-12-05T09:31:40+09:00",
-      "published_date": "2026-12-05",
-      "published_time": "09:31",
       "is_today": true
     },
     {
@@ -129,91 +996,6 @@
       "is_today": true
     },
     {
-      "id": "b351dd83afc0",
-      "title": "【ブラックフライデーセール】ダークで幽玄な響きのチェロのルーツとなったインストゥルメント、Auddict「Royal Viol」が81%OFF！",
-      "url": "https://computermusic.jp/2026/12/auddict-royal-viol/",
-      "media": "Computer Music Japan",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://computermusic.jp/wp-content/uploads/2026/12/Royal-Viol-by-Auddict-1.jpg",
-      "summary": "ダークで幽玄な響きのチェロのルーツとなったインストゥルメント、Auddict「Royal Viol」が81%OFFとなっています。 Audio Plugin Dealsではブラックフライデーセールを開催中です。合わせてチ... The post 【ブラックフライデーセール】ダークで幽玄な響きのチェロのルーツとなったインストゥルメント、Auddict「Royal Viol」が81%OFF！ first appeared on Computer Music Japan .",
-      "summary_bullets": [
-        "ダークで幽玄な響きのチェロのルーツとなったインストゥルメント、Auddict「Royal Viol」が81%OFFとなっています。 Audio Plugin Dealsではブラックフライデーセールを開催中です。合わせてチ... The post 【ブラックフライデーセール】ダークで幽玄な響きのチェロのルーツとなったインストゥルメント、Auddict「R..."
-      ],
-      "published_at": "2026-12-05T09:16:40+09:00",
-      "published_date": "2026-12-05",
-      "published_time": "09:16",
-      "is_today": true
-    },
-    {
-      "id": "6b0d3c2aea7f",
-      "title": "【12/6まで】Spaces IIとVoices of the Empire(通常合計87,600円相当)プレゼント！大作映画やファンタジー映画のスコアリングを1つのプラットフォームで実現する、EastWest「Hollywood Orchestra Opus + Hollywood Fantasy Orchestra Bundle」が81%OFF！",
-      "url": "https://computermusic.jp/2026/12/eastwest-hollywood-orchestra-opus-fantasy-orchestra-bundle/",
-      "media": "Computer Music Japan",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://computermusic.jp/wp-content/uploads/2026/10/hollywood-2-bundle.png",
-      "summary": "大作映画やファンタジー映画のスコアリングを1つのプラットフォームで実現する、EastWest「Hollywood Orchestra Opus + Hollywood Fantasy Orchestra Bundle」が... The post 【12/6まで】Spaces IIとVoices of the Empire(通常合計87,600円相当)プレゼント！大作映画やファンタジー映画のスコアリングを1つのプラットフォームで実現する、EastWest「Hollywood Orchestra Opus + Hollywood Fantasy Orchestra Bundle」が81%OFF！ first appeared on Computer Music Japan .",
-      "summary_bullets": [
-        "大作映画やファンタジー映画のスコアリングを1つのプラットフォームで実現する、EastWest「Hollywood Orchestra Opus + Hollywood Fantasy Orchestra Bundle」が... The post 【12/6まで】Spaces IIとVoices of the Empire(通常合計87,600円相当)プ..."
-      ],
-      "published_at": "2026-12-05T09:01:32+09:00",
-      "published_date": "2026-12-05",
-      "published_time": "09:01",
-      "is_today": true
-    },
-    {
-      "id": "b10afca9e19c",
-      "title": "iPhone Duo純正ケース2種を1カ月使い比べ。さいごは結局「使いやすさ」が決め手に",
-      "url": "https://www.gizmodo.jp/article/iphone-duo-apple-case-review/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/11/25/c13e9a9d-97cf-4476-adee-4e32b837f60d/original.jpg?w=1200",
-      "summary": "24,800円のスタンド付きフォリオと14,800円のハードケース。決して安くないiPhone Duo純正ケース2種類を1カ月間使い比べた結果はいかに。",
-      "summary_bullets": [
-        "24,800円のスタンド付きフォリオと14,800円のハードケース。決して安くないiPhone Duo純正ケース2種類を1カ月間使い比べた結果はいかに。"
-      ],
-      "published_at": "2026-12-05T09:00:00+09:00",
-      "published_date": "2026-12-05",
-      "published_time": "09:00",
-      "is_today": true
-    },
-    {
-      "id": "d2909a59b0dd",
-      "title": "お前が盗まれてどうする。銀行詐欺師のPC、ウイルスに3回やられて手口ダダ漏れ",
-      "url": "https://www.gizmodo.jp/article/kela-icu-phishing-operator-infostealer/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/04/bbb49ea4-6154-4e31-9334-3d11180dca70/original.jpg?w=1200",
-      "summary": "アメリカの銀行170行以上を狙うフィッシング詐欺の実態…運営者のパソコンがウイルス感染により、手口の記録やサーバーの管理者ログイン情報まで流出していた。",
-      "summary_bullets": [
-        "アメリカの銀行170行以上を狙うフィッシング詐欺の実態…運営者のパソコンがウイルス感染により、手口の記録やサーバーの管理者ログイン情報まで流出していた。"
-      ],
-      "published_at": "2026-12-05T08:30:00+09:00",
-      "published_date": "2026-12-05",
-      "published_time": "08:30",
-      "is_today": true
-    },
-    {
-      "id": "ba4981f9beea",
-      "title": "挿せば電圧がわかって安心。Anker新作100W変換プラグが1万円切り",
-      "url": "https://www.gizmodo.jp/article/2611-amazon-anker-100w-universalcharger/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/11/30/94c7dd29-4b00-46a3-bb6e-670ab981f1d1/original.jpg?w=1200",
-      "summary": "Ankerの「Nano Universal Charger」がブラックフライデーで20%オフの9,590円に。A・C・Gプラグ内蔵で200以上の国と地域に対応し、320V超では給電を止めて機器を守ります。",
-      "summary_bullets": [
-        "Ankerの「Nano Universal Charger」がブラックフライデーで20%オフの9,590円に。A・C・Gプラグ内蔵で200以上の国と地域に対応し、320V超では給電を止めて機器を守ります。"
-      ],
-      "published_at": "2026-12-05T08:15:00+09:00",
-      "published_date": "2026-12-05",
-      "published_time": "08:15",
-      "is_today": true
-    },
-    {
       "id": "f93080aacca5",
       "title": "ローソン「鍋さばきロボ」が調理したラーメン発売　スマホで注文、店内調理　3店舗限定",
       "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/",
@@ -228,57 +1010,6 @@
       "published_at": "2026-12-05T08:00:00+09:00",
       "published_date": "2026-12-05",
       "published_time": "08:00",
-      "is_today": true
-    },
-    {
-      "id": "c998bb891c8e",
-      "title": "Amazon公式の価格チェック機能が便利。商品ページで過去3カ月の価格が丸わかり",
-      "url": "https://www.gizmodo.jp/article/2612-amazon-price-history-feature/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/04/d3e73713-121c-4bdc-a823-8af9185357e4/original.jpg?w=1200",
-      "summary": "Amazon商品ページに最大過去3カ月の価格推移を表示する公式機能「価格履歴」が追加されました。拡張機能を導入せず、偽の割引を見抜いて購入判断できます。",
-      "summary_bullets": [
-        "Amazon商品ページに最大過去3カ月の価格推移を表示する公式機能「価格履歴」が追加されました。拡張機能を導入せず、偽の割引を見抜いて購入判断できます。"
-      ],
-      "published_at": "2026-12-05T08:00:00+09:00",
-      "published_date": "2026-12-05",
-      "published_time": "08:00",
-      "is_today": true
-    },
-    {
-      "id": "2602a4193590",
-      "title": "ストラップで激変。背負っているストレスがないセミオーダーのバックパック",
-      "url": "https://www.gizmodo.jp/article/business-semi-order-backpack-review/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/03/50023abd-ae41-4298-8a17-749725534efe/original.jpg?w=1200",
-      "summary": "工学博士が開発した専用器具で体形を計測し、21段階でストラップを調整できるエースのビジネスリュックを体験。背中全体にフィットして歩行時の揺れや重さを軽減する快適な背負い心地を実感した。",
-      "summary_bullets": [
-        "工学博士が開発した専用器具で体形を計測し、21段階でストラップを調整できるエースのビジネスリュックを体験。背中全体にフィットして歩行時の揺れや重さを軽減する快適な背負い心地を実感した。"
-      ],
-      "published_at": "2026-12-05T07:30:00+09:00",
-      "published_date": "2026-12-05",
-      "published_time": "07:30",
-      "is_today": true
-    },
-    {
-      "id": "ec47f8d60b41",
-      "title": "【12/5朝9:00まで】室内楽ストリングスシリーズの決定版、Spitfire「Chamber Strings」が40%OFF！",
-      "url": "https://computermusic.jp/2026/12/chamber-strings/",
-      "media": "Computer Music Japan",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://computermusic.jp/wp-content/uploads/2026/11/violin-chamber-strings.jpg",
-      "summary": "室内楽ストリングスシリーズの決定版、Spitfire「Chamber Strings」が40%OFFとなっています。 Spitfire Audioではブラックフライデーセールを開催中です。合わせてチェックしてみてください... The post 【12/5朝9:00まで】室内楽ストリングスシリーズの決定版、Spitfire「Chamber Strings」が40%OFF！ first appeared on Computer Music Japan .",
-      "summary_bullets": [
-        "室内楽ストリングスシリーズの決定版、Spitfire「Chamber Strings」が40%OFFとなっています。 Spitfire Audioではブラックフライデーセールを開催中です。合わせてチェックしてみてください... The post 【12/5朝9:00まで】室内楽ストリングスシリーズの決定版、Spitfire「Chamber String..."
-      ],
-      "published_at": "2026-12-05T07:10:02+09:00",
-      "published_date": "2026-12-05",
-      "published_time": "07:10",
       "is_today": true
     },
     {
@@ -350,40 +1081,6 @@
       "is_today": true
     },
     {
-      "id": "cb24afc9473b",
-      "title": "メルセデス・ベンツ、車載システムをMetaスマートグラス対応へ。スマートグラスのオーディオを活用",
-      "url": "https://www.gizmodo.jp/article/2612-mercedes-benz-meta-smart-glasses/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/03/c8912765-b824-454d-94de-e19e47a9a05a/original.jpg?w=1200",
-      "summary": "メルセデス・ベンツは来年、車載システム「MB.OS」搭載モデルをMetaのスマートグラスに対応させる計画を発表した。ナビや通話の音声をグラスのオーディオで活用し、音楽は車載スピーカーで再生するなど音源の切り分けが可能になる。",
-      "summary_bullets": [
-        "メルセデス・ベンツは来年、車載システム「MB.OS」搭載モデルをMetaのスマートグラスに対応させる計画を発表した。ナビや通話の音声をグラスのオーディオで活用し、音楽は車載スピーカーで再生するなど音源の切り分けが可能になる。"
-      ],
-      "published_at": "2026-12-05T07:00:00+09:00",
-      "published_date": "2026-12-05",
-      "published_time": "07:00",
-      "is_today": true
-    },
-    {
-      "id": "a506475e3e1e",
-      "title": "今年9月発売の「Apple Watch Series 12」が、もう1万円オフだなんて…！",
-      "url": "https://www.gizmodo.jp/article/2611-apple-watch-series-12-amazon-sale/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/11/29/95ce9ac5-f4c0-4232-b1aa-01d641cdeaad/original.jpg?w=1200",
-      "summary": "最大24時間バッテリーと最新の健康管理機能を備えたApple Watch Series 12が、Amazonブラックフライデーに登場。9月発売の最新モデルが早くも1万円以上安くなっています。",
-      "summary_bullets": [
-        "最大24時間バッテリーと最新の健康管理機能を備えたApple Watch Series 12が、Amazonブラックフライデーに登場。9月発売の最新モデルが早くも1万円以上安くなっています。"
-      ],
-      "published_at": "2026-12-05T06:15:00+09:00",
-      "published_date": "2026-12-05",
-      "published_time": "06:15",
-      "is_today": true
-    },
-    {
       "id": "87de9e4cffbc",
       "title": "【今すぐ読みたい！人気記事】新機能が少ないのに更新すべき？Windows 11「26H2」の中身を確かめた - PC Watch",
       "url": "https://pc.watch.impress.co.jp/docs/topic/readitnow/2162224.html",
@@ -407,7 +1104,7 @@
       "media": "PC Watch",
       "genre": "tech",
       "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2162/223/1.jpg",
+      "thumbnail": "https://pc.watch.impress.co.jp/include/common/p01/images/logo/pcw.1200.png",
       "summary": "近頃は高機能なネットワークカメラがリーズナブルに入手でき、AIで人やクルマなどを検知するような機能も標準的に備えている。購入して設置したら、それだけでもうAIカメラ監視システムの完成だ。",
       "summary_bullets": [
         "近頃は高機能なネットワークカメラがリーズナブルに入手でき、AIで人やクルマなどを検知するような機能も標準的に備えている。購入して設置したら、それだけでもうAIカメラ監視システムの完成だ。"
@@ -486,431 +1183,6 @@
       "is_today": false
     },
     {
-      "id": "e77ee90eb7a9",
-      "title": "騒音を抑えて迫力の重低音に浸りたい人に適した「オーディオテクニカ ATH-CKS30TW+」がセールで28％オフの1万円に",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/04/news142.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news142.jpg",
-      "summary": "オーディオテクニカのノイズキャンセリング機能付き完全ワイヤレスイヤフォン「オーディオテクニカ ATH-CKS30TW+」が、Amazon.co.jpのブラックフライデーセールで28％オフの1万円となっている。Amazon限定ステッカーが付属する。",
-      "summary_bullets": [
-        "オーディオテクニカのノイズキャンセリング機能付き完全ワイヤレスイヤフォン「オーディオテクニカ ATH-CKS30TW+」が、Amazon.co.jpのブラックフライデーセールで28％オフの1万円となっている。Amazon限定ステッカーが付属する。"
-      ],
-      "published_at": "2026-12-04T23:54:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "23:54",
-      "is_today": false
-    },
-    {
-      "id": "719a19b4679d",
-      "title": "周囲の音を聞きながらランニングやトレーニングをしたい人に適した「Bose Sport Open Earbuds」がセールで24％オフの2万2700円に",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/04/news141.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news141.jpg",
-      "summary": "耳に挟んで装着するクリップ式のオープンイヤー型ワイヤレスイヤフォン「Bose Sport Open Earbuds」が、Amazon.co.jpのブラックフライデーセールで24％オフの2万2700円となっている。IP54の防汗／防滴／防じん性能を備える。",
-      "summary_bullets": [
-        "耳に挟んで装着するクリップ式のオープンイヤー型ワイヤレスイヤフォン「Bose Sport Open Earbuds」が、Amazon.co.jpのブラックフライデーセールで24％オフの2万2700円となっている。IP54の防汗／防滴／防じん性能を備える。"
-      ],
-      "published_at": "2026-12-04T23:51:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "23:51",
-      "is_today": false
-    },
-    {
-      "id": "f2f16b5e25be",
-      "title": "厚さ14mmで1万mAhのMagSafe対応半固体電池モバイルバッテリー「TORRAS MiniMag Pro」がセールで21％オフの9503円に",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/04/news140.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news140.jpg",
-      "summary": "ATL製の半固体電池を採用したMagSafe対応モバイルバッテリー「TORRAS MiniMag Pro（1万mAh）」が、Amazon.co.jpのブラックフライデーセールで21％オフの9503円となっている。容量は1万mAhで、厚さは14mmに抑えた。",
-      "summary_bullets": [
-        "ATL製の半固体電池を採用したMagSafe対応モバイルバッテリー「TORRAS MiniMag Pro（1万mAh）」が、Amazon.co.jpのブラックフライデーセールで21％オフの9503円となっている。容量は1万mAhで、厚さは14mmに抑えた。"
-      ],
-      "published_at": "2026-12-04T23:47:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "23:47",
-      "is_today": false
-    },
-    {
-      "id": "37da71e2c7d4",
-      "title": "勉強や作業中に周囲の雑音を抑えたい人に適したノイキャンイヤフォン「Bose QuietComfort Earbuds LE」がセールで30％オフの1万8480円に",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/04/news139.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news139.jpg",
-      "summary": "Boseのノイズキャンセリング機能付き完全ワイヤレスイヤフォン「Bose QuietComfort Earbuds LE」が、Amazon.co.jpのブラックフライデーセールで30％オフの1万8480円となっている。最長約8.5時間の連続再生に対応する。",
-      "summary_bullets": [
-        "Boseのノイズキャンセリング機能付き完全ワイヤレスイヤフォン「Bose QuietComfort Earbuds LE」が、Amazon.co.jpのブラックフライデーセールで30％オフの1万8480円となっている。最長約8.5時間の連続再生に対応する。"
-      ],
-      "published_at": "2026-12-04T23:43:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "23:43",
-      "is_today": false
-    },
-    {
-      "id": "1da3c153d2ef",
-      "title": "CDの楽曲をスマホへ直接取り込めるCDレコーダー「バッファロー ラクレコ+ RR-C1-WH/N」がセールで15％オフの8390円に",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/04/news138.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news138.jpg",
-      "summary": "PCを使わずにCDの楽曲をスマートフォンへ取り込めるCDレコーダー「バッファロー ラクレコ+ RR-C1-WH/N」が、Amazon.co.jpのブラックフライデーセールで15％オフの8390円となっている。iOSとAndroidに対応する。",
-      "summary_bullets": [
-        "PCを使わずにCDの楽曲をスマートフォンへ取り込めるCDレコーダー「バッファロー ラクレコ+ RR-C1-WH/N」が、Amazon.co.jpのブラックフライデーセールで15％オフの8390円となっている。iOSとAndroidに対応する。"
-      ],
-      "published_at": "2026-12-04T23:32:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "23:32",
-      "is_today": false
-    },
-    {
-      "id": "0345995bc9ab",
-      "title": "ゼンハイザーの有線ヘッドフォン「HD 560S」がセールで50％オフの1万4909円に",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/04/news137.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news137.jpg",
-      "summary": "ゼンハイザーの開放型有線ヘッドフォン「ゼンハイザー HD 560S」が、Amazon.co.jpのブラックフライデーセールで50％オフの1万4909円となっている。本社開発のダイナミックドライバーを搭載し、6Hz～3万8000Hzの周波数特性を持つ。",
-      "summary_bullets": [
-        "ゼンハイザーの開放型有線ヘッドフォン「ゼンハイザー HD 560S」が、Amazon.co.jpのブラックフライデーセールで50％オフの1万4909円となっている。本社開発のダイナミックドライバーを搭載し、6Hz～3万8000Hzの周波数特性を持つ。"
-      ],
-      "published_at": "2026-12-04T23:29:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "23:29",
-      "is_today": false
-    },
-    {
-      "id": "ca480faf6a85",
-      "title": "最大約30時間再生できる完全ワイヤレスイヤフォン「Marshall Motif II A.N.C.」がセールで16％オフの2万4980円に",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/04/news136.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news136.jpg",
-      "summary": "Marshallのノイズキャンセリング機能付き完全ワイヤレスイヤフォン「Marshall Motif II A.N.C.」が、Amazon.co.jpのブラックフライデーセールで16％オフの2万4980円となっている。ケース併用で最大約30時間の再生に対応する。",
-      "summary_bullets": [
-        "Marshallのノイズキャンセリング機能付き完全ワイヤレスイヤフォン「Marshall Motif II A.N.C.」が、Amazon.co.jpのブラックフライデーセールで16％オフの2万4980円となっている。ケース併用で最大約30時間の再生に対応する。"
-      ],
-      "published_at": "2026-12-04T23:22:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "23:22",
-      "is_today": false
-    },
-    {
-      "id": "b8ce302197a9",
-      "title": "本格的な有線イヤフォンで音楽に浸りたい人に適した「ゼンハイザー IE 300」がセールで52％オフの1万9600円に",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/04/news135.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news135.jpg",
-      "summary": "ゼンハイザーのダイナミック型カナル型有線イヤフォン「ゼンハイザー IE 300」が、Amazon.co.jpのブラックフライデーセールで52％オフの1万9600円となっている。7mm径のXWBドライバーを搭載する。",
-      "summary_bullets": [
-        "ゼンハイザーのダイナミック型カナル型有線イヤフォン「ゼンハイザー IE 300」が、Amazon.co.jpのブラックフライデーセールで52％オフの1万9600円となっている。7mm径のXWBドライバーを搭載する。"
-      ],
-      "published_at": "2026-12-04T23:15:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "23:15",
-      "is_today": false
-    },
-    {
-      "id": "cf704d77c1e9",
-      "title": "牛乳パックみたい。でも、ちゃんと持ち歩きたくなる。CMF初のポータブルスピーカー",
-      "url": "https://www.gizmodo.jp/article/2612-cmf-speaker-s-review/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/11/10/516a93ed-5b08-47de-8782-2f9ad07088e2/original.jpg?w=1200",
-      "summary": "CMF初のポータブルスピーカー「Speaker S」の使用レビュー。牛乳パックを模したデザインや重さ334gの携帯性、物理ノブの操作性を詳しく紹介します。",
-      "summary_bullets": [
-        "CMF初のポータブルスピーカー「Speaker S」の使用レビュー。牛乳パックを模したデザインや重さ334gの携帯性、物理ノブの操作性を詳しく紹介します。"
-      ],
-      "published_at": "2026-12-04T23:15:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "23:15",
-      "is_today": false
-    },
-    {
-      "id": "680b45fd00c2",
-      "title": "DAC内蔵でハイレゾ再生に対応したUSB Type-C有線イヤフォン「オーディオテクニカ ATH-CKD7NC」がセールで19％オフの7800円に",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/04/news134.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news134.jpg",
-      "summary": "ハイブリッドノイズキャンセリング機能を備えたUSB Type-C接続の有線イヤフォン「オーディオテクニカ ATH-CKD7NC」が、Amazon.co.jpのブラックフライデーセールで19％オフの7800円となっている。96kHz／24bit対応のDACを内蔵する。",
-      "summary_bullets": [
-        "ハイブリッドノイズキャンセリング機能を備えたUSB Type-C接続の有線イヤフォン「オーディオテクニカ ATH-CKD7NC」が、Amazon.co.jpのブラックフライデーセールで19％オフの7800円となっている。96kHz／24bit対応のDACを内蔵する。"
-      ],
-      "published_at": "2026-12-04T23:09:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "23:09",
-      "is_today": false
-    },
-    {
-      "id": "11c12ed18e31",
-      "title": "IP67防じん防水の大型Bluetoothスピーカー「Bose SoundLink Max」がセールで31％オフの3万9282円に",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/04/news133.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news133.jpg",
-      "summary": "Boseの大型Bluetoothポータブルスピーカー「Bose SoundLink Max」が、Amazon.co.jpのブラックフライデーセールで31％オフの3万9282円となっている。IP67の防じん防水性能と最長約20時間の連続再生に対応する。",
-      "summary_bullets": [
-        "Boseの大型Bluetoothポータブルスピーカー「Bose SoundLink Max」が、Amazon.co.jpのブラックフライデーセールで31％オフの3万9282円となっている。IP67の防じん防水性能と最長約20時間の連続再生に対応する。"
-      ],
-      "published_at": "2026-12-04T23:04:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "23:04",
-      "is_today": false
-    },
-    {
-      "id": "539c466ec57b",
-      "title": "カラビナの弱点を220円で解決。ダイソーならどこにでも吊るせます",
-      "url": "https://www.gizmodo.jp/article/2612-daiso-hook-belt-carabiner/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/gizmodo/dist/images/2026/02/18/260218_daiso_01.jpg?w=1200",
-      "summary": "スタンダードプロダクツの「フックベルトカラビナ」。マジックテープ式ベルトで、従来のカラビナが入らない場所にも吊るして、スマートにモノを持ち運べます。",
-      "summary_bullets": [
-        "スタンダードプロダクツの「フックベルトカラビナ」。マジックテープ式ベルトで、従来のカラビナが入らない場所にも吊るして、スマートにモノを持ち運べます。"
-      ],
-      "published_at": "2026-12-04T23:00:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "23:00",
-      "is_today": false
-    },
-    {
-      "id": "1a48c9fd3363",
-      "title": "スタンドにもなるリング付きの半固体モバイルバッテリー「CIO SMARTCOBY Ex05 Wireless2.2 Pro CABLE」がセールで17％オフの7480円に",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/04/news132.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news132.jpg",
-      "summary": "半固体系バッテリーセルを採用した容量1万mAhのモバイルバッテリー「CIO SMARTCOBY Ex05 Wireless2.2 Pro CABLE」が、Amazon.co.jpのブラックフライデーセールで17％オフの7480円となっている。Qi2.2のワイヤレス充電とUSB Type-Cケーブル内蔵に対応する。",
-      "summary_bullets": [
-        "半固体系バッテリーセルを採用した容量1万mAhのモバイルバッテリー「CIO SMARTCOBY Ex05 Wireless2.2 Pro CABLE」が、Amazon.co.jpのブラックフライデーセールで17％オフの7480円となっている。Qi2.2のワイヤレス充電とUSB Type-Cケーブル内蔵に対応する。"
-      ],
-      "published_at": "2026-12-04T22:57:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "22:57",
-      "is_today": false
-    },
-    {
-      "id": "1e561f56f621",
-      "title": "IP68の防じん防水に対応したスポーツ向け完全ワイヤレスイヤフォン「Anker Soundcore Sport X20」がセールで20％オフの7990円に",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/04/news131.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news131.jpg",
-      "summary": "スポーツ向けの完全ワイヤレスイヤフォン「Anker Soundcore Sport X20」が、Amazon.co.jpのブラックフライデーセールで20％オフの7990円となっている。IP68の防じん防水とノイズキャンセリングに対応する。",
-      "summary_bullets": [
-        "スポーツ向けの完全ワイヤレスイヤフォン「Anker Soundcore Sport X20」が、Amazon.co.jpのブラックフライデーセールで20％オフの7990円となっている。IP68の防じん防水とノイズキャンセリングに対応する。"
-      ],
-      "published_at": "2026-12-04T22:51:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "22:51",
-      "is_today": false
-    },
-    {
-      "id": "2ec30dd5f660",
-      "title": "最大約60時間再生できるワイヤレスヘッドフォン「Anker Soundcore Q20i」がセールで36％オフの4490円に",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/04/news130.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news130.jpg",
-      "summary": "アクティブノイズキャンセリング機能を備えたワイヤレスヘッドフォン「Anker Soundcore Q20i」が、Amazon.co.jpのブラックフライデーセールで36％オフの4490円となっている。最大約60時間の再生とマルチポイント接続に対応する。",
-      "summary_bullets": [
-        "アクティブノイズキャンセリング機能を備えたワイヤレスヘッドフォン「Anker Soundcore Q20i」が、Amazon.co.jpのブラックフライデーセールで36％オフの4490円となっている。最大約60時間の再生とマルチポイント接続に対応する。"
-      ],
-      "published_at": "2026-12-04T22:44:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "22:44",
-      "is_today": false
-    },
-    {
-      "id": "ff2b7ec66006",
-      "title": "出張や海外旅行の充電器をまとめたい人に適した1台7役の「Philips コンセント一体型モバイルバッテリー（1万5000mAh）」がセールで12％オフの8791円に",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/04/news129.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news129.jpg",
-      "summary": "ACプラグやケーブル、ワイヤレス充電機能などを1台にまとめた「Philips コンセント一体型モバイルバッテリー（1万5000mAh）」が、Amazon.co.jpのブラックフライデーセールで12％オフの8791円となっている。最大45WのUSB PD出力に対応する。",
-      "summary_bullets": [
-        "ACプラグやケーブル、ワイヤレス充電機能などを1台にまとめた「Philips コンセント一体型モバイルバッテリー（1万5000mAh）」が、Amazon.co.jpのブラックフライデーセールで12％オフの8791円となっている。最大45WのUSB PD出力に対応する。"
-      ],
-      "published_at": "2026-12-04T22:34:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "22:34",
-      "is_today": false
-    },
-    {
-      "id": "1ee9582c74d6",
-      "title": "半固体電池を採用した1万mAhモバイルバッテリー「エレコム EC-C61MN」がセールで21％オフの4940円に",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/04/news128.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news128.jpg",
-      "summary": "半固体リチウムイオン電池を採用した容量1万mAhのモバイルバッテリー「エレコム EC-C61MN」が、Amazon.co.jpのブラックフライデーセールで21％オフの4940円となっている。最大35WのUSB PD出力に対応する。",
-      "summary_bullets": [
-        "半固体リチウムイオン電池を採用した容量1万mAhのモバイルバッテリー「エレコム EC-C61MN」が、Amazon.co.jpのブラックフライデーセールで21％オフの4940円となっている。最大35WのUSB PD出力に対応する。"
-      ],
-      "published_at": "2026-12-04T22:29:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "22:29",
-      "is_today": false
-    },
-    {
-      "id": "478598a5ba47",
-      "title": "会議の議事録作りや商談メモの手間を減らしたい人に適した「Anker Soundcore Work（64GB）」がセールで35％オフの1万7490円に",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/04/news127.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news127.jpg",
-      "summary": "身に着けて使えるウェアラブル型のAIボイスレコーダー「Anker Soundcore Work（64GB）」が、Amazon.co.jpのブラックフライデーセールで35％オフの1万7490円となっている。AIによる文字起こしや要約に対応する。",
-      "summary_bullets": [
-        "身に着けて使えるウェアラブル型のAIボイスレコーダー「Anker Soundcore Work（64GB）」が、Amazon.co.jpのブラックフライデーセールで35％オフの1万7490円となっている。AIによる文字起こしや要約に対応する。"
-      ],
-      "published_at": "2026-12-04T22:22:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "22:22",
-      "is_today": false
-    },
-    {
-      "id": "1ad43163243b",
-      "title": "アウトドアや水回りでも音楽を楽しみたい人に適した防水スピーカー「Marshall Emberton III」がセールで15％オフの2万4490円に",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/04/news126.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news126.jpg",
-      "summary": "Marshallのワイヤレスポータブルスピーカー「Marshall Emberton III」が、Amazon.co.jpのブラックフライデーセールで15％オフの2万4490円となっている。IP67の防じん防水性能と最大約32時間の連続再生に対応する。",
-      "summary_bullets": [
-        "Marshallのワイヤレスポータブルスピーカー「Marshall Emberton III」が、Amazon.co.jpのブラックフライデーセールで15％オフの2万4490円となっている。IP67の防じん防水性能と最大約32時間の連続再生に対応する。"
-      ],
-      "published_at": "2026-12-04T22:16:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "22:16",
-      "is_today": false
-    },
-    {
-      "id": "6193446927a3",
-      "title": "スーパーエルニーニョが燃料を投下した｢大気の川｣がカリフォルニアを襲う。でも本番はまだ先",
-      "url": "https://www.gizmodo.jp/article/2612-super-el-nino-atmospheric-river-california/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/11/26/caa4f964-1255-4295-a9a8-77cb5cd9f4ce/original.jpg?w=1200",
-      "summary": "スーパーエルニーニョの影響でアメリカ西海岸を襲った大気の川により、サンフランシスコでは1918年の記録を108年ぶりに更新する日降水量67mmを観測しました",
-      "summary_bullets": [
-        "スーパーエルニーニョの影響でアメリカ西海岸を襲った大気の川により、サンフランシスコでは1918年の記録を108年ぶりに更新する日降水量67mmを観測しました"
-      ],
-      "published_at": "2026-12-04T22:00:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "22:00",
-      "is_today": false
-    },
-    {
-      "id": "a3465f0b243f",
-      "title": "Qi2・ケーブル内蔵・スタンド。EcoFlowのぜんぶ入りモバ充が、1,690円という狂気の価格で販売中",
-      "url": "https://www.gizmodo.jp/article/ecoflow-rapid5000-power-bank/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/04/ffcd212f-c0e2-41f9-8e76-ffe9a729f706/original.jpg?w=1200",
-      "summary": "Amazonで販売中のEcoFlow製モバイルバッテリー「RAPID5000」は、容量5,000mAhで価格1,690円。Qi2ワイヤレス充電、USB-Cケーブル内蔵、スタンド機能を備える。",
-      "summary_bullets": [
-        "Amazonで販売中のEcoFlow製モバイルバッテリー「RAPID5000」は、容量5,000mAhで価格1,690円。Qi2ワイヤレス充電、USB-Cケーブル内蔵、スタンド機能を備える。"
-      ],
-      "published_at": "2026-12-04T21:45:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "21:45",
-      "is_today": false
-    },
-    {
-      "id": "175c3fc259f2",
-      "title": "Meta、AIを主軸にハードの開発に意欲。スマホやスマートウォッチも？",
-      "url": "https://www.gizmodo.jp/article/meta-ai-hardware-development-smartphone/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/04/d3416fdd-bf47-40dd-b9f9-a8dc360112db/original.jpg?w=1200",
-      "summary": "MetaのCTOであるAndrew Bosworth氏がBloombergのポッドキャストでハードウェア展開について語り、スマートフォン様端末の検討を明らかにしている。",
-      "summary_bullets": [
-        "MetaのCTOであるAndrew Bosworth氏がBloombergのポッドキャストでハードウェア展開について語り、スマートフォン様端末の検討を明らかにしている。"
-      ],
-      "published_at": "2026-12-04T21:45:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "21:45",
-      "is_today": false
-    },
-    {
-      "id": "8880fd30d13b",
-      "title": "光るロゴ×ネオンカラー。ジャスティン・ビーバー「SKYLRK」からY2Kな有線イヤホン登場",
-      "url": "https://www.gizmodo.jp/article/skylrk-justin-bieber-wired-earphones/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/04/c9398029-cdc8-40cf-9377-8b3b6be736af/original.jpg?w=1200",
-      "summary": "ジャスティン・ビーバーのブランドSKYLRKから、12月6日に米Target限定で有線イヤホンやスピーカーが発売される。4色展開で24.99ドル。",
-      "summary_bullets": [
-        "ジャスティン・ビーバーのブランドSKYLRKから、12月6日に米Target限定で有線イヤホンやスピーカーが発売される。4色展開で24.99ドル。"
-      ],
-      "published_at": "2026-12-04T21:30:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "21:30",
-      "is_today": false
-    },
-    {
-      "id": "8af4a156378a",
-      "title": "11年目を迎えたMUTEK.JP。今年のベストアクトを語らせてほしい",
-      "url": "https://www.gizmodo.jp/article/mutek-jp-2026-best-acts/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/03/26addce8-e271-43b0-880e-6c4b67de6e1a/original.jpg?w=1200",
-      "summary": "TAKANAWA GATEWAY CITYで開催されたMUTEK.JP 2026。30組以上のアーティストの中からMax CooperやPLASTIKMANなど、特に感銘を受けた4つのベストアクトを振り返る。",
-      "summary_bullets": [
-        "TAKANAWA GATEWAY CITYで開催されたMUTEK.JP 2026。30組以上のアーティストの中からMax CooperやPLASTIKMANなど、特に感銘を受けた4つのベストアクトを振り返る。"
-      ],
-      "published_at": "2026-12-04T21:15:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "21:15",
-      "is_today": false
-    },
-    {
-      "id": "2c39c5ef98ac",
-      "title": "編集部員たちが忘れられない映画",
-      "url": "https://www.gizmodo.jp/article/editors_memorable_movies/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/03/5a83299b-620b-4d47-8e5a-5571d75fdbb7/original.jpg?w=1200",
-      "summary": "編集部員が人生観に影響を与えられた忘れられない映画を厳選して紹介する。是枝裕和監督の長編2作目『ワンダフルライフ』や、タクシー内の会話劇『Daddio』など、個性が光る7作品を取り上げる。",
-      "summary_bullets": [
-        "編集部員が人生観に影響を与えられた忘れられない映画を厳選して紹介する。是枝裕和監督の長編2作目『ワンダフルライフ』や、タクシー内の会話劇『Daddio』など、個性が光る7作品を取り上げる。"
-      ],
-      "published_at": "2026-12-04T21:00:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "21:00",
-      "is_today": false
-    },
-    {
       "id": "a54e4abef515",
       "title": "アイム・ユニバース、練馬でV2H住宅「ウーディア」公開 ヒョンデ「インスター」を住宅の非常用電源に",
       "url": "https://car.watch.impress.co.jp/docs/news/2162199.html",
@@ -928,74 +1200,6 @@
       "is_today": false
     },
     {
-      "id": "8de6da474b43",
-      "title": "ポッケに入るPC。TENKU PICO 5にAIエージェントを常駐させたい",
-      "url": "https://www.gizmodo.jp/article/2612-tenku-pico-5-ai-pc/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/04/220de506-98ba-44b1-b571-9752c938960a/original.jpg?w=1200",
-      "summary": "天空が発表した「TENKU PICO 5」は、5.5インチ画面と5つのUSBポートを備えたミニPC。価格は13万6800円で、AIエージェントの常駐や産業機器の制御用途を想定している。",
-      "summary_bullets": [
-        "天空が発表した「TENKU PICO 5」は、5.5インチ画面と5つのUSBポートを備えたミニPC。価格は13万6800円で、AIエージェントの常駐や産業機器の制御用途を想定している。"
-      ],
-      "published_at": "2026-12-04T20:40:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "20:40",
-      "is_today": false
-    },
-    {
-      "id": "60dcfa2e948b",
-      "title": "声を出さずにAIと話せる、4.5gの奥歯クリップ",
-      "url": "https://www.gizmodo.jp/article/invisispeech-tooth-silent-speech/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/04/a5021471-96e2-4425-96ce-7190dbcd9fe8/original.png?w=1200",
-      "summary": "ETHチューリッヒが開発した重さ4.5gの奥歯クリップ「InvisiSpeech」は、舌の微細な振動を読み取ってAIに指示を送ることができる。",
-      "summary_bullets": [
-        "ETHチューリッヒが開発した重さ4.5gの奥歯クリップ「InvisiSpeech」は、舌の微細な振動を読み取ってAIに指示を送ることができる。"
-      ],
-      "published_at": "2026-12-04T20:30:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "20:30",
-      "is_today": false
-    },
-    {
-      "id": "f516e9a904b4",
-      "title": "【ブラックフライデーセール】たった数秒で艶のあるスーパーアナログな音へ。究極のマスタリング・ツール、Cradle「The God Particle」が30%OFF！",
-      "url": "https://computermusic.jp/2026/12/the-god-particle-2/",
-      "media": "Computer Music Japan",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://computermusic.jp/wp-content/uploads/2025/10/The-God-Particle.jpg",
-      "summary": "たった数秒で艶のあるスーパーアナログな音へ。究極のマスタリング・ツール、Cradle「The God Particle」が30%OFFとなっています。 Cradleでは、ブラックフライデーセールを開催中です。合わせてチェ... The post 【ブラックフライデーセール】たった数秒で艶のあるスーパーアナログな音へ。究極のマスタリング・ツール、Cradle「The God Particle」が30%OFF！ first appeared on Computer Music Japan .",
-      "summary_bullets": [
-        "たった数秒で艶のあるスーパーアナログな音へ。究極のマスタリング・ツール、Cradle「The God Particle」が30%OFFとなっています。 Cradleでは、ブラックフライデーセールを開催中です。合わせてチェ... The post 【ブラックフライデーセール】たった数秒で艶のあるスーパーアナログな音へ。究極のマスタリング・ツール、Crad..."
-      ],
-      "published_at": "2026-12-04T20:23:17+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "20:23",
-      "is_today": false
-    },
-    {
-      "id": "276e89815e47",
-      "title": "ガザから伝え続けた記者たちの記録。『インサイド・ガザ 封鎖の内側から』来日インタビュー",
-      "url": "https://www.gizmodo.jp/article/movie_inside-gaza_interview/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/04/71b4b4e4-fb7c-48f2-88f5-81345b212682/original.jpg?w=1200",
-      "summary": "国際メディアの立ち入りが制限される中、AFP通信のガザ支局に所属する4人のジャーナリストが200日近くにわたって命がけで撮影した映像をもとに制作されたドキュメンタリー映画『インサイド・ガザ 封鎖の内側から』が全国で公開されている。",
-      "summary_bullets": [
-        "国際メディアの立ち入りが制限される中、AFP通信のガザ支局に所属する4人のジャーナリストが200日近くにわたって命がけで撮影した映像をもとに制作されたドキュメンタリー映画『インサイド・ガザ 封鎖の内側から』が全国で公開されている。"
-      ],
-      "published_at": "2026-12-04T20:15:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "20:15",
-      "is_today": false
-    },
-    {
       "id": "0516d03ffcf5",
       "title": "ZOZO、取引先1506社の振込口座情報も漏えい　開発環境、顧客データはマスキングも他は対象外",
       "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003745/",
@@ -1010,23 +1214,6 @@
       "published_at": "2026-12-04T20:12:00+09:00",
       "published_date": "2026-12-04",
       "published_time": "20:12",
-      "is_today": false
-    },
-    {
-      "id": "5bc6da9ec57f",
-      "title": "メリークリスマス!! ニコンが待望の高性能APS-Cミラーレス一眼「Z70」発売",
-      "url": "https://www.gizmodo.jp/article/nikon-z70/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/04/bb1c5090-f25a-4a5d-a89b-1da46b84c376/original.jpg?w=1200",
-      "summary": "ニコンがAPS-Cミラーレスカメラ「Z70」を12月25日に発売。価格は本体のみで34万9800円、予約は12月10日開始。4000万画素センサーやダブルスロット、デジタルテレコンを搭載しています。",
-      "summary_bullets": [
-        "ニコンがAPS-Cミラーレスカメラ「Z70」を12月25日に発売。価格は本体のみで34万9800円、予約は12月10日開始。4000万画素センサーやダブルスロット、デジタルテレコンを搭載しています。"
-      ],
-      "published_at": "2026-12-04T20:00:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "20:00",
       "is_today": false
     },
     {
@@ -1200,23 +1387,6 @@
       "is_today": false
     },
     {
-      "id": "f952a053b719",
-      "title": "【ブラックフライデーセール】曲作りのプロセスを加速させ制作のアイディアを得ることができる最新のエレキギター音源、Native Instruments「SESSION GUITARIST – ELECTRIC MINT」が50%OFF！",
-      "url": "https://computermusic.jp/2026/12/session-guitarist-electric-mint-2/",
-      "media": "Computer Music Japan",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://computermusic.jp/wp-content/uploads/2022/11/unnamed-7-700x552-1.webp",
-      "summary": "曲作りのプロセスを加速させ制作のアイディアを得ることができる最新のエレキギター音源、Native Instruments「SESSION GUITARIST – ELECTRIC MINT」が50%OFFとな... The post 【ブラックフライデーセール】曲作りのプロセスを加速させ制作のアイディアを得ることができる最新のエレキギター音源、Native Instruments「SESSION GUITARIST – ELECTRIC MINT」が50%OFF！ first appeared on Computer Music Japan .",
-      "summary_bullets": [
-        "曲作りのプロセスを加速させ制作のアイディアを得ることができる最新のエレキギター音源、Native Instruments「SESSION GUITARIST – ELECTRIC MINT」が50%OFFとな... The post 【ブラックフライデーセール】曲作りのプロセスを加速させ制作のアイディアを得ることができる最新のエレキギター音源、Nati..."
-      ],
-      "published_at": "2026-12-04T17:09:25+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "17:09",
-      "is_today": false
-    },
-    {
       "id": "69bd7b0043bd",
       "title": "百里基地航空祭が12月6日（日）に開催 F-35とF-2が機動飛行",
       "url": "https://dc.watch.impress.co.jp/docs/news/event/2162085.html",
@@ -1231,23 +1401,6 @@
       "published_at": "2026-12-04T17:07:12+09:00",
       "published_date": "2026-12-04",
       "published_time": "17:07",
-      "is_today": false
-    },
-    {
-      "id": "fadb6a6fc12a",
-      "title": "【ブラックフライデーセール】圧倒的な表現力を持つハーモニカ音源、BEST SERVICE「CHRIS HEIN CHROMATIC HARMONICA」が50%OFF！",
-      "url": "https://computermusic.jp/2026/12/chris-hein-chromatic-harmonica/",
-      "media": "Computer Music Japan",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://computermusic.jp/wp-content/uploads/2023/09/ch-harmonica-500x500-606.jpg",
-      "summary": "圧倒的な表現力を持つハーモニカ音源、BEST SERVICE「CHRIS HEIN CHROMATIC HARMONICAが50%OFFとなっています。 Best Serviceではサイバーシーズンセールを開催中です。合... The post 【ブラックフライデーセール】圧倒的な表現力を持つハーモニカ音源、BEST SERVICE「CHRIS HEIN CHROMATIC HARMONICA」が50%OFF！ first appeared on Computer Music Japan .",
-      "summary_bullets": [
-        "圧倒的な表現力を持つハーモニカ音源、BEST SERVICE「CHRIS HEIN CHROMATIC HARMONICAが50%OFFとなっています。 Best Serviceではサイバーシーズンセールを開催中です。合... The post 【ブラックフライデーセール】圧倒的な表現力を持つハーモニカ音源、BEST SERVICE「CHRIS HEI..."
-      ],
-      "published_at": "2026-12-04T17:05:37+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "17:05",
       "is_today": false
     },
     {
@@ -1282,23 +1435,6 @@
       "published_at": "2026-12-04T17:00:00+09:00",
       "published_date": "2026-12-04",
       "published_time": "17:00",
-      "is_today": false
-    },
-    {
-      "id": "173fe97e7ec6",
-      "title": "【12/5まで】ハンス・ジマーとタッグを組んで生まれ変わった高精度moogシンセサイザーエミュレーション、Synapse Audio「The Legend HZ」が11%OFF！",
-      "url": "https://computermusic.jp/2026/12/synapse-audio-the-legend-hz/",
-      "media": "Computer Music Japan",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://computermusic.jp/wp-content/uploads/2024/05/LegendHZGui1.webp",
-      "summary": "ハンス・ジマーとタッグを組んで生まれ変わった高精度moogシンセサイザーエミュレーション、Synapse Audio「The Legend HZ」が11%OFFとなっています。 Synapse Audioでは、ブラックフ... The post 【12/5まで】ハンス・ジマーとタッグを組んで生まれ変わった高精度moogシンセサイザーエミュレーション、Synapse Audio「The Legend HZ」が11%OFF！ first appeared on Computer Music Japan .",
-      "summary_bullets": [
-        "ハンス・ジマーとタッグを組んで生まれ変わった高精度moogシンセサイザーエミュレーション、Synapse Audio「The Legend HZ」が11%OFFとなっています。 Synapse Audioでは、ブラックフ... The post 【12/5まで】ハンス・ジマーとタッグを組んで生まれ変わった高精度moogシンセサイザーエミュレーション、S..."
-      ],
-      "published_at": "2026-12-04T16:54:13+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "16:54",
       "is_today": false
     },
     {
@@ -1801,7 +1937,7 @@
       "media": "PC Watch",
       "genre": "tech",
       "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2161/978/1.jpg",
+      "thumbnail": "https://pc.watch.impress.co.jp/include/common/p01/images/logo/pcw.1200.png",
       "summary": "総パラメータ数が半分以下ながら、「Qwen3.6-35B-A3B」をおおむね上回るとするLLMが登場した。OpenBMBは12月3日(中国時間)、スマートフォンやPC上のエージェント向けモデル「MiniCPM5-15B-A2.5B」をオープンウェイト(モデルの重み)として公開した。Hugging FaceおよびModelScopeからダウンロードでき、ライセンスはApache 2.0で、商用利用も可能。",
       "summary_bullets": [
         "総パラメータ数が半分以下ながら、「Qwen3.6-35B-A3B」をおおむね上回るとするLLMが登場した。OpenBMBは12月3日(中国時間)、スマートフォンやPC上のエージェント向けモデル「MiniCPM5-15B-A2.5B」をオープンウェイト(モデルの重み)として公開した。Hugging FaceおよびModelScopeからダウンロードでき、..."
@@ -1971,7 +2107,7 @@
       "media": "PC Watch",
       "genre": "tech",
       "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2161/953/05.jpg",
+      "thumbnail": "https://pc.watch.impress.co.jp/include/common/p01/images/logo/pcw.1200.png",
       "summary": "Amazonにおいて、11月30日から12月7日までブラックフライデーセールが開催されている。セールでは、レッドブルのエナジードリンク「レッドブル エナジードリンク 250ml×24本」が、直近価格の1,319円引きとなる3,490円で販売されている。1本あたりの価格は約145円。",
       "summary_bullets": [
         "Amazonにおいて、11月30日から12月7日までブラックフライデーセールが開催されている。セールでは、レッドブルのエナジードリンク「レッドブル エナジードリンク 250ml×24本」が、直近価格の1,319円引きとなる3,490円で販売されている。1本あたりの価格は約145円。"
@@ -2073,7 +2209,7 @@
       "media": "PC Watch",
       "genre": "tech",
       "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2161/923/04.jpg",
+      "thumbnail": "https://pc.watch.impress.co.jp/include/common/p01/images/logo/pcw.1200.png",
       "summary": "Amazonでは、11月30日から12月7日までブラックフライデーセールを開催中だ。セールでは、ロジクールのゲーミングマウス「G PRO X2 SUPERSTRIKE(G-PPD-004WL-STRKd)」が、直近価格の6,520円引きとなる1万9,980円で購入できる。セール割引で4,520円引かれているほか、12月7日まで利用可能な2,000円引きクーポンも併用することで、2万円未満の価格まで引き下げられている。",
       "summary_bullets": [
         "Amazonでは、11月30日から12月7日までブラックフライデーセールを開催中だ。セールでは、ロジクールのゲーミングマウス「G PRO X2 SUPERSTRIKE(G-PPD-004WL-STRKd)」が、直近価格の6,520円引きとなる1万9,980円で購入できる。セール割引で4,520円引かれているほか、12月7日まで利用可能な2,000円引き..."
@@ -2506,346 +2642,6 @@
       "published_at": "2026-12-04T08:04:00+09:00",
       "published_date": "2026-12-04",
       "published_time": "08:04",
-      "is_today": false
-    },
-    {
-      "id": "374f51adaadc",
-      "title": "「無視してはならない」――Cloudflare CEOが警鐘　OpenAI、Googleら8社が「ポスト量子暗号」への早期移行を支持",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003708/",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/04/2000003708/10013742/2048",
-      "summary": "OpenAIやAnthropic、Googleなど米テック大手8社は、ポスト量子暗号への早期移行を促す米政府の指針を支持する共同声明を発表した。",
-      "summary_bullets": [
-        "OpenAIやAnthropic、Googleなど米テック大手8社は、ポスト量子暗号への早期移行を促す米政府の指針を支持する共同声明を発表した。"
-      ],
-      "published_at": "2026-12-04T08:00:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "08:00",
-      "is_today": false
-    },
-    {
-      "id": "5aa607447185",
-      "title": "鉄道データをどう守り、AIの変更をどう追う？　Autodesk最高信頼責任者に聞く",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news005.html",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://image.itmedia.co.jp/mn/articles/2612/04/cover_news005.jpg",
-      "summary": "鉄道インフラのデジタル化が進み、設計から施工、運用／保守までのデータ連携が広がる一方、サイバー攻撃への備えやデータの信頼性確保が重要になっている。さらにAIエージェントが設計データを変更する時代には、誰が何を変更したのかを追跡する仕組みも欠かせない。Autodesk 最高信頼責任者に、データ保護の考え方やAIの透明性を確保する取り組みについて聞いた。",
-      "summary_bullets": [
-        "鉄道インフラのデジタル化が進み、設計から施工、運用／保守までのデータ連携が広がる一方、サイバー攻撃への備えやデータの信頼性確保が重要になっている。さらにAIエージェントが設計データを変更する時代には、誰が何を変更したのかを追跡する仕組みも欠かせない。Autodesk 最高信頼責任者に、データ保護の考え方やAIの透明性を確保する取り組みについて聞いた。"
-      ],
-      "published_at": "2026-12-04T08:00:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "08:00",
-      "is_today": false
-    },
-    {
-      "id": "34baf1e27b2e",
-      "title": "NVIDIAのフアンCEO、米上院公聴会で自社AI半導体の中国密輸の存在を認める　トランプ大統領はSNSで擁護",
-      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003710/",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://www.itmedia.co.jp/news/article/ogp/2612/04/2000003710/10013750/2048",
-      "summary": "NVIDIAのジェンスン・フアンCEOは12月3日、米上院銀行委員会の公聴会で証言し、自社製AI半導体を搭載したコンピュータが中国へ密輸されているとの認識を公に認めた。超党派の議員から厳しい追及を受ける一方、トランプ大統領はSNSでフアン氏を「ベーブ・ルース」と称賛し擁護した。",
-      "summary_bullets": [
-        "NVIDIAのジェンスン・フアンCEOは12月3日、米上院銀行委員会の公聴会で証言し、自社製AI半導体を搭載したコンピュータが中国へ密輸されているとの認識を公に認めた。超党派の議員から厳しい追及を受ける一方、トランプ大統領はSNSでフアン氏を「ベーブ・ルース」と称賛し擁護した。"
-      ],
-      "published_at": "2026-12-04T07:48:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "07:48",
-      "is_today": false
-    },
-    {
-      "id": "52c573dc2f31",
-      "title": "初めての干し柿作りチャレンジは失敗",
-      "url": "https://kaden.watch.impress.co.jp/docs/column/puko/2161650.html",
-      "media": "家電 Watch",
-      "genre": "appliance",
-      "genre_name": "家電・ライフ",
-      "thumbnail": "https://kaden.watch.impress.co.jp/img/kdw/list/2161/650/001.jpg",
-      "summary": "子供の頃から、私はドライフルーツが大好きである。",
-      "summary_bullets": [
-        "子供の頃から、私はドライフルーツが大好きである。"
-      ],
-      "published_at": "2026-12-04T07:04:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "07:04",
-      "is_today": false
-    },
-    {
-      "id": "da7504ea7b7b",
-      "title": "日沼諭史の「AI活用入門塾」 Anthropicのエージェント「Claude Duet」が登場、どんな風に使える？",
-      "url": "https://ai.watch.impress.co.jp/docs/serial/beginner/2161471.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2161/471/0100.jpg",
-      "summary": "今や当たり前の存在になってきたスマホやパソコンで使えるAIツール。まだ本格的に触れたことがない人でも、便利に使いこなすためのヒントをお届けします。",
-      "summary_bullets": [
-        "今や当たり前の存在になってきたスマホやパソコンで使えるAIツール。まだ本格的に触れたことがない人でも、便利に使いこなすためのヒントをお届けします。"
-      ],
-      "published_at": "2026-12-04T07:00:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "07:00",
-      "is_today": false
-    },
-    {
-      "id": "03fc8afa22b8",
-      "title": "岡嶋和幸の「あとで買う」 2,044点目：中身を保護しながら整理できるパッキングニット - デジカメ Watch",
-      "url": "https://dc.watch.impress.co.jp/docs/column/okajima/2161802.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2161/802/01.jpg",
-      "summary": "ネットショップのカートの中にある「あとで買う」には、様子見をしているなど気になるアイテムがたくさん入っています。この連載では、フォトライフに関連する製品を中心にその中身をお届けします。どのような物に興味を持ち、どのような視点で選んでいるのかなど、日々の物欲をお楽しみください。",
-      "summary_bullets": [
-        "ネットショップのカートの中にある「あとで買う」には、様子見をしているなど気になるアイテムがたくさん入っています。この連載では、フォトライフに関連する製品を中心にその中身をお届けします。どのような物に興味を持ち、どのような視点で選んでいるのかなど、日々の物欲をお楽しみください。"
-      ],
-      "published_at": "2026-12-04T07:00:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "07:00",
-      "is_today": false
-    },
-    {
-      "id": "5cb856c5f333",
-      "title": "リモート全盛でも「出社率9割」　任天堂・スクエニのCG担う企業が福岡・天神を選んだワケ",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/04/news039.html",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://image.itmedia.co.jp/business/articles/2612/04/cover_news039.jpg",
-      "summary": "任天堂やスクウェア・エニックスなど人気ゲームシリーズのCG制作に携わる企業D・A・Gは、約250人のクリエイターを東京と福岡に半数ずつ配置し、ゲーム開発の中枢を福岡に置く。再開発「天神ビッグバン」第1号のランドマークビルへ移転後、求職者の反応が激変し出社率は9割を超えたという。札幌・大阪・沖縄を抑えてなぜ福岡なのか？ オフィス街の博多ではなくなぜ天神なのか？ 同社の人材確保の戦略を、四ヶ所鉄矢執行役員に聞いた。",
-      "summary_bullets": [
-        "任天堂やスクウェア・エニックスなど人気ゲームシリーズのCG制作に携わる企業D・A・Gは、約250人のクリエイターを東京と福岡に半数ずつ配置し、ゲーム開発の中枢を福岡に置く。再開発「天神ビッグバン」第1号のランドマークビルへ移転後、求職者の反応が激変し出社率は9割を超えたという。札幌・大阪・沖縄を抑えてなぜ福岡なのか？ オフィス街の博多ではなくなぜ天神な..."
-      ],
-      "published_at": "2026-12-04T07:00:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "07:00",
-      "is_today": false
-    },
-    {
-      "id": "93b300e59392",
-      "title": "簡単デリ風「タコとブロッコリーのハニーマスタードサラダ」",
-      "url": "https://kaden.watch.impress.co.jp/docs/column/precooking/2161296.html",
-      "media": "家電 Watch",
-      "genre": "appliance",
-      "genre_name": "家電・ライフ",
-      "thumbnail": "https://kaden.watch.impress.co.jp/img/kdw/list/2161/296/top.jpg",
-      "summary": "疲れて帰ってきた日も、冷凍ブロッコリーを使うと手軽に野菜を食べられます。今回は、粒マスタードをピリッと効かせたデリ風の「タコとブロッコリーのハニーマスタードサラダ」を紹介します。パンにのせて食べるのもおすすめです。",
-      "summary_bullets": [
-        "疲れて帰ってきた日も、冷凍ブロッコリーを使うと手軽に野菜を食べられます。今回は、粒マスタードをピリッと効かせたデリ風の「タコとブロッコリーのハニーマスタードサラダ」を紹介します。パンにのせて食べるのもおすすめです。"
-      ],
-      "published_at": "2026-12-04T06:30:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "06:30",
-      "is_today": false
-    },
-    {
-      "id": "12e9ff7440a8",
-      "title": "DDR5 48GB×2枚が2025年夏の8倍超で31万円に！メモリ高騰が秋に再燃",
-      "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2161822.html",
-      "media": "PC Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2161/822/PC00007.jpg",
-      "summary": "2025年後半からPC業界で衝撃が走っている“メモリとストレージの高騰”。2026年1月後半にはメモリの値動きが横ばいとなり、「値上がりの頂点は超えた」かに見えた。 しかし、その後にいったん落ち着いた価格は秋口から再び急騰している。 ここでは、2025年6月から2026年11月までの価格推移をまとめている。",
-      "summary_bullets": [
-        "2025年後半からPC業界で衝撃が走っている“メモリとストレージの高騰”。2026年1月後半にはメモリの値動きが横ばいとなり、「値上がりの頂点は超えた」かに見えた。 しかし、その後にいったん落ち着いた価格は秋口から再び急騰している。 ここでは、2025年6月から2026年11月までの価格推移をまとめている。"
-      ],
-      "published_at": "2026-12-04T06:24:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "06:24",
-      "is_today": false
-    },
-    {
-      "id": "5ab4a7d74e58",
-      "title": "【西川和久の不定期コラム】メモリ128GBのミニPC「GEEKOM AI PC A9 Mega」でInkling 2 Miniを動かしてみた",
-      "url": "https://pc.watch.impress.co.jp/docs/column/nishikawa/2161659.html",
-      "media": "PC Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2161/659/H00.jpg",
-      "summary": "【西川和久の不定期コラム】メモリ128GBのミニPC「GEEKOM AI PC A9 Mega」でInkling 2 Miniを動かしてみた",
-      "summary_bullets": [
-        "（本文リンク先をご覧ください）"
-      ],
-      "published_at": "2026-12-04T06:12:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "06:12",
-      "is_today": false
-    },
-    {
-      "id": "2c052b57e160",
-      "title": "【やじうまミニレビュー】専属の同時通訳者を持ち歩ける!? SIM対応AIレコーダー「iFLYTEK S6」",
-      "url": "https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2161600.html",
-      "media": "PC Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2161/600/mw_ifs6_01.jpg",
-      "summary": "【やじうまミニレビュー】専属の同時通訳者を持ち歩ける!? SIM対応AIレコーダー「iFLYTEK S6」",
-      "summary_bullets": [
-        "（本文リンク先をご覧ください）"
-      ],
-      "published_at": "2026-12-04T06:06:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "06:06",
-      "is_today": false
-    },
-    {
-      "id": "71d5d6fa7d1e",
-      "title": "Amazonがライフや成城石井など提携ネットスーパーを終了、一本化へ",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2161785.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2161/785/cont11.jpg",
-      "summary": "アマゾンジャパンは、スーパーと提携している提携ネットスーパーを数カ月以内に終了し、「Amazonネットスーパー」に統合すると発表した。",
-      "summary_bullets": [
-        "アマゾンジャパンは、スーパーと提携している提携ネットスーパーを数カ月以内に終了し、「Amazonネットスーパー」に統合すると発表した。"
-      ],
-      "published_at": "2026-12-04T06:00:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "06:00",
-      "is_today": false
-    },
-    {
-      "id": "ca4f36577f95",
-      "title": "カメラバカにつける薬 in デジカメ Watch：どれだけ注意しても本当に何回か間違えました",
-      "url": "https://dc.watch.impress.co.jp/docs/comic/clinic/2161695.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2161/695/list.jpg",
-      "summary": "カメラバカにつける薬 in デジカメ Watch：どれだけ注意しても本当に何回か間違えました",
-      "summary_bullets": [
-        "（本文リンク先をご覧ください）"
-      ],
-      "published_at": "2026-12-04T06:00:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "06:00",
-      "is_today": false
-    },
-    {
-      "id": "7b98153b5662",
-      "title": "2026年App Store Awards受賞の「setlog」「ダレカレ」、開発者が明かす体験づくりのこだわり",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2161649.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2161/649/sa.jpg",
-      "summary": "アップルは3日、2026年の「App Store Awards」受賞作を発表した。これにあわせ、カルチャーインパクト部門を受賞したアプリ「setlog」とゲーム「ダレカレ」の開発者が、それぞれの開発の背景やこだわりを語った。",
-      "summary_bullets": [
-        "アップルは3日、2026年の「App Store Awards」受賞作を発表した。これにあわせ、カルチャーインパクト部門を受賞したアプリ「setlog」とゲーム「ダレカレ」の開発者が、それぞれの開発の背景やこだわりを語った。"
-      ],
-      "published_at": "2026-12-04T00:01:29+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "00:01",
-      "is_today": false
-    },
-    {
-      "id": "253ee8546cbe",
-      "title": "[石川温の「スマホ業界 Watch」]値上げ続くスマホ、総務省会議でソフトバンクが端末割引の「原則規制なし」を提案",
-      "url": "https://k-tai.watch.impress.co.jp/docs/column/ishikawa/2161743.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2161/743/02.jpg",
-      "summary": "12月1日、総務省において「情報通信行政・郵政行政審議会 電気通信事業部会 市場検証委員会 利用者視点を踏まえたモバイル市場の検証に関する専門委員会（第11回）」が開催された。",
-      "summary_bullets": [
-        "12月1日、総務省において「情報通信行政・郵政行政審議会 電気通信事業部会 市場検証委員会 利用者視点を踏まえたモバイル市場の検証に関する専門委員会（第11回）」が開催された。"
-      ],
-      "published_at": "2026-12-04T00:00:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "00:00",
-      "is_today": false
-    },
-    {
-      "id": "dfdfe47a1d79",
-      "title": "ドローンを人手不足の解消に、インフラ点検から宅配まで　KDDIスマートドローンが描く「空のフィジカルAI」",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2161468.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2161/468/133.jpg",
-      "summary": "「ドローンは『空のフィジカルAI』。この知見をロボットや自動運転にも広げていく」と語るのは、KDDIスマートドローンの博野雅文社長だ。3日、都内で開催されたイベント「KDDI SmartDrone CONNECT 2026」で、KDDIスマートドローンは、ドローンを「チャーター」する新たなサービスなどを発表した。",
-      "summary_bullets": [
-        "「ドローンは『空のフィジカルAI』。この知見をロボットや自動運転にも広げていく」と語るのは、KDDIスマートドローンの博野雅文社長だ。3日、都内で開催されたイベント「KDDI SmartDrone CONNECT 2026」で、KDDIスマートドローンは、ドローンを「チャーター」する新たなサービスなどを発表した。"
-      ],
-      "published_at": "2026-12-04T00:00:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "00:00",
-      "is_today": false
-    },
-    {
-      "id": "aafaabfa456d",
-      "title": "[てっぱんアプリ！] Android標準の「時計」アプリ、実は高機能。音楽・ラジオでアラーム、健康的な睡眠のサポート",
-      "url": "https://k-tai.watch.impress.co.jp/docs/column/teppan/2161018.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2161/018/thumbnail.jpg",
-      "summary": "スマホを、もっと楽しく快適に使うには、アプリを活用しよう。本コーナーでは、続々登場する旬なアプリの中から編集部が厳選した、スマホユーザー必携の“てっぱん”アプリをご紹介します！",
-      "summary_bullets": [
-        "スマホを、もっと楽しく快適に使うには、アプリを活用しよう。本コーナーでは、続々登場する旬なアプリの中から編集部が厳選した、スマホユーザー必携の“てっぱん”アプリをご紹介します！"
-      ],
-      "published_at": "2026-12-04T00:00:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "00:00",
-      "is_today": false
-    },
-    {
-      "id": "da9ad74942dc",
-      "title": "スバルの整備士の技術大会「スバル世界技術コンクール2026」レポート 過去最大16か国・地域の代表選手が参加",
-      "url": "https://car.watch.impress.co.jp/docs/news/2161730.html",
-      "media": "Car Watch",
-      "genre": "car",
-      "genre_name": "自動車・モビリティ",
-      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2161/730/001.jpg",
-      "summary": "スバルは販売会社に所属する自動車整備士の人材育成に力を入れているメーカーである。特徴としては通常の整備技術教育とは別に、モータースポーツなど実践の場を通じて人材を育成する取り組みを行なっているところ。代表的なものではニュルブルクリンク24時間レースへの派遣がある。これは全国の販売会社から高度な技術資格を持つ整備士を選抜して、レースのメカニックとして派遣。また全日本ラリー選手権でも同様の取り組みを行なっていて、さらに販売会社独自の活動として、GR86/BRZカップへのメカニック派遣も行なっている。",
-      "summary_bullets": [
-        "スバルは販売会社に所属する自動車整備士の人材育成に力を入れているメーカーである。特徴としては通常の整備技術教育とは別に、モータースポーツなど実践の場を通じて人材を育成する取り組みを行なっているところ。代表的なものではニュルブルクリンク24時間レースへの派遣がある。これは全国の販売会社から高度な技術資格を持つ整備士を選抜して、レースのメカニックとして派遣..."
-      ],
-      "published_at": "2026-12-04T00:00:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "00:00",
-      "is_today": false
-    },
-    {
-      "id": "dce97b9c0362",
-      "title": "日産、横浜市、神戸市、多摩市で自動運転モビリティサービスの実証実験 誰もが自由に移動できる社会の実現を目指す",
-      "url": "https://car.watch.impress.co.jp/docs/news/2161388.html",
-      "media": "Car Watch",
-      "genre": "car",
-      "genre_name": "自動車・モビリティ",
-      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2161/388/001.jpg",
-      "summary": "日産自動車は12月1日、東京都および多摩市、京王自動車と連携し、多摩市の諏訪・永山地区において自動運転モビリティサービスの実証実験を実施（2027年2月2日～2月26日）すると発表した。神奈川県横浜市、兵庫県神戸市とともに、東京都多摩市の3都市で自動運転モビリティサービスの実証実験を行なう。",
-      "summary_bullets": [
-        "日産自動車は12月1日、東京都および多摩市、京王自動車と連携し、多摩市の諏訪・永山地区において自動運転モビリティサービスの実証実験を実施（2027年2月2日～2月26日）すると発表した。神奈川県横浜市、兵庫県神戸市とともに、東京都多摩市の3都市で自動運転モビリティサービスの実証実験を行なう。"
-      ],
-      "published_at": "2026-12-04T00:00:00+09:00",
-      "published_date": "2026-12-04",
-      "published_time": "00:00",
-      "is_today": false
-    },
-    {
-      "id": "ba84a0ebc601",
-      "title": "アップル、2026年「App Store Awards」受賞作17本を発表――「アークナイツ：エンドフィールド」など",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2161815.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2161/815/AppStoreAward.png",
-      "summary": "アップルは3日、2026年の「App Store Awards」受賞作17本を発表した。全世界のApp Storeエディターが45本のファイナリストから、技術面やデザイン、実生活への影響を基準に各プラットフォームの代表作を選出した。",
-      "summary_bullets": [
-        "アップルは3日、2026年の「App Store Awards」受賞作17本を発表した。全世界のApp Storeエディターが45本のファイナリストから、技術面やデザイン、実生活への影響を基準に各プラットフォームの代表作を選出した。"
-      ],
-      "published_at": "2026-12-03T23:42:11+09:00",
-      "published_date": "2026-12-03",
-      "published_time": "23:42",
       "is_today": false
     }
   ]
