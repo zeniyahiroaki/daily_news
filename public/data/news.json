@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-18T01:47:39.905007+09:00",
-  "generated_at_formatted": "2026/12/18 01:47",
+  "generated_at": "2026-12-18T07:22:18.163121+09:00",
+  "generated_at_formatted": "2026/12/18 07:22",
   "target_date": "2026-12-18",
   "yesterday_date": "2026-12-17",
-  "total_articles": 190,
-  "today_articles_count": 6,
+  "total_articles": 181,
+  "today_articles_count": 24,
   "genres": [
     {
       "id": "all",
       "name": "すべて",
-      "count": 190
+      "count": 181
     },
     {
       "id": "tech",
       "name": "テクノロジー・AI",
-      "count": 82
+      "count": 78
     },
     {
       "id": "mobile",
@@ -24,12 +24,12 @@
     {
       "id": "camera",
       "name": "カメラ・写真",
-      "count": 20
+      "count": 15
     },
     {
       "id": "music",
       "name": "音楽・DJ",
-      "count": 13
+      "count": 12
     },
     {
       "id": "car",
@@ -39,10 +39,316 @@
     {
       "id": "appliance",
       "name": "家電・ライフ",
-      "count": 8
+      "count": 9
     }
   ],
   "articles": [
+    {
+      "id": "d6a96da8bb9a",
+      "title": "ストレス発散しながら年末準備。クリスマスリース作りで癒される",
+      "url": "https://kaden.watch.impress.co.jp/docs/column/puko/2165800.html",
+      "media": "家電 Watch",
+      "genre": "appliance",
+      "genre_name": "家電・ライフ",
+      "thumbnail": "https://kaden.watch.impress.co.jp/img/kdw/list/2165/800/0.jpg",
+      "summary": "師走も後半、非常に忙しい。何が忙しいのか分からないくらいに忙しい。実際はそんなに忙しくもなく、ただ年々加速する時間の早さに飲み込まれているだけかもしれないとも思うのだけど、もうとにかくバタバタのヘトヘトである。",
+      "summary_bullets": [
+        "師走も後半、非常に忙しい。何が忙しいのか分からないくらいに忙しい。実際はそんなに忙しくもなく、ただ年々加速する時間の早さに飲み込まれているだけかもしれないとも思うのだけど、もうとにかくバタバタのヘトヘトである。"
+      ],
+      "published_at": "2026-12-18T07:04:00+09:00",
+      "published_date": "2026-12-18",
+      "published_time": "07:04",
+      "is_today": true
+    },
+    {
+      "id": "10735180d1da",
+      "title": "日沼諭史の「AI活用入門塾」 Claudeの「探索」がWebサイトやアプリのヒントに。トークンも節約できそう",
+      "url": "https://ai.watch.impress.co.jp/docs/serial/beginner/2164432.html",
+      "media": "AI Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2164/432/0100.jpg",
+      "summary": "今や当たり前の存在になってきたスマホやパソコンで使えるAIツール。まだ本格的に触れたことがない人でも、便利に使いこなすためのヒントをお届けします。",
+      "summary_bullets": [
+        "今や当たり前の存在になってきたスマホやパソコンで使えるAIツール。まだ本格的に触れたことがない人でも、便利に使いこなすためのヒントをお届けします。"
+      ],
+      "published_at": "2026-12-18T07:00:00+09:00",
+      "published_date": "2026-12-18",
+      "published_time": "07:00",
+      "is_today": true
+    },
+    {
+      "id": "535567795ceb",
+      "title": "岡嶋和幸の「あとで買う」 2,058点目：上位機並みの実力を持つフルサイズエントリー - デジカメ Watch",
+      "url": "https://dc.watch.impress.co.jp/docs/column/okajima/2165843.html",
+      "media": "デジカメ Watch",
+      "genre": "camera",
+      "genre_name": "カメラ・写真",
+      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2165/843/01.jpg",
+      "summary": "ネットショップのカートの中にある「あとで買う」には、様子見をしているなど気になるアイテムがたくさん入っています。この連載では、フォトライフに関連する製品を中心にその中身をお届けします。どのような物に興味を持ち、どのような視点で選んでいるのかなど、日々の物欲をお楽しみください。",
+      "summary_bullets": [
+        "ネットショップのカートの中にある「あとで買う」には、様子見をしているなど気になるアイテムがたくさん入っています。この連載では、フォトライフに関連する製品を中心にその中身をお届けします。どのような物に興味を持ち、どのような視点で選んでいるのかなど、日々の物欲をお楽しみください。"
+      ],
+      "published_at": "2026-12-18T07:00:00+09:00",
+      "published_date": "2026-12-18",
+      "published_time": "07:00",
+      "is_today": true
+    },
+    {
+      "id": "9d8acb400bd1",
+      "title": "RFレンズで残したいきらきら子どもポートレート[Sponsored]",
+      "url": "https://dc.watch.impress.co.jp/docs/topic/special/2165104.html",
+      "media": "デジカメ Watch",
+      "genre": "camera",
+      "genre_name": "カメラ・写真",
+      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2165/104/00.jpg",
+      "summary": "子どもの輝かしい今を、ありのまま美しく写真として残したい。その思いを確かな形にしてくれるのが「EOS R6 Mark III」と描写力抜群のRFレンズ。ここでは、今井しのぶさんが厳選した4本のレンズとともに心強いRFシステムの魅力を紹介していきます。",
+      "summary_bullets": [
+        "子どもの輝かしい今を、ありのまま美しく写真として残したい。その思いを確かな形にしてくれるのが「EOS R6 Mark III」と描写力抜群のRFレンズ。ここでは、今井しのぶさんが厳選した4本のレンズとともに心強いRFシステムの魅力を紹介していきます。"
+      ],
+      "published_at": "2026-12-18T07:00:00+09:00",
+      "published_date": "2026-12-18",
+      "published_time": "07:00",
+      "is_today": true
+    },
+    {
+      "id": "afe617e608d6",
+      "title": "物をつかんだ手応えまで再現。ロボットの操縦、ここまできたか…",
+      "url": "https://www.gizmodo.jp/article/v-sido-bilateral-topodualarm-robot-kit/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/02/f6e6f8f9-efb5-4501-9bcb-eda45c22c3b3/original.jpg?w=1200",
+      "summary": "アスラテックと東海林ファジィロボット研究所が開発した両腕ロボット操縦キットは、力覚フィードバックにより物をつかむ手応えを再現する。価格は税込96万8000円で、AI学習用のデータ収集や作業の習得範囲を広げる。",
+      "summary_bullets": [
+        "アスラテックと東海林ファジィロボット研究所が開発した両腕ロボット操縦キットは、力覚フィードバックにより物をつかむ手応えを再現する。価格は税込96万8000円で、AI学習用のデータ収集や作業の習得範囲を広げる。"
+      ],
+      "published_at": "2026-12-18T07:00:00+09:00",
+      "published_date": "2026-12-18",
+      "published_time": "07:00",
+      "is_today": true
+    },
+    {
+      "id": "21a3cb78b79e",
+      "title": "生成AIを一括オフ。PhotoshopやLightroomに新設定が追加",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2165870.html",
+      "media": "PC Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2165/870/001.jpg",
+      "summary": "Adobeは12月16日(米国時間)、PhotoshopとLightroomの生成AI機能を一括でオフにできる設定を追加した。個人の好みや業務上の要件に応じて、いつでもオン/オフを切り替えられる。",
+      "summary_bullets": [
+        "Adobeは12月16日(米国時間)、PhotoshopとLightroomの生成AI機能を一括でオフにできる設定を追加した。個人の好みや業務上の要件に応じて、いつでもオン/オフを切り替えられる。"
+      ],
+      "published_at": "2026-12-18T06:38:07+09:00",
+      "published_date": "2026-12-18",
+      "published_time": "06:38",
+      "is_today": true
+    },
+    {
+      "id": "20cdcfaea98b",
+      "title": "AIで「以前は手を出せなかった問い」に取り組める。約3分の2がそう回答した、研究者への調査",
+      "url": "https://www.gizmodo.jp/article/2612-ai-research-new-questions/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/17/d810e139-afb2-4a6c-9ede-8e386377c006/original.png?w=1200",
+      "summary": "グーグルなどは15日、現役の研究者1600人超への調査などをもとに、研究現場でのAIの利用実態を報告しました。たとえば、こんな質問をしたそうです。現在の研究について考えたとき、あなたと同じ立場の研究者が［1、3、5、10］年前には答えを出す…",
+      "summary_bullets": [
+        "グーグルなどは15日、現役の研究者1600人超への調査などをもとに、研究現場でのAIの利用実態を報告しました。たとえば、こんな質問をしたそうです。現在の研究について考えたとき、あなたと同じ立場の研究者が［1、3、5、10］年前には答えを出す…"
+      ],
+      "published_at": "2026-12-18T06:35:00+09:00",
+      "published_date": "2026-12-18",
+      "published_time": "06:35",
+      "is_today": true
+    },
+    {
+      "id": "3b69dd2d1e00",
+      "title": "材料4つで「シナモンシュガーパイ」を手作り",
+      "url": "https://kaden.watch.impress.co.jp/docs/column/precooking/2164630.html",
+      "media": "家電 Watch",
+      "genre": "appliance",
+      "genre_name": "家電・ライフ",
+      "thumbnail": "https://kaden.watch.impress.co.jp/img/kdw/list/2164/630/top.jpg",
+      "summary": "今回は、シナモンロール風の「シナモンシュガーパイ」を紹介します。水以外は材料4つだけで手軽に作れるおやつです。コーヒーや紅茶によく合いますよ。",
+      "summary_bullets": [
+        "今回は、シナモンロール風の「シナモンシュガーパイ」を紹介します。水以外は材料4つだけで手軽に作れるおやつです。コーヒーや紅茶によく合いますよ。"
+      ],
+      "published_at": "2026-12-18T06:30:00+09:00",
+      "published_date": "2026-12-18",
+      "published_time": "06:30",
+      "is_today": true
+    },
+    {
+      "id": "998b4f69835f",
+      "title": "【福田昭のセミコン業界最前線】投稿931件で過去最多。TSMCが「A14」技術を公表したIEDM 2026開幕",
+      "url": "https://pc.watch.impress.co.jp/docs/column/semicon/2165866.html",
+      "media": "PC Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2165/866/photo006.jpg",
+      "summary": "【福田昭のセミコン業界最前線】投稿931件で過去最多。TSMCが「A14」技術を公表したIEDM 2026開幕",
+      "summary_bullets": [
+        "（本文リンク先をご覧ください）"
+      ],
+      "published_at": "2026-12-18T06:28:00+09:00",
+      "published_date": "2026-12-18",
+      "published_time": "06:28",
+      "is_today": true
+    },
+    {
+      "id": "49fadd153ca7",
+      "title": "MicronとApple、米国初のLPDDR5Xメモリ製造に向けて協業",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2165755.html",
+      "media": "PC Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2165/755/001.jpg",
+      "summary": "MicronとAppleは12月16日(米国時間)、米国製メモリに関するパートナーシップの拡大を発表した。今回の協業には、Micronの米バージニア州マナサス工場からのメモリ製品購入を目的とした、約85億ドル(日本円で約1兆3,770億円、1ドル約162円換算)の直接的な資金コミットメントが含まれる。",
+      "summary_bullets": [
+        "MicronとAppleは12月16日(米国時間)、米国製メモリに関するパートナーシップの拡大を発表した。今回の協業には、Micronの米バージニア州マナサス工場からのメモリ製品購入を目的とした、約85億ドル(日本円で約1兆3,770億円、1ドル約162円換算)の直接的な資金コミットメントが含まれる。"
+      ],
+      "published_at": "2026-12-18T06:21:00+09:00",
+      "published_date": "2026-12-18",
+      "published_time": "06:21",
+      "is_today": true
+    },
+    {
+      "id": "6bf3517ab711",
+      "title": "ベンキュー、Macに調和するデザインのモニターアーム/マウス/デスクマット",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2165770.html",
+      "media": "PC Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2165/770/01.jpg",
+      "summary": "ベンキュージャパンは、Macに調和するデザインを採用した周辺機器の新ブランド「INFTYLAB」からAppleのStudio Display/Studio Display XDR、iMac専用のモニターアーム「Studio Arm AM01」、「Studio Arm AM02」、エルゴノミクスマウス「M Mouse PS01」、デスクマット「Flow Desk Mat PLG01」を12月23日に発売する。直販価格は、Studio Arm AM01/AM02が4万3,200円、M Mouse PS01が1万5,120円、Flow Desk Mat PLG01が5,400円。",
+      "summary_bullets": [
+        "ベンキュージャパンは、Macに調和するデザインを採用した周辺機器の新ブランド「INFTYLAB」からAppleのStudio Display/Studio Display XDR、iMac専用のモニターアーム「Studio Arm AM01」、「Studio Arm AM02」、エルゴノミクスマウス「M Mouse PS01」、デスクマット「Flow ..."
+      ],
+      "published_at": "2026-12-18T06:17:00+09:00",
+      "published_date": "2026-12-18",
+      "published_time": "06:17",
+      "is_today": true
+    },
+    {
+      "id": "88af27a4d571",
+      "title": "【西川和久の不定期コラム】1.6bitでも城は建った！DeepSeek-V4.1-Flash-1214を64GBのPCで試してみた",
+      "url": "https://pc.watch.impress.co.jp/docs/column/nishikawa/2165716.html",
+      "media": "PC Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2165/716/C00.jpg",
+      "summary": "【西川和久の不定期コラム】1.6bitでも城は建った！DeepSeek-V4.1-Flash-1214を64GBのPCで試してみた",
+      "summary_bullets": [
+        "（本文リンク先をご覧ください）"
+      ],
+      "published_at": "2026-12-18T06:11:00+09:00",
+      "published_date": "2026-12-18",
+      "published_time": "06:11",
+      "is_today": true
+    },
+    {
+      "id": "9ac9a3bc8943",
+      "title": "【やじうまミニレビュー】3台買っても4千円以下！IKEAの激安スピーカーで家中どこでも同じ音楽を楽しむ",
+      "url": "https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2165686.html",
+      "media": "PC Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2165/686/image09.png",
+      "summary": "【やじうまミニレビュー】3台買っても4千円以下！IKEAの激安スピーカーで家中どこでも同じ音楽を楽しむ",
+      "summary_bullets": [
+        "（本文リンク先をご覧ください）"
+      ],
+      "published_at": "2026-12-18T06:00:00+09:00",
+      "published_date": "2026-12-18",
+      "published_time": "06:00",
+      "is_today": true
+    },
+    {
+      "id": "c64399bf9f8a",
+      "title": "カメラバカにつける薬 in デジカメ Watch：幕速「速」の重要性を垣間見る",
+      "url": "https://dc.watch.impress.co.jp/docs/comic/clinic/2165846.html",
+      "media": "デジカメ Watch",
+      "genre": "camera",
+      "genre_name": "カメラ・写真",
+      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2165/846/list.jpg",
+      "summary": "カメラバカにつける薬 in デジカメ Watch：幕速「速」の重要性を垣間見る",
+      "summary_bullets": [
+        "（本文リンク先をご覧ください）"
+      ],
+      "published_at": "2026-12-18T06:00:00+09:00",
+      "published_date": "2026-12-18",
+      "published_time": "06:00",
+      "is_today": true
+    },
+    {
+      "id": "92292bbaa573",
+      "title": "イライライラ……約7割がデジタル上で「月1回以上不愉快な体験」をする“ざんねん“な実態",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/18/news038.html",
+      "media": "ITmedia Top",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://image.itmedia.co.jp/business/articles/2612/18/cover_news038.jpg",
+      "summary": "約7割が月1回以上デジタル上でイライラを感じ、経験者の6割は5回以内でアプリの削除などを決める。44.4％は1年前よりイライラしやすくなったと答えた。生活者が企業を見切る境界線とは。",
+      "summary_bullets": [
+        "約7割が月1回以上デジタル上でイライラを感じ、経験者の6割は5回以内でアプリの削除などを決める。44.4％は1年前よりイライラしやすくなったと答えた。生活者が企業を見切る境界線とは。"
+      ],
+      "published_at": "2026-12-18T06:00:00+09:00",
+      "published_date": "2026-12-18",
+      "published_time": "06:00",
+      "is_today": true
+    },
+    {
+      "id": "6911ed17fed1",
+      "title": "8文字で読む遺伝暗号とは…？クロードが「生物学の仮説」を大量に見つけてきた件",
+      "url": "https://www.gizmodo.jp/article/2612-claude-biology-hypotheses/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/17/9091a8b4-1699-4e7d-8053-f1237f5324de/original.jpg?w=1200",
+      "summary": "発見が多すぎて、検証が追いついてないでーす。アンソロピックが17日、AI「クロード」が公開データから見いだした生物学の仮説のうち、同社の研究者が選んで内容を練った数百件を公開しました。下に一部を紹介しますが、すごいニッチな発見をしてるような…",
+      "summary_bullets": [
+        "発見が多すぎて、検証が追いついてないでーす。アンソロピックが17日、AI「クロード」が公開データから見いだした生物学の仮説のうち、同社の研究者が選んで内容を練った数百件を公開しました。下に一部を紹介しますが、すごいニッチな発見をしてるような…"
+      ],
+      "published_at": "2026-12-18T06:00:00+09:00",
+      "published_date": "2026-12-18",
+      "published_time": "06:00",
+      "is_today": true
+    },
+    {
+      "id": "810bbd96488a",
+      "title": "STIが磨いた限定コンプリートカーと、今でも買えるSTIパーツで「運転がうまくなる」BRZに乗ってみた",
+      "url": "https://car.watch.impress.co.jp/docs/news/impression/2164324.html",
+      "media": "Car Watch",
+      "genre": "car",
+      "genre_name": "自動車・モビリティ",
+      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2164/324/013.jpg",
+      "summary": "スバルのモータースポーツ活動を主軸に、その技術を生かしたSTIらしいチューニングパーツの開発・販売、さらにメーカー直系ならではのコンプリートカーの販売も手掛けるのがSTIだ。",
+      "summary_bullets": [
+        "スバルのモータースポーツ活動を主軸に、その技術を生かしたSTIらしいチューニングパーツの開発・販売、さらにメーカー直系ならではのコンプリートカーの販売も手掛けるのがSTIだ。"
+      ],
+      "published_at": "2026-12-18T05:55:00+09:00",
+      "published_date": "2026-12-18",
+      "published_time": "05:55",
+      "is_today": true
+    },
+    {
+      "id": "2259ded08b00",
+      "title": "東京エレクトロン河合社長が語る「戦略の2本柱」　半導体の製造装置市場は「5000億ドル規模」へ成長見込む",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/18/news018.html",
+      "media": "ITmedia Top",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://image.itmedia.co.jp/business/articles/2612/18/cover_news018.jpg",
+      "summary": "AIの普及を背景に急成長を続ける半導体産業。東京エレクトロンの河合利樹CEOは、製造装置市場が2035年に5000億ドル規模へ拡大すると予測する。過去50年の技術進化を振り返るとともに、今後の半導体の未来と同社の戦略を語った。",
+      "summary_bullets": [
+        "AIの普及を背景に急成長を続ける半導体産業。東京エレクトロンの河合利樹CEOは、製造装置市場が2035年に5000億ドル規模へ拡大すると予測する。過去50年の技術進化を振り返るとともに、今後の半導体の未来と同社の戦略を語った。"
+      ],
+      "published_at": "2026-12-18T05:30:00+09:00",
+      "published_date": "2026-12-18",
+      "published_time": "05:30",
+      "is_today": true
+    },
     {
       "id": "26239793c4d6",
       "title": "超特急“おさなな”コンビ出演、GalaxyのWebCM公開",
@@ -1506,23 +1812,6 @@
       "is_today": false
     },
     {
-      "id": "4ca039ed9b74",
-      "title": "来年は絶望、2028年は希望…。メモリ価格が落ちつく兆しが見えてきた",
-      "url": "https://www.gizmodo.jp/article/2612-memory-price-trend-2028/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/17/6429c91c-c31d-4a28-bdde-51ddfaac116b/original.jpg?w=1200",
-      "summary": "AIインフラ設備の拡大が落ち着く見通しを受け、Omdiaはメモリ価格が2028年秋から下落し始めると予想。でも2027年はまだ上昇傾向のようです。",
-      "summary_bullets": [
-        "AIインフラ設備の拡大が落ち着く見通しを受け、Omdiaはメモリ価格が2028年秋から下落し始めると予想。でも2027年はまだ上昇傾向のようです。"
-      ],
-      "published_at": "2026-12-17T14:00:00+09:00",
-      "published_date": "2026-12-17",
-      "published_time": "14:00",
-      "is_today": false
-    },
-    {
       "id": "7b2d20362a2b",
       "title": "PhotoshopとLightroomに生成AI機能を一括でオン・オフできる新設定　「生成塗りつぶし」や「生成削除」などが対象",
       "url": "https://dc.watch.impress.co.jp/docs/news/2165643.html",
@@ -1676,23 +1965,6 @@
       "is_today": false
     },
     {
-      "id": "4a06843608ba",
-      "title": "曲を作るだけじゃない。Googleの音楽生成AI「Lyria 4」で創作が変わる？",
-      "url": "https://www.gizmodo.jp/article/google-lyria-4-ai-music-editing/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/16/0d3c0293-0ae9-4b94-8069-a4833adebac4/original.jpg?w=1200",
-      "summary": "鼻歌を楽器の音に変えたり、曲の一部分だけを作り直したり。Googleの音楽生成AI「Lyria 4」は音楽制作の価値そのものを変えてしまうかも？",
-      "summary_bullets": [
-        "鼻歌を楽器の音に変えたり、曲の一部分だけを作り直したり。Googleの音楽生成AI「Lyria 4」は音楽制作の価値そのものを変えてしまうかも？"
-      ],
-      "published_at": "2026-12-17T13:30:00+09:00",
-      "published_date": "2026-12-17",
-      "published_time": "13:30",
-      "is_today": false
-    },
-    {
       "id": "f0e3c627c920",
       "title": "ドコモ、5G SA障害3件で総務省へ事故報告書を提出　原因は「2つのソフトウェアバグ」",
       "url": "https://www.itmedia.co.jp/mobile/articles/2612/17/news057.html",
@@ -1775,23 +2047,6 @@
       "published_at": "2026-12-17T13:02:45+09:00",
       "published_date": "2026-12-17",
       "published_time": "13:02",
-      "is_today": false
-    },
-    {
-      "id": "f8106232aa76",
-      "title": "米国の水道が大規模ハッキング被害。住民に「水道水は沸かして飲んで」",
-      "url": "https://www.gizmodo.jp/article/us_water-facility_cyber-attack/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/15/e6bfc968-3a6a-443c-85e3-70607e36c8fd/original.jpg?w=1200",
-      "summary": "米セキュリティ企業Dragosが12月9日に公表した調査により、7月に米国で発生した水道施設への大規模サイバー攻撃の詳細が判明した。100を超える事業者で2000台近い制御装置が操作不能となり、一部地域で住民への沸騰勧告などの影響が出た。",
-      "summary_bullets": [
-        "米セキュリティ企業Dragosが12月9日に公表した調査により、7月に米国で発生した水道施設への大規模サイバー攻撃の詳細が判明した。100を超える事業者で2000台近い制御装置が操作不能となり、一部地域で住民への沸騰勧告などの影響が出た。"
-      ],
-      "published_at": "2026-12-17T13:00:00+09:00",
-      "published_date": "2026-12-17",
-      "published_time": "13:00",
       "is_today": false
     },
     {
@@ -2492,40 +2747,6 @@
       "is_today": false
     },
     {
-      "id": "1f8386271f3b",
-      "title": "【本日みつけたお買い得品】Core Ultra搭載のデル製スリムデスクトップが3万8千円オフ",
-      "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2165494.html",
-      "media": "PC Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2165/494/01.jpg",
-      "summary": "Amazonにおいて、デルのデスクトップPC「Dell Slim ECS1250」が直近価格から3万8,000円引きで、17万980円にて購入できる。",
-      "summary_bullets": [
-        "Amazonにおいて、デルのデスクトップPC「Dell Slim ECS1250」が直近価格から3万8,000円引きで、17万980円にて購入できる。"
-      ],
-      "published_at": "2026-12-17T09:59:58+09:00",
-      "published_date": "2026-12-17",
-      "published_time": "09:59",
-      "is_today": false
-    },
-    {
-      "id": "3df6afaf70ed",
-      "title": "【本日みつけたお買い得品】GMKtecのCore Ultra 5 226V搭載ミニPCが約3万2千円オフ",
-      "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2165488.html",
-      "media": "PC Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2165/488/01.jpg",
-      "summary": "Amazonにおいて、GMKtecのミニPC「NucBox K17」が12月8日の価格から3万2,626円引きで、8万4,549円にて購入可能となっている。",
-      "summary_bullets": [
-        "Amazonにおいて、GMKtecのミニPC「NucBox K17」が12月8日の価格から3万2,626円引きで、8万4,549円にて購入可能となっている。"
-      ],
-      "published_at": "2026-12-17T09:58:24+09:00",
-      "published_date": "2026-12-17",
-      "published_time": "09:58",
-      "is_today": false
-    },
-    {
       "id": "0b24f4274734",
       "title": "100万円超の静電型ヘッドホンの技術、SLAMを搭載。グラミー賞エンジニア監修の平面磁界型ヘッドホン、Audeze MM-520を試してみた",
       "url": "https://www.dtmstation.com/archives/82664.html",
@@ -2815,23 +3036,6 @@
       "is_today": false
     },
     {
-      "id": "c2d342d876ee",
-      "title": "初めてのゲーミングノートはこれがいい。DLSS対応なら重量級ゲームも100fps超え ～FPSガチ勢が検証する「ASUS TUF Gaming 16 FX610JH」のリアルな実力[Sponsored]",
-      "url": "https://pc.watch.impress.co.jp/docs/topic/special/2163978.html",
-      "media": "PC Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2163/978/01a.jpg",
-      "summary": "ゲーミングPCの値上がりが続いている。デスクトップで一式揃えるとなると本体のほかにモニターやキーボードも必要になり、予算がふくらみがちだ。初めての1台をどう選ぶか迷っている人も多いのではないだろうか。",
-      "summary_bullets": [
-        "ゲーミングPCの値上がりが続いている。デスクトップで一式揃えるとなると本体のほかにモニターやキーボードも必要になり、予算がふくらみがちだ。初めての1台をどう選ぶか迷っている人も多いのではないだろうか。"
-      ],
-      "published_at": "2026-12-17T06:30:00+09:00",
-      "published_date": "2026-12-17",
-      "published_time": "06:30",
-      "is_today": false
-    },
-    {
       "id": "af2d37ffe7eb",
       "title": "薄型スマホのブームは終わった？　iPhone Airの後継が出ない中、Huaweiが「Mate 90 Air」を出せた理由",
       "url": "https://www.itmedia.co.jp/mobile/articles/2612/17/news006.html",
@@ -2866,29 +3070,12 @@
       "is_today": false
     },
     {
-      "id": "1ec91fdcb865",
-      "title": "森七菜さん「モビテラ♪ モリナナ♪」のCMソングに「なんすかこれ」　パナソニック オートモーティブシステムズの新社名「モビテラ」告知TVCM第2弾・第3弾放映開始",
-      "url": "https://car.watch.impress.co.jp/docs/news/2165291.html",
-      "media": "Car Watch",
-      "genre": "car",
-      "genre_name": "自動車・モビリティ",
-      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2165/291/12.jpg",
-      "summary": "パナソニック オートモーティブシステムズは、俳優の森七菜さんが出演する新テレビCMシリーズ第2弾「言うほど似てない」篇、第3弾「紛らわしい歌」篇（各15秒）を、12月17日より全国で順次放映開始した。",
-      "summary_bullets": [
-        "パナソニック オートモーティブシステムズは、俳優の森七菜さんが出演する新テレビCMシリーズ第2弾「言うほど似てない」篇、第3弾「紛らわしい歌」篇（各15秒）を、12月17日より全国で順次放映開始した。"
-      ],
-      "published_at": "2026-12-17T04:00:00+09:00",
-      "published_date": "2026-12-17",
-      "published_time": "04:00",
-      "is_today": false
-    },
-    {
       "id": "c3dc872bd14b",
       "title": "なぜauは「つながりやすさ」で5連覇できたのか？　2.6GHz帯の5G転用と“ビッグデータ実測”の成果",
       "url": "https://www.itmedia.co.jp/mobile/articles/2612/16/news106.html",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
+      "media": "ITmedia Mobile",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
       "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/16/cover_news106.jpg",
       "summary": "KDDIの通信品質が国内外の第三者評価で国内5連覇やアジア太平洋地域1位を獲得した。2.6GHz帯の5G転用や35万基地局の日々のチューニング、体感品質を最優先した5G SA制御がその強さを支える。さらに2030年のトラフィック急増を見据え、AIを設計する独自AIや量子技術、次世代無線設備の投入を加速させている。",
       "summary_bullets": [
@@ -2931,346 +3118,6 @@
       "published_at": "2026-12-16T19:48:00+09:00",
       "published_date": "2026-12-16",
       "published_time": "19:48",
-      "is_today": false
-    },
-    {
-      "id": "62eda83a67d8",
-      "title": "iLoud Micro Monitor 2 製品開発ストーリー 〜 IK Multimediaの開発責任者が語る、第二世代マイクロ・モニターのすべて",
-      "url": "https://icon.jp/archives/29086",
-      "media": "ICON",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://icon.jp/wp-content/uploads/2026/12/29086-thumbnail.jpg",
-      "summary": "先月の発表以来、大きな反響を呼んでいるIK Multimediaの新製品、iLoud Micro Monitor 2がいよいよ今週土曜日（2026年12月19日）に発売されます。iLoud Micro Monitor 2 […]",
-      "summary_bullets": [
-        "先月の発表以来、大きな反響を呼んでいるIK Multimediaの新製品、iLoud Micro Monitor 2がいよいよ今週土曜日（2026年12月19日）に発売されます。iLoud Micro Monitor 2 […]"
-      ],
-      "published_at": "2026-12-16T19:00:00+09:00",
-      "published_date": "2026-12-16",
-      "published_time": "19:00",
-      "is_today": false
-    },
-    {
-      "id": "801b1b35e198",
-      "title": "AmazonでVポイントが利用可能に　三井住友カード決済なら最大1.6％還元",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/16/news102.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/16/cover_news102.jpg",
-      "summary": "アマゾンジャパン、Vポイントマーケティング、三井住友カードは12月16日にAmazon.co.jpでVポイントサービスの提供を開始した。AmazonアカウントとV会員番号を連携すると1ポイント＝1円相当で利用できる。対象の三井住友カードやOliveフレキシブルペイの決済では通常のポイントに0.6％分が上乗せされる。",
-      "summary_bullets": [
-        "アマゾンジャパン、Vポイントマーケティング、三井住友カードは12月16日にAmazon.co.jpでVポイントサービスの提供を開始した。AmazonアカウントとV会員番号を連携すると1ポイント＝1円相当で利用できる。対象の三井住友カードやOliveフレキシブルペイの決済では通常のポイントに0.6％分が上乗せされる。"
-      ],
-      "published_at": "2026-12-16T18:59:00+09:00",
-      "published_date": "2026-12-16",
-      "published_time": "18:59",
-      "is_today": false
-    },
-    {
-      "id": "6f7fc31c8198",
-      "title": "1bit量子化版DeepSeek-V4.1-Flash-1214は64GBメモリで動作",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2165435.html",
-      "media": "PC Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2165/435/01.jpg",
-      "summary": "64GBメモリのマシンでも実行できる「DeepSeek-V4.1-Flash-1214」の量子化モデルが登場した。Unslothが12月15日に公開したオープンウェイト(モデルの重み)のモデルで、メモリとストレージの併用によりメモリ使用量を抑えている。GGUF版モデルはHugging Faceから入手できる。ライセンスはMITライセンスで、無償で利用でき、商用利用も可能となっている。",
-      "summary_bullets": [
-        "64GBメモリのマシンでも実行できる「DeepSeek-V4.1-Flash-1214」の量子化モデルが登場した。Unslothが12月15日に公開したオープンウェイト(モデルの重み)のモデルで、メモリとストレージの併用によりメモリ使用量を抑えている。GGUF版モデルはHugging Faceから入手できる。ライセンスはMITライセンスで、無償で利用で..."
-      ],
-      "published_at": "2026-12-16T18:46:17+09:00",
-      "published_date": "2026-12-16",
-      "published_time": "18:46",
-      "is_today": false
-    },
-    {
-      "id": "90dad9e39f66",
-      "title": "収納ポケット一体型のカメラ用レインカバー　バックパック用も同時発売",
-      "url": "https://dc.watch.impress.co.jp/docs/news/2165419.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2165/419/06.jpg",
-      "summary": "株式会社エツミは、「カメラレインカバー」と「リュックレインカバー」を12月18日（金）に発売する。いずれもSとMの2サイズを用意する。",
-      "summary_bullets": [
-        "株式会社エツミは、「カメラレインカバー」と「リュックレインカバー」を12月18日（金）に発売する。いずれもSとMの2サイズを用意する。"
-      ],
-      "published_at": "2026-12-16T18:13:58+09:00",
-      "published_date": "2026-12-16",
-      "published_time": "18:13",
-      "is_today": false
-    },
-    {
-      "id": "efc0a1ade04d",
-      "title": "GitHub、Copilotにコーディング向け「Kimi K3.1 Pro」を追加",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2165416.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2165/416/0.jpg",
-      "summary": "GitHubは12月15日（現地時間）、Moonshot AIが開発したマルチステップのコーディングタスク向けオープンウェイト大規模言語モデル（LLM）「Kimi K3.1 Pro」をGitHub Copilotで一般提供すると発表した。同モデルはGitHubがFireworks AI上でホストし、利用量はMoonshot AIのトークンあたりの定価に基づきGitHub AI Creditsで計測される。",
-      "summary_bullets": [
-        "GitHubは12月15日（現地時間）、Moonshot AIが開発したマルチステップのコーディングタスク向けオープンウェイト大規模言語モデル（LLM）「Kimi K3.1 Pro」をGitHub Copilotで一般提供すると発表した。同モデルはGitHubがFireworks AI上でホストし、利用量はMoonshot AIのトークンあたりの定価に..."
-      ],
-      "published_at": "2026-12-16T17:59:30+09:00",
-      "published_date": "2026-12-16",
-      "published_time": "17:59",
-      "is_today": false
-    },
-    {
-      "id": "f21d64d76ca4",
-      "title": "出力トークンは0円！判定特化AI「Gemini Decision 2」登場",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2165421.html",
-      "media": "PC Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2165/421/001.jpg",
-      "summary": "Googleは15日、意思決定に特化したAIモデル「Gemini Decision 2」の提供を開始した。Google AI StudioのGemini Decisions APIや、Google Cloudの「Gemini for business」のパブリックプレビューで利用できる。料金は入力100万トークンあたり0.10ドル(約16円、1ドル=約162円換算)、出力トークンは無料。",
-      "summary_bullets": [
-        "Googleは15日、意思決定に特化したAIモデル「Gemini Decision 2」の提供を開始した。Google AI StudioのGemini Decisions APIや、Google Cloudの「Gemini for business」のパブリックプレビューで利用できる。料金は入力100万トークンあたり0.10ドル(約16円、1ドル=約..."
-      ],
-      "published_at": "2026-12-16T17:54:12+09:00",
-      "published_date": "2026-12-16",
-      "published_time": "17:54",
-      "is_today": false
-    },
-    {
-      "id": "e2994e72419f",
-      "title": "鉄道グッズ専門店「TRAIN SQUARE」がJR名古屋駅改札内に　車両グッズを中心に展開",
-      "url": "https://dc.watch.impress.co.jp/docs/news/2165392.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2165/392/01.jpg",
-      "summary": "株式会社JR東海リテイリング・プラスは、鉄道グッズ専門店「TRAIN SQUARE」を、JR名古屋駅在来線の広小路口改札内に2027年3月中旬に開店する。",
-      "summary_bullets": [
-        "株式会社JR東海リテイリング・プラスは、鉄道グッズ専門店「TRAIN SQUARE」を、JR名古屋駅在来線の広小路口改札内に2027年3月中旬に開店する。"
-      ],
-      "published_at": "2026-12-16T17:44:16+09:00",
-      "published_date": "2026-12-16",
-      "published_time": "17:44",
-      "is_today": false
-    },
-    {
-      "id": "e23bd4460682",
-      "title": "本日のお買い得商品 EOS R8 Mark II専用設計のシンプルなベースプレート",
-      "url": "https://dc.watch.impress.co.jp/docs/news/saleitem/2165359.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2165/359/01.jpg",
-      "summary": "キヤノンEOS R8 Mark IIに適合するベースプレートが、早くも15%OFFになっている。右手小指の置き場に困っていたEOS R8 Mark IIユーザーには朗報だろう。ブランドはSmallRig。",
-      "summary_bullets": [
-        "キヤノンEOS R8 Mark IIに適合するベースプレートが、早くも15%OFFになっている。右手小指の置き場に困っていたEOS R8 Mark IIユーザーには朗報だろう。ブランドはSmallRig。"
-      ],
-      "published_at": "2026-12-16T17:00:00+09:00",
-      "published_date": "2026-12-16",
-      "published_time": "17:00",
-      "is_today": false
-    },
-    {
-      "id": "d4e9ce02c606",
-      "title": "AI時代のセキュリティと半導体ニーズに応え続けるインテル",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2165378.html",
-      "media": "PC Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2165/378/17.jpg",
-      "summary": "「今年はAIで始まり、どうやらAIで終わりそうだ」――インテルの代表取締役社長の大野誠氏は12月16日、報道関係者向けのラウンドテーブルの冒頭で、2026年をこう振り返った。インテルは今年、日本での事業開始から50年の節目を迎えたが、実は米Intelは創業当初、メモリを手掛ける企業だった。それが日本の企業をきっかけにマイクロプロセッサを作る会社へと変貌を遂げ、今や多くの日本のサプライヤーに支えられている。そのため、今後の50年も、日本は重要かつ戦略的な拠点であり続けると述べ、「共創と革新」をテーマに今後の取り組みを説明した。",
-      "summary_bullets": [
-        "「今年はAIで始まり、どうやらAIで終わりそうだ」――インテルの代表取締役社長の大野誠氏は12月16日、報道関係者向けのラウンドテーブルの冒頭で、2026年をこう振り返った。インテルは今年、日本での事業開始から50年の節目を迎えたが、実は米Intelは創業当初、メモリを手掛ける企業だった。それが日本の企業をきっかけにマイクロプロセッサを作る会社へと変貌..."
-      ],
-      "published_at": "2026-12-16T16:49:54+09:00",
-      "published_date": "2026-12-16",
-      "published_time": "16:49",
-      "is_today": false
-    },
-    {
-      "id": "1fb87e92d971",
-      "title": "ディズニーのモバイルバッテリーカバー　ミッキーやドナルドなど着せ替え",
-      "url": "https://kaden.watch.impress.co.jp/docs/news/2165244.html",
-      "media": "家電 Watch",
-      "genre": "appliance",
-      "genre_name": "家電・ライフ",
-      "thumbnail": "https://kaden.watch.impress.co.jp/img/kdw/list/2165/244/001.jpg",
-      "summary": "ほぼ日は、ポケット型モバイルバッテリー「POCKé(ポッケ)」の新モデル「Disney エディション」を12月22日11時に発売する。価格は本体とカバーのセットが16,500円、カバーのみが4,950円。",
-      "summary_bullets": [
-        "ほぼ日は、ポケット型モバイルバッテリー「POCKé(ポッケ)」の新モデル「Disney エディション」を12月22日11時に発売する。価格は本体とカバーのセットが16,500円、カバーのみが4,950円。"
-      ],
-      "published_at": "2026-12-16T16:46:09+09:00",
-      "published_date": "2026-12-16",
-      "published_time": "16:46",
-      "is_today": false
-    },
-    {
-      "id": "936acb3e64ae",
-      "title": "デル、NVIDIA RTX Spark搭載コンパクトPC「Dell Creator Edition Desktop」",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2165346.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2165/346/0500.jpg",
-      "summary": "デル・テクノロジーズは、NVIDIA RTX Sparkを搭載したコンパクトデスクトップ「Dell Creator Edition Desktop」を発売した。価格は、1,499,900円。",
-      "summary_bullets": [
-        "デル・テクノロジーズは、NVIDIA RTX Sparkを搭載したコンパクトデスクトップ「Dell Creator Edition Desktop」を発売した。価格は、1,499,900円。"
-      ],
-      "published_at": "2026-12-16T15:58:40+09:00",
-      "published_date": "2026-12-16",
-      "published_time": "15:58",
-      "is_today": false
-    },
-    {
-      "id": "e73e7803ddfe",
-      "title": "KDDI、Xeon 6搭載のAI仮想化基地局を2027年から全国展開へ",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2165352.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2165/352/0.jpg",
-      "summary": "KDDIは2027年から、最新の汎用プロセッサー「インテル Xeon 6 SoC」を搭載したサムスン電子製の屋外型仮想化基地局「XDU100」を世界で初めて採用し、O-RAN標準インターフェイスに準拠した仮想化基地局（以下、Open RAN）の大規模な全国展開を開始する。",
-      "summary_bullets": [
-        "KDDIは2027年から、最新の汎用プロセッサー「インテル Xeon 6 SoC」を搭載したサムスン電子製の屋外型仮想化基地局「XDU100」を世界で初めて採用し、O-RAN標準インターフェイスに準拠した仮想化基地局（以下、Open RAN）の大規模な全国展開を開始する。"
-      ],
-      "published_at": "2026-12-16T15:50:10+09:00",
-      "published_date": "2026-12-16",
-      "published_time": "15:50",
-      "is_today": false
-    },
-    {
-      "id": "310b1c09569d",
-      "title": "ダイワハウスの4カ年GX新戦略　「つくる・つかう・再生する」で2055年環境負荷ゼロへ",
-      "url": "https://built.itmedia.co.jp/bt/articles/2612/16/news090.html",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://image.itmedia.co.jp/bt/articles/2612/16/l_is20261216daiwa01.jpg",
-      "summary": "和ハウス工業は、2026年度から4カ年で取り組む新たな環境行動計画「EGP2029」を策定した。計画では主に、米国での住宅の省エネ化や廃プラのAI分別などによるサーキュラーエコノミー（循環型経済）の実装などを進め、環境と収益が両立するサプライチェーン確立を目指す。",
-      "summary_bullets": [
-        "和ハウス工業は、2026年度から4カ年で取り組む新たな環境行動計画「EGP2029」を策定した。計画では主に、米国での住宅の省エネ化や廃プラのAI分別などによるサーキュラーエコノミー（循環型経済）の実装などを進め、環境と収益が両立するサプライチェーン確立を目指す。"
-      ],
-      "published_at": "2026-12-16T15:35:00+09:00",
-      "published_date": "2026-12-16",
-      "published_time": "15:35",
-      "is_today": false
-    },
-    {
-      "id": "663d26b753f6",
-      "title": "Nextorage、14ポート & 140W給電のThunderbolt 5ドック　UHS-II SDスロット、HDMI出力なども搭載",
-      "url": "https://dc.watch.impress.co.jp/docs/news/2165332.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2165/332/01.png",
-      "summary": "Nextorageは、Thunderbolt 5に対応したドッキングステーションを12月17日（木）に発売する。価格はオープン。市場想定価格は4万7,980円。",
-      "summary_bullets": [
-        "Nextorageは、Thunderbolt 5に対応したドッキングステーションを12月17日（木）に発売する。価格はオープン。市場想定価格は4万7,980円。"
-      ],
-      "published_at": "2026-12-16T15:29:54+09:00",
-      "published_date": "2026-12-16",
-      "published_time": "15:29",
-      "is_today": false
-    },
-    {
-      "id": "86343f20a13f",
-      "title": "繰り出し量増加でより被写体に近づける…ライカM→富士フイルムX用マウントアダプターにII型",
-      "url": "https://dc.watch.impress.co.jp/docs/news/2165325.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2165/325/01.jpg",
-      "summary": "株式会社焦点工房は12月16日（水）、SHOTENブランドのヘリコイド付きマウントアダプター「LM-FX M II」を発売した。希望小売価格は3万6,000円。カラーはブラックとシルバーの2色。",
-      "summary_bullets": [
-        "株式会社焦点工房は12月16日（水）、SHOTENブランドのヘリコイド付きマウントアダプター「LM-FX M II」を発売した。希望小売価格は3万6,000円。カラーはブラックとシルバーの2色。"
-      ],
-      "published_at": "2026-12-16T15:15:00+09:00",
-      "published_date": "2026-12-16",
-      "published_time": "15:15",
-      "is_today": false
-    },
-    {
-      "id": "4544b7e77e38",
-      "title": "動画編集に適した「NVIDIA Studio認定PC」がGALLERIAから　RTX 5060 Ti〜RTX 5080搭載の3モデル　Studio Driverを標準搭載",
-      "url": "https://dc.watch.impress.co.jp/docs/news/2165306.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2165/306/01.jpg",
-      "summary": "株式会社サードウェーブは、PCブランド「GALLERIA」から「NVIDIA Studio認定PC」3モデルを12月15日（火）に発売した。価格は48万9,980円から。全国の「ドスパラ」各店舗および「ドスパラ」通販サイトで取り扱う。",
-      "summary_bullets": [
-        "株式会社サードウェーブは、PCブランド「GALLERIA」から「NVIDIA Studio認定PC」3モデルを12月15日（火）に発売した。価格は48万9,980円から。全国の「ドスパラ」各店舗および「ドスパラ」通販サイトで取り扱う。"
-      ],
-      "published_at": "2026-12-16T14:57:38+09:00",
-      "published_date": "2026-12-16",
-      "published_time": "14:57",
-      "is_today": false
-    },
-    {
-      "id": "11e42f90c452",
-      "title": "富士通、AIでSAPシステムの開発・運用を高度化する新モデル推進 「AI-Driven SAP Delivery」",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2165324.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2165/324/0.jpg",
-      "summary": "富士通は12月16日、SAPシステムの要件定義から運用・保守までをAIで高度化する新たなモデル「AI-Driven SAP Delivery」の確立を推進すると発表した。2027年1月より、同社の事業モデル「Uvance」を通じて正式にサービスを提供する。",
-      "summary_bullets": [
-        "富士通は12月16日、SAPシステムの要件定義から運用・保守までをAIで高度化する新たなモデル「AI-Driven SAP Delivery」の確立を推進すると発表した。2027年1月より、同社の事業モデル「Uvance」を通じて正式にサービスを提供する。"
-      ],
-      "published_at": "2026-12-16T14:52:18+09:00",
-      "published_date": "2026-12-16",
-      "published_time": "14:52",
-      "is_today": false
-    },
-    {
-      "id": "c67006d96618",
-      "title": "楽曲制作後に歌だけ歌い直させることも可能！Googleの音楽生成モデル「Lyria 4」",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2165312.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2165/312/0400.jpg",
-      "summary": "Googleは、音楽生成AIモデルの最新版となる「Lyria 4」を発表した。Google Flow Music（今回提供開始となる共同制作スタジオ環境）、Gemini API、Google AI Studio、および対象となるGoogle AI Ultra契約者向けのGeminiアプリで順次提供を開始する。",
-      "summary_bullets": [
-        "Googleは、音楽生成AIモデルの最新版となる「Lyria 4」を発表した。Google Flow Music（今回提供開始となる共同制作スタジオ環境）、Gemini API、Google AI Studio、および対象となるGoogle AI Ultra契約者向けのGeminiアプリで順次提供を開始する。"
-      ],
-      "published_at": "2026-12-16T14:44:29+09:00",
-      "published_date": "2026-12-16",
-      "published_time": "14:44",
-      "is_today": false
-    },
-    {
-      "id": "2db23d63c2b4",
-      "title": "フィルム一眼カメラ「ニコンF3」専用の後付けグリップ　ボディのシルエットを大事にしたデザイン　ホールド感の向上に",
-      "url": "https://dc.watch.impress.co.jp/docs/news/2165278.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2165/278/02.jpg",
-      "summary": "株式会社ユーエヌは、カメラグリップ「ニコン F3 シリーズ プレミアムグリップ」（UNX-9139）を12月18日（金）に発売する。推定価格は1万9,800円前後。販売はJR東日本が運営する「JRE MALL」のみとなる。",
-      "summary_bullets": [
-        "株式会社ユーエヌは、カメラグリップ「ニコン F3 シリーズ プレミアムグリップ」（UNX-9139）を12月18日（金）に発売する。推定価格は1万9,800円前後。販売はJR東日本が運営する「JRE MALL」のみとなる。"
-      ],
-      "published_at": "2026-12-16T14:28:30+09:00",
-      "published_date": "2026-12-16",
-      "published_time": "14:28",
-      "is_today": false
-    },
-    {
-      "id": "1eaed4bcccd5",
-      "title": "最大10Gbps、スケルトンデザインのUSB-Cハブ　基板やチップが視認可能　データ用に4ポートを装備",
-      "url": "https://dc.watch.impress.co.jp/docs/news/2165268.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2165/268/06.jpg",
-      "summary": "ソースネクストは、上面を透明にした「5ポートUSB-Cハブ」を直販サイトで発売した。価格は4,980円。発売記念として、12月29日（火）までは3,980円で販売する。",
-      "summary_bullets": [
-        "ソースネクストは、上面を透明にした「5ポートUSB-Cハブ」を直販サイトで発売した。価格は4,980円。発売記念として、12月29日（火）までは3,980円で販売する。"
-      ],
-      "published_at": "2026-12-16T14:00:00+09:00",
-      "published_date": "2026-12-16",
-      "published_time": "14:00",
       "is_today": false
     }
   ]
