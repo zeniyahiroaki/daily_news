@@ -1,45 +1,45 @@
 {
-  "generated_at": "2026-12-19T23:28:10.930168+09:00",
-  "generated_at_formatted": "2026/12/19 23:28",
-  "target_date": "2026-12-19",
-  "yesterday_date": "2026-12-18",
-  "total_articles": 148,
-  "today_articles_count": 62,
+  "generated_at": "2026-12-20T04:55:26.423965+09:00",
+  "generated_at_formatted": "2026/12/20 04:55",
+  "target_date": "2026-12-20",
+  "yesterday_date": "2026-12-19",
+  "total_articles": 90,
+  "today_articles_count": 0,
   "genres": [
     {
       "id": "all",
       "name": "すべて",
-      "count": 148
+      "count": 90
     },
     {
       "id": "tech",
       "name": "テクノロジー・AI",
-      "count": 61
+      "count": 47
     },
     {
       "id": "mobile",
       "name": "モバイル・通信",
-      "count": 38
+      "count": 19
     },
     {
       "id": "camera",
       "name": "カメラ・写真",
-      "count": 15
+      "count": 5
     },
     {
       "id": "music",
       "name": "音楽・DJ",
-      "count": 15
+      "count": 13
     },
     {
       "id": "car",
       "name": "自動車・モビリティ",
-      "count": 12
+      "count": 5
     },
     {
       "id": "appliance",
       "name": "家電・ライフ",
-      "count": 7
+      "count": 1
     }
   ],
   "articles": [
@@ -58,7 +58,7 @@
       "published_at": "2026-12-19T23:00:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "23:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "61a4cecc54e1",
@@ -75,7 +75,7 @@
       "published_at": "2026-12-19T22:46:08+09:00",
       "published_date": "2026-12-19",
       "published_time": "22:46",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "7f446df82af9",
@@ -92,7 +92,7 @@
       "published_at": "2026-12-19T22:30:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "22:30",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "842b89c54afd",
@@ -109,7 +109,7 @@
       "published_at": "2026-12-19T21:30:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "21:30",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "999b059a68c6",
@@ -126,7 +126,7 @@
       "published_at": "2026-12-19T21:15:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "21:15",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "e10175e7c16f",
@@ -143,7 +143,7 @@
       "published_at": "2026-12-19T21:00:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "21:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "165b8c561d7d",
@@ -160,7 +160,7 @@
       "published_at": "2026-12-19T20:30:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "20:30",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "3fecb31c7fcf",
@@ -177,7 +177,7 @@
       "published_at": "2026-12-19T20:00:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "20:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "2c054b00e01e",
@@ -194,7 +194,7 @@
       "published_at": "2026-12-19T19:30:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "19:30",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "4de34891dae0",
@@ -211,7 +211,7 @@
       "published_at": "2026-12-19T19:00:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "19:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "f2c8bb1b640d",
@@ -228,7 +228,7 @@
       "published_at": "2026-12-19T18:56:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "18:56",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "d9b2d5332dc9",
@@ -245,7 +245,7 @@
       "published_at": "2026-12-19T18:13:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "18:13",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "f54968cc354d",
@@ -262,7 +262,7 @@
       "published_at": "2026-12-19T18:00:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "18:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "922503bb3774",
@@ -279,7 +279,7 @@
       "published_at": "2026-12-19T17:35:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "17:35",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "526ec474cd0f",
@@ -296,7 +296,7 @@
       "published_at": "2026-12-19T17:30:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "17:30",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "62dd7ca18644",
@@ -313,7 +313,7 @@
       "published_at": "2026-12-19T17:00:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "17:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "ebb7073bae0b",
@@ -330,7 +330,7 @@
       "published_at": "2026-12-19T17:00:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "17:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "e6ba3ba109a2",
@@ -347,7 +347,7 @@
       "published_at": "2026-12-19T16:30:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "16:30",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "847b977a1c40",
@@ -364,7 +364,7 @@
       "published_at": "2026-12-19T15:00:30+09:00",
       "published_date": "2026-12-19",
       "published_time": "15:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "ea862db320a8",
@@ -381,7 +381,7 @@
       "published_at": "2026-12-19T15:00:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "15:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "d0f2cf0c66d1",
@@ -398,7 +398,7 @@
       "published_at": "2026-12-19T15:00:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "15:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "8a9b4d05f4a4",
@@ -415,7 +415,7 @@
       "published_at": "2026-12-19T14:46:58+09:00",
       "published_date": "2026-12-19",
       "published_time": "14:46",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "c0b41917cbd2",
@@ -432,7 +432,7 @@
       "published_at": "2026-12-19T14:37:18+09:00",
       "published_date": "2026-12-19",
       "published_time": "14:37",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "332d0e3c02e5",
@@ -449,7 +449,7 @@
       "published_at": "2026-12-19T14:16:41+09:00",
       "published_date": "2026-12-19",
       "published_time": "14:16",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "6daa467a5222",
@@ -466,7 +466,7 @@
       "published_at": "2026-12-19T13:32:10+09:00",
       "published_date": "2026-12-19",
       "published_time": "13:32",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "ce787bea8ad8",
@@ -483,7 +483,7 @@
       "published_at": "2026-12-19T13:10:01+09:00",
       "published_date": "2026-12-19",
       "published_time": "13:10",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "9861c214a288",
@@ -500,7 +500,7 @@
       "published_at": "2026-12-19T13:00:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "13:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "a3cdd542de44",
@@ -517,7 +517,7 @@
       "published_at": "2026-12-19T13:00:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "13:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "2f2f1b51e11c",
@@ -534,7 +534,7 @@
       "published_at": "2026-12-19T12:46:53+09:00",
       "published_date": "2026-12-19",
       "published_time": "12:46",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "5d51d52dc925",
@@ -551,7 +551,7 @@
       "published_at": "2026-12-19T12:30:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "12:30",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "3570710d6df4",
@@ -568,7 +568,7 @@
       "published_at": "2026-12-19T12:16:43+09:00",
       "published_date": "2026-12-19",
       "published_time": "12:16",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "0e2ac0fb36f0",
@@ -585,7 +585,7 @@
       "published_at": "2026-12-19T12:01:01+09:00",
       "published_date": "2026-12-19",
       "published_time": "12:01",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "9f823f94121a",
@@ -602,7 +602,7 @@
       "published_at": "2026-12-19T12:00:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "12:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "117e85e5062d",
@@ -619,7 +619,7 @@
       "published_at": "2026-12-19T12:00:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "12:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "8488439e5167",
@@ -636,7 +636,7 @@
       "published_at": "2026-12-19T12:00:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "12:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "03171c4880a3",
@@ -653,7 +653,7 @@
       "published_at": "2026-12-19T11:46:57+09:00",
       "published_date": "2026-12-19",
       "published_time": "11:46",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "3fefd8918bbb",
@@ -670,7 +670,7 @@
       "published_at": "2026-12-19T11:35:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "11:35",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "6d2006ef8102",
@@ -687,7 +687,7 @@
       "published_at": "2026-12-19T11:00:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "11:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "8df38e57c238",
@@ -704,7 +704,7 @@
       "published_at": "2026-12-19T11:00:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "11:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "2f111d6dbbec",
@@ -721,7 +721,7 @@
       "published_at": "2026-12-19T10:38:56+09:00",
       "published_date": "2026-12-19",
       "published_time": "10:38",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "9e19d4fe7d62",
@@ -738,7 +738,7 @@
       "published_at": "2026-12-19T10:21:23+09:00",
       "published_date": "2026-12-19",
       "published_time": "10:21",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "62e277ff38b4",
@@ -755,7 +755,7 @@
       "published_at": "2026-12-19T10:00:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "10:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "b77351550a13",
@@ -772,7 +772,7 @@
       "published_at": "2026-12-19T10:00:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "10:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "4207f256d60a",
@@ -789,7 +789,7 @@
       "published_at": "2026-12-19T09:56:36+09:00",
       "published_date": "2026-12-19",
       "published_time": "09:56",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "2249c9696058",
@@ -806,7 +806,7 @@
       "published_at": "2026-12-19T09:42:21+09:00",
       "published_date": "2026-12-19",
       "published_time": "09:42",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "3887a60b319d",
@@ -823,7 +823,7 @@
       "published_at": "2026-12-19T09:37:22+09:00",
       "published_date": "2026-12-19",
       "published_time": "09:37",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "f7403e99372b",
@@ -840,7 +840,7 @@
       "published_at": "2026-12-19T09:14:46+09:00",
       "published_date": "2026-12-19",
       "published_time": "09:14",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "5634be40d602",
@@ -857,7 +857,7 @@
       "published_at": "2026-12-19T09:05:25+09:00",
       "published_date": "2026-12-19",
       "published_time": "09:05",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "331f8062717d",
@@ -874,7 +874,7 @@
       "published_at": "2026-12-19T09:00:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "09:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "f898d8eaa606",
@@ -891,7 +891,7 @@
       "published_at": "2026-12-19T08:00:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "08:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "b3a57c823eaa",
@@ -908,7 +908,7 @@
       "published_at": "2026-12-19T08:00:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "08:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "62bf56130664",
@@ -925,7 +925,7 @@
       "published_at": "2026-12-19T08:00:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "08:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "629a3e684294",
@@ -942,7 +942,7 @@
       "published_at": "2026-12-19T07:33:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "07:33",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "6dd0d9bc0638",
@@ -959,7 +959,7 @@
       "published_at": "2026-12-19T07:00:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "07:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "6c12c7680518",
@@ -976,7 +976,7 @@
       "published_at": "2026-12-19T07:00:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "07:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "10db04ce6987",
@@ -993,7 +993,7 @@
       "published_at": "2026-12-19T07:00:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "07:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "1b97c8fb3722",
@@ -1010,7 +1010,7 @@
       "published_at": "2026-12-19T06:11:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "06:11",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "1afbe4439494",
@@ -1027,7 +1027,7 @@
       "published_at": "2026-12-19T06:03:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "06:03",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "aa72579982bc",
@@ -1044,7 +1044,7 @@
       "published_at": "2026-12-19T06:01:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "06:01",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "7e6d884391a4",
@@ -1061,7 +1061,7 @@
       "published_at": "2026-12-19T06:00:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "06:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "8d3c26f40164",
@@ -1078,7 +1078,7 @@
       "published_at": "2026-12-19T06:00:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "06:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "7f1e0d9d75ef",
@@ -1095,7 +1095,7 @@
       "published_at": "2026-12-19T06:00:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "06:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "7d84738d2434",
@@ -1571,992 +1571,6 @@
       "published_at": "2026-12-18T17:00:00+09:00",
       "published_date": "2026-12-18",
       "published_time": "17:00",
-      "is_today": false
-    },
-    {
-      "id": "c803e8fddc06",
-      "title": "「SwitchBot ハブ4」をハブ3ユーザーが試して分かったこと　AI音声「Kata」は“割と使える”が、設定のハードルは高い",
-      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/18/news086.html",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://image.itmedia.co.jp/pcuser/articles/2612/18/cover_news086.jpg",
-      "summary": "SWITCHBOTの「SwitchBot ハブ4」は、AI音声アシスタント「Kata」とタッチ対応の2.8型カラー液晶を新たに備えた。ハブ3をずっと使ってきた筆者が実機で試し、操作性の進化と音声操作の実力、設定の難しさを確かめた。",
-      "summary_bullets": [
-        "SWITCHBOTの「SwitchBot ハブ4」は、AI音声アシスタント「Kata」とタッチ対応の2.8型カラー液晶を新たに備えた。ハブ3をずっと使ってきた筆者が実機で試し、操作性の進化と音声操作の実力、設定の難しさを確かめた。"
-      ],
-      "published_at": "2026-12-18T16:40:00+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "16:40",
-      "is_today": false
-    },
-    {
-      "id": "fc5d89d9648b",
-      "title": "IK Multimedia「iLoud Micro Monitor 2」：音場補正を内蔵した超小型モニター",
-      "url": "https://sleepfreaks-dtm.com/dtm-materials/iloud-micro-monitor-2/",
-      "media": "Sleepfreaks",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://sleepfreaks-dtm.com/wordpress/wp-content/uploads/2026/12/eeeb07bda20481fb3c608a94ef3a2f97-1.jpg?type=original",
-      "summary": "iLoud Micro Monitor 2とは 限られたスペースでも、ミックスの判断を任せられるモニター環境を整えたいと考えることはありませんか。 初代「iLoud Micro Monitor」は、超小型で真にポータブル […]",
-      "summary_bullets": [
-        "iLoud Micro Monitor 2とは 限られたスペースでも、ミックスの判断を任せられるモニター環境を整えたいと考えることはありませんか。 初代「iLoud Micro Monitor」は、超小型で真にポータブル […]"
-      ],
-      "published_at": "2026-12-18T16:29:19+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "16:29",
-      "is_today": false
-    },
-    {
-      "id": "a6cb14678447",
-      "title": "ワイモバイルオンラインストアで「Ray-Ban Meta Wayfarer（Gen 2）」が最大19%割引",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2166071.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2166/071/01.jpg",
-      "summary": "ソフトバンクは、ワイモバイルの公式オンラインストア「ワイモバイルオンラインストア」で、AIグラス「Ray-Ban Meta Wayfarer（Gen 2）」を最大19%割引で販売している。期間は2027年2月7日まで。",
-      "summary_bullets": [
-        "ソフトバンクは、ワイモバイルの公式オンラインストア「ワイモバイルオンラインストア」で、AIグラス「Ray-Ban Meta Wayfarer（Gen 2）」を最大19%割引で販売している。期間は2027年2月7日まで。"
-      ],
-      "published_at": "2026-12-18T16:18:16+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "16:18",
-      "is_today": false
-    },
-    {
-      "id": "407144b3db8b",
-      "title": "【e-bike試乗レビュー】e-bike関連の仕事をして10年、ついにフルサスe-MTBを購入!",
-      "url": "https://kaden.watch.impress.co.jp/docs/column_review/ebike-drive/2161451.html",
-      "media": "家電 Watch",
-      "genre": "appliance",
-      "genre_name": "家電・ライフ",
-      "thumbnail": "https://kaden.watch.impress.co.jp/img/kdw/list/2161/451/001.jpg",
-      "summary": "e-bike Watch読者のみなさま、初めまして。私はこれまで仕事としてe-bikeを含めて、いわゆる電動アシスト自転車の開発やイベント対応などに約10年間関わる機会に恵まれました。今は自転車業界から離れた仕事をしております。",
-      "summary_bullets": [
-        "e-bike Watch読者のみなさま、初めまして。私はこれまで仕事としてe-bikeを含めて、いわゆる電動アシスト自転車の開発やイベント対応などに約10年間関わる機会に恵まれました。今は自転車業界から離れた仕事をしております。"
-      ],
-      "published_at": "2026-12-18T16:04:00+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "16:04",
-      "is_today": false
-    },
-    {
-      "id": "4d76f69211f8",
-      "title": "auの「OPPO Find X10（512GB）」、MNP＋端末返却で約20万円→2年10万円台に【スマホお得情報】",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/18/news084.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/18/l_asa_sumaotoku_01.jpg",
-      "summary": "KDDIは、au Online Shopで「OPPO Find X10（512GB）」を安価に販売中。MNPかつ「スマホトクするプログラム＋」などの適用で通常19万9800円のところ2年間10万7800円で購入できる。",
-      "summary_bullets": [
-        "KDDIは、au Online Shopで「OPPO Find X10（512GB）」を安価に販売中。MNPかつ「スマホトクするプログラム＋」などの適用で通常19万9800円のところ2年間10万7800円で購入できる。"
-      ],
-      "published_at": "2026-12-18T16:04:00+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "16:04",
-      "is_today": false
-    },
-    {
-      "id": "e28c1a971d85",
-      "title": "TORRAS、スタンド付きiPhoneケースと小物のセット「2027年新年限定ギフトボックス」発売",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2166078.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2166/078/03.jpg",
-      "summary": "TORRASは、スタンド機能を備えたiPhoneケースと小物2点を収めた「2027年新年限定ギフトボックス」を数量限定で販売している。販売期間は2027年1月31日までで、なくなり次第終了する。価格は8980円で、TORRASの公式オンラインストアと「TikTok Shop」で取り扱っている。",
-      "summary_bullets": [
-        "TORRASは、スタンド機能を備えたiPhoneケースと小物2点を収めた「2027年新年限定ギフトボックス」を数量限定で販売している。販売期間は2027年1月31日までで、なくなり次第終了する。価格は8980円で、TORRASの公式オンラインストアと「TikTok Shop」で取り扱っている。"
-      ],
-      "published_at": "2026-12-18T16:03:32+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "16:03",
-      "is_today": false
-    },
-    {
-      "id": "0360f637d89b",
-      "title": "「UGREEN Zapix 25W 2in1ワイヤレス充電器」があれば、iPhoneとAirPodsをケーブルなしで同時充電できる",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/18/news092.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/18/cover_news092.jpg",
-      "summary": "Amazon.co.jpで、UGREENのQi2認証ワイヤレス充電器「UGREEN Zapix 25W 2in1ワイヤレス充電器」が43％オフの2980円で販売中だ。iPhoneとAirPodsを同時に充電でき、スマホスタンドとしても使える。",
-      "summary_bullets": [
-        "Amazon.co.jpで、UGREENのQi2認証ワイヤレス充電器「UGREEN Zapix 25W 2in1ワイヤレス充電器」が43％オフの2980円で販売中だ。iPhoneとAirPodsを同時に充電でき、スマホスタンドとしても使える。"
-      ],
-      "published_at": "2026-12-18T15:56:00+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "15:56",
-      "is_today": false
-    },
-    {
-      "id": "98ee25765b71",
-      "title": "Noetra、1,100億・2,260億パラメーターのLLMを開発　非商用で提供",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2166066.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2166/066/0.jpg",
-      "summary": "Noetraは12月18日、大規模言語モデルを2種類開発したと発表した。経済産業省とNEDOが推進し、AIロボットやフィジカルAIの社会実装を見据えた国産マルチモーダル基盤モデルを目指す「FRONTiaプロジェクト」において、初めての開発成果となる。同プロジェクトには、産業技術総合研究所（産総研）とともに採択されている。同日から、日本国内の法人・団体を対象とした利用申請の受付を開始した。",
-      "summary_bullets": [
-        "Noetraは12月18日、大規模言語モデルを2種類開発したと発表した。経済産業省とNEDOが推進し、AIロボットやフィジカルAIの社会実装を見据えた国産マルチモーダル基盤モデルを目指す「FRONTiaプロジェクト」において、初めての開発成果となる。同プロジェクトには、産業技術総合研究所（産総研）とともに採択されている。同日から、日本国内の法人・団体を..."
-      ],
-      "published_at": "2026-12-18T15:37:09+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "15:37",
-      "is_today": false
-    },
-    {
-      "id": "b3fe74bcd629",
-      "title": "三菱、アイススラリー作れる冷蔵庫　冷凍機能さらに充実",
-      "url": "https://kaden.watch.impress.co.jp/docs/news/2165976.html",
-      "media": "家電 Watch",
-      "genre": "appliance",
-      "genre_name": "家電・ライフ",
-      "thumbnail": "https://kaden.watch.impress.co.jp/img/kdw/list/2165/976/001.jpg",
-      "summary": "三菱電機は、スリムボディと大容量を両立した冷凍冷蔵庫「中だけひろびろ大容量」シリーズの新製品として、プレミアムモデル「WJシリーズ」を2027年2月5日に発売する。定格内容積547Lの「MR-WJ55P」と、495L「MR-WJ50P」の2機種をラインナップ。価格はオープンで、市場想定価格は順に326,700円前後、306,900円前後。",
-      "summary_bullets": [
-        "三菱電機は、スリムボディと大容量を両立した冷凍冷蔵庫「中だけひろびろ大容量」シリーズの新製品として、プレミアムモデル「WJシリーズ」を2027年2月5日に発売する。定格内容積547Lの「MR-WJ55P」と、495L「MR-WJ50P」の2機種をラインナップ。価格はオープンで、市場想定価格は順に326,700円前後、306,900円前後。"
-      ],
-      "published_at": "2026-12-18T15:34:45+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "15:34",
-      "is_today": false
-    },
-    {
-      "id": "e23863071278",
-      "title": "“動画の土台”を自動作成…3,980円の買い切り型編集ソフト　ソースネクスト「いきなり動画監督」",
-      "url": "https://dc.watch.impress.co.jp/docs/news/2166077.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2166/077/01.jpg",
-      "summary": "ソースネクスト株式会社は12月18日（金）、Windows向けの動画編集ソフト「いきなり動画監督」（ダウンロード版）を発売した。価格は3,980円。",
-      "summary_bullets": [
-        "ソースネクスト株式会社は12月18日（金）、Windows向けの動画編集ソフト「いきなり動画監督」（ダウンロード版）を発売した。価格は3,980円。"
-      ],
-      "published_at": "2026-12-18T15:28:55+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "15:28",
-      "is_today": false
-    },
-    {
-      "id": "c665243ab56b",
-      "title": "ネット接続なしでAIが字幕・ナレーションを作成　買い切り型の編集ソフト「MAGIX Photostory Deluxe 2027」",
-      "url": "https://dc.watch.impress.co.jp/docs/news/2166055.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2166/055/01.jpg",
-      "summary": "ソースネクスト株式会社は12月17日（木）、フォトムービー作成ソフト「MAGIX Photostory Deluxe 2027」を発売した。ダウンロード版で提供される買い切り型のWindows用ソフト。価格は6,600円（ダウンロード版）。",
-      "summary_bullets": [
-        "ソースネクスト株式会社は12月17日（木）、フォトムービー作成ソフト「MAGIX Photostory Deluxe 2027」を発売した。ダウンロード版で提供される買い切り型のWindows用ソフト。価格は6,600円（ダウンロード版）。"
-      ],
-      "published_at": "2026-12-18T15:16:14+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "15:16",
-      "is_today": false
-    },
-    {
-      "id": "251b06df72b7",
-      "title": "アニメ調AI創作ツール「Tsubaki 3.5」公開。男女特化モードでキャラクター表現が向上",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2166063.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2166/063/00.jpg",
-      "summary": "AI二次元創作プラットフォーム「PixAI」を運営するMetanomalyは12月18日、アニメ調オールインワンAI創作ツール「Tsubaki」シリーズの新モデル「Tsubaki 3.5」を公開した。",
-      "summary_bullets": [
-        "AI二次元創作プラットフォーム「PixAI」を運営するMetanomalyは12月18日、アニメ調オールインワンAI創作ツール「Tsubaki」シリーズの新モデル「Tsubaki 3.5」を公開した。"
-      ],
-      "published_at": "2026-12-18T15:15:08+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "15:15",
-      "is_today": false
-    },
-    {
-      "id": "fbee086b33e9",
-      "title": "モバイルSuica利用者内のteppay利用率は？　ポイント還元率で行動変化も　ICT総研のコード決済調査",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/18/news081.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/18/l_asa_ICT_01.jpg",
-      "summary": "ICT総研は、コード決済の利用動向調査を発表。決済金額は右肩上がりで拡大し、2027年には同16.0％増の23.2兆円の見込み。サービス開始から短期間にも関わらず、モバイルSuica利用者に限るとteppay利用率は10.4％となった。",
-      "summary_bullets": [
-        "ICT総研は、コード決済の利用動向調査を発表。決済金額は右肩上がりで拡大し、2027年には同16.0％増の23.2兆円の見込み。サービス開始から短期間にも関わらず、モバイルSuica利用者に限るとteppay利用率は10.4％となった。"
-      ],
-      "published_at": "2026-12-18T15:11:00+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "15:11",
-      "is_today": false
-    },
-    {
-      "id": "da2768e20db3",
-      "title": "ドコモSMTBネット銀行が「おまかせ運用」開始、AIが市場を予測して自動運用",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2166046.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2166/046/sub.png",
-      "summary": "ドコモSMTBネット銀行とFOLIOは、ドコモSMTBネット銀行のアプリで投資一任サービス「おまかせ運用 by FOLIO」の提供を開始した。",
-      "summary_bullets": [
-        "ドコモSMTBネット銀行とFOLIOは、ドコモSMTBネット銀行のアプリで投資一任サービス「おまかせ運用 by FOLIO」の提供を開始した。"
-      ],
-      "published_at": "2026-12-18T15:07:40+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "15:07",
-      "is_today": false
-    },
-    {
-      "id": "214cbfee61d1",
-      "title": "いすゞ「エルフ」「ギガ」など22万4459台リコール 電気装置や原動機の不具合でエンジンストールのおそれ",
-      "url": "https://car.watch.impress.co.jp/docs/news/2166044.html",
-      "media": "Car Watch",
-      "genre": "car",
-      "genre_name": "自動車・モビリティ",
-      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2166/044/01.jpg",
-      "summary": "いすゞ自動車は12月17日、電気装置や原動機の不具合があるとして、「エルフ」「ギガ」など計22万4459台のリコールを国土交通省に届け出た。",
-      "summary_bullets": [
-        "いすゞ自動車は12月17日、電気装置や原動機の不具合があるとして、「エルフ」「ギガ」など計22万4459台のリコールを国土交通省に届け出た。"
-      ],
-      "published_at": "2026-12-18T15:07:06+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "15:07",
-      "is_today": false
-    },
-    {
-      "id": "2d28d9180551",
-      "title": "ご当地ナンバーに「草加」が登場 国交省が図柄ナンバープレート（地方版）で新たに8件の導入予定地域決定",
-      "url": "https://car.watch.impress.co.jp/docs/news/2166059.html",
-      "media": "Car Watch",
-      "genre": "car",
-      "genre_name": "自動車・モビリティ",
-      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2166/059/01.jpg",
-      "summary": "国土交通省は12月18日、新たな「ご当地ナンバー」として、埼玉県草加市を区域とする地域名表示「草加」を追加することを決定。合わせて「図柄ナンバープレート（地方版）」について、2027年11月ごろ交付に向けた図柄の導入予定地域を決定した。",
-      "summary_bullets": [
-        "国土交通省は12月18日、新たな「ご当地ナンバー」として、埼玉県草加市を区域とする地域名表示「草加」を追加することを決定。合わせて「図柄ナンバープレート（地方版）」について、2027年11月ごろ交付に向けた図柄の導入予定地域を決定した。"
-      ],
-      "published_at": "2026-12-18T15:05:35+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "15:05",
-      "is_today": false
-    },
-    {
-      "id": "18ba46cb523c",
-      "title": "Google検索、子供向けにAI機能を無効化できるように　学校や保護者が設定",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2166036.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2166/036/01.jpg",
-      "summary": "米グーグル（Google）は、子供のAI機能の利用について、学校や保護者向けの管理機能を拡充すると発表した。今後数カ月以内に、AI機能を省いたGoogle検索を選択できるようにする。",
-      "summary_bullets": [
-        "米グーグル（Google）は、子供のAI機能の利用について、学校や保護者向けの管理機能を拡充すると発表した。今後数カ月以内に、AI機能を省いたGoogle検索を選択できるようにする。"
-      ],
-      "published_at": "2026-12-18T15:04:55+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "15:04",
-      "is_today": false
-    },
-    {
-      "id": "1c2517bcc8df",
-      "title": "開聞岳を望みながら線路を歩く…JR最南端の駅を目指すツアー 指宿枕崎線でレールウォーク　線路を走るアルミカート乗車も",
-      "url": "https://dc.watch.impress.co.jp/docs/news/event/2166031.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2166/031/top.jpg",
-      "summary": "九州旅客鉄道（JR九州）は、指宿枕崎線の線路上を歩くツアー「指宿枕崎線レールウォーク」を2027年1月15日（金）に開催する。12月18日（金）より予約を受け付けている。",
-      "summary_bullets": [
-        "九州旅客鉄道（JR九州）は、指宿枕崎線の線路上を歩くツアー「指宿枕崎線レールウォーク」を2027年1月15日（金）に開催する。12月18日（金）より予約を受け付けている。"
-      ],
-      "published_at": "2026-12-18T14:42:19+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "14:42",
-      "is_today": false
-    },
-    {
-      "id": "f21bdc3645e2",
-      "title": "キャンペーン：片道3,790円からのジェットスター国内線セール　一部路線は年始も対象",
-      "url": "https://dc.watch.impress.co.jp/docs/news/campaign/2166026.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2166/026/01.jpg",
-      "summary": "ジェットスター・ジャパン株式会社は、国内線を対象とした「Super Star Sale」を12月18日（金）から実施している。対象となる搭乗期間は2027年1月〜6月。",
-      "summary_bullets": [
-        "ジェットスター・ジャパン株式会社は、国内線を対象とした「Super Star Sale」を12月18日（金）から実施している。対象となる搭乗期間は2027年1月〜6月。"
-      ],
-      "published_at": "2026-12-18T14:33:04+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "14:33",
-      "is_today": false
-    },
-    {
-      "id": "82d99edcde37",
-      "title": "長野ツルヤで爆買いまで楽しんだe-MTB走り納め",
-      "url": "https://kaden.watch.impress.co.jp/docs/column/iikoto/2166041.html",
-      "media": "家電 Watch",
-      "genre": "appliance",
-      "genre_name": "家電・ライフ",
-      "thumbnail": "https://kaden.watch.impress.co.jp/img/kdw/list/2166/041/001.jpg",
-      "summary": "先週末にe-MTB走り納めで長野県へ。梅雨のように雨が続いた12月ですが、当日は驚くほどの快晴で気温も高く、最高のライドを楽しんできました。ライド中は人はもちろん、クルマともすれ違わない静かで贅沢な時間でした。今年は暖冬のためクマがまだ冬眠していなそうだったので、十分な対策グッズも装備しながらでしたが、森の中でクマさんと出会うこともありませんでした。",
-      "summary_bullets": [
-        "先週末にe-MTB走り納めで長野県へ。梅雨のように雨が続いた12月ですが、当日は驚くほどの快晴で気温も高く、最高のライドを楽しんできました。ライド中は人はもちろん、クルマともすれ違わない静かで贅沢な時間でした。今年は暖冬のためクマがまだ冬眠していなそうだったので、十分な対策グッズも装備しながらでしたが、森の中でクマさんと出会うこともありませんでした。"
-      ],
-      "published_at": "2026-12-18T14:30:00+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "14:30",
-      "is_today": false
-    },
-    {
-      "id": "ae52546b2baf",
-      "title": "メモリとNANDのスポットが下落。NANDは1年前より安く",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2166043.html",
-      "media": "PC Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2166/043/1.png",
-      "summary": "高騰が続いていたメモリ価格に、下落の流れがはっきり見えてきた。市場調査会社TrendForceは12月16日(台湾時間)、メモリのスポット価格に関する週報を公開した。NANDフラッシュとDRAMはどちらも値下がりが続いていて、NANDのウェハ価格は1年前の水準を下回った。",
-      "summary_bullets": [
-        "高騰が続いていたメモリ価格に、下落の流れがはっきり見えてきた。市場調査会社TrendForceは12月16日(台湾時間)、メモリのスポット価格に関する週報を公開した。NANDフラッシュとDRAMはどちらも値下がりが続いていて、NANDのウェハ価格は1年前の水準を下回った。"
-      ],
-      "published_at": "2026-12-18T14:18:16+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "14:18",
-      "is_today": false
-    },
-    {
-      "id": "b48e9166f211",
-      "title": "VAIOが残価設定型クレジットを導入。月6千円からVAIO SX14-Rが買える",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2165937.html",
-      "media": "PC Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2165/937/01.jpg",
-      "summary": "VAIOは12月17日、同社直販サイトのVAIOストアにおいて、個人向けモバイルノート「VAIO SX14-R(VJS4R28)」を対象に残価設定型クレジットでの販売を開始した。月々の支払金額は、残価8万円/36回払いの場合で7,200円(初月のみ9,000円)、残価6万円/48回払いの場合で6,000円(初月のみ1万円)。2027年1月28日までは初月の支払いが0円になるキャンペーンを実施している。金利手数料はVAIOが負担するため0円。",
-      "summary_bullets": [
-        "VAIOは12月17日、同社直販サイトのVAIOストアにおいて、個人向けモバイルノート「VAIO SX14-R(VJS4R28)」を対象に残価設定型クレジットでの販売を開始した。月々の支払金額は、残価8万円/36回払いの場合で7,200円(初月のみ9,000円)、残価6万円/48回払いの場合で6,000円(初月のみ1万円)。2027年1月28日までは初..."
-      ],
-      "published_at": "2026-12-18T14:10:12+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "14:10",
-      "is_today": false
-    },
-    {
-      "id": "6191393431bc",
-      "title": "ソフトバンク、HAPSや衛星通信の「クラッター損失モデル」国際標準化",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2166035.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2166/035/00.jpg",
-      "summary": "ソフトバンクは18日、成層圏通信プラットフォーム（HAPS）や衛星通信などと、地上の通信ネットワークとの電波干渉の検討に用いる新たな「クラッター損失モデル」について、国際標準化を達成したと発表した。",
-      "summary_bullets": [
-        "ソフトバンクは18日、成層圏通信プラットフォーム（HAPS）や衛星通信などと、地上の通信ネットワークとの電波干渉の検討に用いる新たな「クラッター損失モデル」について、国際標準化を達成したと発表した。"
-      ],
-      "published_at": "2026-12-18T14:09:13+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "14:09",
-      "is_today": false
-    },
-    {
-      "id": "65ba4db26f52",
-      "title": "スマホから床暖房オンオフできるスマホHEMS　Nature Remo",
-      "url": "https://kaden.watch.impress.co.jp/docs/news/2165537.html",
-      "media": "家電 Watch",
-      "genre": "appliance",
-      "genre_name": "家電・ライフ",
-      "thumbnail": "https://kaden.watch.impress.co.jp/img/kdw/list/2165/537/00-top.png",
-      "summary": "Natureは、スマホHEMS「Nature Remo E(ネイチャーリモイー)」「Nature Remo E2(ネイチャーリモイーツー)」の対応機器に、通信規格「ECHONET Lite」対応の床暖房を12月16日に追加した。専用アプリ「Nature Home」から、外出先でも床暖房の電源オン/オフや部屋ごとの強さ変更、運転状態の確認が可能。追加料金は不要で、アプリのver 61.1.0以上(iOS/Android)で利用できる。",
-      "summary_bullets": [
-        "Natureは、スマホHEMS「Nature Remo E(ネイチャーリモイー)」「Nature Remo E2(ネイチャーリモイーツー)」の対応機器に、通信規格「ECHONET Lite」対応の床暖房を12月16日に追加した。専用アプリ「Nature Home」から、外出先でも床暖房の電源オン/オフや部屋ごとの強さ変更、運転状態の確認が可能。追加料金..."
-      ],
-      "published_at": "2026-12-18T14:04:00+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "14:04",
-      "is_today": false
-    },
-    {
-      "id": "70029616d740",
-      "title": "アドビ、パーソナルAIエージェント対応の新機能でEC取引を円滑化",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2166028.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2166/028/0.jpg",
-      "summary": "アドビは12月18日、消費者に代わって行動するパーソナルAIエージェントの台頭に対応し、企業の顧客獲得を支援する新機能群を「Adobe CX Enterprise」の一部として導入すると発表した。",
-      "summary_bullets": [
-        "アドビは12月18日、消費者に代わって行動するパーソナルAIエージェントの台頭に対応し、企業の顧客獲得を支援する新機能群を「Adobe CX Enterprise」の一部として導入すると発表した。"
-      ],
-      "published_at": "2026-12-18T14:02:24+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "14:02",
-      "is_today": false
-    },
-    {
-      "id": "60aa6f63a784",
-      "title": "Focal Professional SHAPE 製品開発ストーリー 〜 多くのアーティストが愛用するスタジオ・モニターはいかにして生まれたのか",
-      "url": "https://icon.jp/archives/29134",
-      "media": "ICON",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://icon.jp/wp-content/uploads/2026/12/29134-thumbnail.jpg",
-      "summary": "フランスの名門、Focal Professionalが2017年に発売したSHAPEシリーズは、世界中のアーティスト／エンジニア／クリエイターが愛用するニアフィールド・モニターです。Focal Professionalが […]",
-      "summary_bullets": [
-        "フランスの名門、Focal Professionalが2017年に発売したSHAPEシリーズは、世界中のアーティスト／エンジニア／クリエイターが愛用するニアフィールド・モニターです。Focal Professionalが […]"
-      ],
-      "published_at": "2026-12-18T14:00:00+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "14:00",
-      "is_today": false
-    },
-    {
-      "id": "088eb31be104",
-      "title": "エディオンなんば本店、人型ロボットで接客実証 2体が商品説明や館内案内を担当、AI製品の体験コーナーも新設",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2166008.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2166/008/00.jpg",
-      "summary": "エディオンは12月19日、「エディオンなんば本店」において、ヒューマノイドロボット（人型ロボット）を活用した店頭案内と商品説明の実証実験を開始する。あわせて、最新のAI家電やコミュニケーションロボットなどを集めた体験コーナーを新設する。",
-      "summary_bullets": [
-        "エディオンは12月19日、「エディオンなんば本店」において、ヒューマノイドロボット（人型ロボット）を活用した店頭案内と商品説明の実証実験を開始する。あわせて、最新のAI家電やコミュニケーションロボットなどを集めた体験コーナーを新設する。"
-      ],
-      "published_at": "2026-12-18T13:54:34+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "13:54",
-      "is_today": false
-    },
-    {
-      "id": "9223636d4959",
-      "title": "「BeReal.」の新CEOにオリアン・メナール氏、国内の月間利用者は650万人",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2166016.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2166/016/02.jpg",
-      "summary": "写真共有SNS「BeReal.」（ビーリアル）を運営するフランスのBeReal SASは18日、最高経営責任者（CEO）にオリアン・メナール氏が就任したと発表した。国内の月間アクティブユーザー数は650万人で、今後は利用者の拡大や新機能の開発に注力する。",
-      "summary_bullets": [
-        "写真共有SNS「BeReal.」（ビーリアル）を運営するフランスのBeReal SASは18日、最高経営責任者（CEO）にオリアン・メナール氏が就任したと発表した。国内の月間アクティブユーザー数は650万人で、今後は利用者の拡大や新機能の開発に注力する。"
-      ],
-      "published_at": "2026-12-18T13:53:47+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "13:53",
-      "is_today": false
-    },
-    {
-      "id": "72127c3da89c",
-      "title": "Audibleで村上龍「ピアッシング」を配信開始、朗読は三上博史",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2166021.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2166/021/01.jpeg",
-      "summary": "Audibleは、2026年10月17日に逝去した村上龍の小説「ピアッシング」を、俳優三上博史の朗読で、12月18日に配信を開始した。",
-      "summary_bullets": [
-        "Audibleは、2026年10月17日に逝去した村上龍の小説「ピアッシング」を、俳優三上博史の朗読で、12月18日に配信を開始した。"
-      ],
-      "published_at": "2026-12-18T13:53:21+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "13:53",
-      "is_today": false
-    },
-    {
-      "id": "e92e53b2ed35",
-      "title": "Windows 11更新時にエラー発生の可能性。99%で失敗することも",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2166005.html",
-      "media": "PC Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2166/005/01.jpg",
-      "summary": "Microsoftは12月11日、12月度のWindowsセキュリティ更新プログラム「KB5135566」およびこれ以降の更新プログラムで、インストールが失敗してしまう不具合があると報告した。",
-      "summary_bullets": [
-        "Microsoftは12月11日、12月度のWindowsセキュリティ更新プログラム「KB5135566」およびこれ以降の更新プログラムで、インストールが失敗してしまう不具合があると報告した。"
-      ],
-      "published_at": "2026-12-18T13:38:39+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "13:38",
-      "is_today": false
-    },
-    {
-      "id": "38ffad52dc1c",
-      "title": "ホンダ、原付二種スポーツモデル「CB125R」の一部仕様とカラーリングを変更",
-      "url": "https://car.watch.impress.co.jp/docs/news/2166019.html",
-      "media": "Car Watch",
-      "genre": "car",
-      "genre_name": "自動車・モビリティ",
-      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2166/019/002.jpg",
-      "summary": "本田技研工業は12月18日、ダイナミックなスタイリングと軽快な走りが魅力の原付二種（第二種原動機付自転車）スポーツモデル「CB125R」の一部仕様とカラーリングを変更し、2027年1月21日に発売すると発表した。価格は57万2000円。",
-      "summary_bullets": [
-        "本田技研工業は12月18日、ダイナミックなスタイリングと軽快な走りが魅力の原付二種（第二種原動機付自転車）スポーツモデル「CB125R」の一部仕様とカラーリングを変更し、2027年1月21日に発売すると発表した。価格は57万2000円。"
-      ],
-      "published_at": "2026-12-18T13:33:51+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "13:33",
-      "is_today": false
-    },
-    {
-      "id": "1aa8c94466f5",
-      "title": "Microsoftが「Windows 11」の12月更新をインストールできない問題の解消手順を案内　自動修復できない場合は「回復」を",
-      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/18/news076.html",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://image.itmedia.co.jp/pcuser/articles/2612/18/cover_news076.jpg",
-      "summary": "10月のプレビュー更新をインストールしたWindows 11デバイスにおいて12月のセキュリティ更新プログラムをインストールできない問題について、自動修復の提供が開始された。自動修復がうまくいかない場合は、Windows Updateの「回復」を使うと修復可能だ。",
-      "summary_bullets": [
-        "10月のプレビュー更新をインストールしたWindows 11デバイスにおいて12月のセキュリティ更新プログラムをインストールできない問題について、自動修復の提供が開始された。自動修復がうまくいかない場合は、Windows Updateの「回復」を使うと修復可能だ。"
-      ],
-      "published_at": "2026-12-18T13:30:00+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "13:30",
-      "is_today": false
-    },
-    {
-      "id": "784a93009d90",
-      "title": "Hasselblad XCD「Eシリーズ」に標準画角の新レンズ　50mm相当の「XCD 1,7/65E」　VCMでAFが高速に",
-      "url": "https://dc.watch.impress.co.jp/docs/news/2166014.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2166/014/02.jpg",
-      "summary": "Hasselbladは、Xシステム用の交換レンズ「XCD 1,7/65E」を発表した。価格は95万5,000円。フラッグシップを謳うEシリーズに属する新製品。",
-      "summary_bullets": [
-        "Hasselbladは、Xシステム用の交換レンズ「XCD 1,7/65E」を発表した。価格は95万5,000円。フラッグシップを謳うEシリーズに属する新製品。"
-      ],
-      "published_at": "2026-12-18T13:29:47+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "13:29",
-      "is_today": false
-    },
-    {
-      "id": "8c962c0b58c3",
-      "title": "楽天モバイル、日産神奈川販売3店舗に期間限定ショップ――車の商談や点検の待ち時間にスマホ相談・契約　2027年3月まで",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2165946.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/946/01.jpg",
-      "summary": "楽天モバイルと日産神奈川販売は、18日～2027年3月31日の期間限定で、日産神奈川販売の一部店舗内に「楽天モバイルショップ」を出店する共同企画「NISSAN×楽天モバイル Shop in Shop」を開始した。両社が連携して企画を行うのは今回が初めてで、楽天モバイルが自動車販売店に店舗を併設するのも初の取り組みとなる。",
-      "summary_bullets": [
-        "楽天モバイルと日産神奈川販売は、18日～2027年3月31日の期間限定で、日産神奈川販売の一部店舗内に「楽天モバイルショップ」を出店する共同企画「NISSAN×楽天モバイル Shop in Shop」を開始した。両社が連携して企画を行うのは今回が初めてで、楽天モバイルが自動車販売店に店舗を併設するのも初の取り組みとなる。"
-      ],
-      "published_at": "2026-12-18T13:26:52+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "13:26",
-      "is_today": false
-    },
-    {
-      "id": "3e887a7c6cad",
-      "title": "日野自動車、小型バッテリEVトラック「日野デュトロ Z EV」に積載量2tクラス新設",
-      "url": "https://car.watch.impress.co.jp/docs/news/2166009.html",
-      "media": "Car Watch",
-      "genre": "car",
-      "genre_name": "自動車・モビリティ",
-      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2166/009/001.jpg",
-      "summary": "日野自動車は12月15日、小型BEV（バッテリ電気自動車）「日野デュトロ Z EV」シリーズに、新たに積載量2tクラスを設定して発売した。",
-      "summary_bullets": [
-        "日野自動車は12月15日、小型BEV（バッテリ電気自動車）「日野デュトロ Z EV」シリーズに、新たに積載量2tクラスを設定して発売した。"
-      ],
-      "published_at": "2026-12-18T13:25:37+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "13:25",
-      "is_today": false
-    },
-    {
-      "id": "d0177a6bf171",
-      "title": "SUUNTO、スポーツウォッチ3機種に無料アプデ　ペース計画機能も",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2165989.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/989/sub1.jpg",
-      "summary": "SUUNTO Japanは18日、スポーツウォッチ「Suunto Race 2／Race 3S／Vertical 2」向けの無料ソフトウェアアップデート（バージョン2.59.26）を7日から順次配信していると発表した。アップデートはSuuntoアプリ経由で適用できる。",
-      "summary_bullets": [
-        "SUUNTO Japanは18日、スポーツウォッチ「Suunto Race 2／Race 3S／Vertical 2」向けの無料ソフトウェアアップデート（バージョン2.59.26）を7日から順次配信していると発表した。アップデートはSuuntoアプリ経由で適用できる。"
-      ],
-      "published_at": "2026-12-18T13:22:16+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "13:22",
-      "is_today": false
-    },
-    {
-      "id": "49a536fef8df",
-      "title": "Mac版「Gemini」の自動操作機能が無料開放　アプリやWebサイトの操作を代行",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2165986.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/986/gemini.jpg",
-      "summary": "グーグル（Google）は、Mac版の生成AIサービス「Gemini」アプリについて、ユーザーに代わってパソコンを操作する「Computer use」機能の無料提供を開始したと発表した。",
-      "summary_bullets": [
-        "グーグル（Google）は、Mac版の生成AIサービス「Gemini」アプリについて、ユーザーに代わってパソコンを操作する「Computer use」機能の無料提供を開始したと発表した。"
-      ],
-      "published_at": "2026-12-18T13:22:12+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "13:22",
-      "is_today": false
-    },
-    {
-      "id": "892d6bc1df24",
-      "title": "LAOWA、開放F2の大口径ティルト・シフトレンズ　35mmフルサイズ・中判に対応　三脚座も装備",
-      "url": "https://dc.watch.impress.co.jp/docs/news/2165988.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2165/988/01x.jpg",
-      "summary": "株式会社サイトロンジャパンは12月18日（金）、LAOWAの交換レンズ「24mm F2 Zero-D Tilt-Shift」の受注販売を開始した。市場予想価格は28万円前後。キヤノンRF、ソニーE、ニコンZ、Hasselblad X、富士フイルムG、Lマウント用を用意する。",
-      "summary_bullets": [
-        "株式会社サイトロンジャパンは12月18日（金）、LAOWAの交換レンズ「24mm F2 Zero-D Tilt-Shift」の受注販売を開始した。市場予想価格は28万円前後。キヤノンRF、ソニーE、ニコンZ、Hasselblad X、富士フイルムG、Lマウント用を用意する。"
-      ],
-      "published_at": "2026-12-18T13:18:24+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "13:18",
-      "is_today": false
-    },
-    {
-      "id": "950fa03a6463",
-      "title": "GAZOO Racing、2027年モータースポーツ活動計画を発表 スーパーGTにジャック・ドゥーハン選手、スーパーフォーミュラに岩佐歩夢選手が加入",
-      "url": "https://car.watch.impress.co.jp/docs/news/2166004.html",
-      "media": "Car Watch",
-      "genre": "car",
-      "genre_name": "自動車・モビリティ",
-      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2166/004/001.jpg",
-      "summary": "GAZOO Racing（GR）は12月18日、2027年のモータースポーツ活動計画を発表した。SUPER GTや全日本スーパーフォーミュラ選手権などの国内トップカテゴリーへの参戦体制に加え、ドライバー育成プログラムや参加型モータースポーツの2027年シーズン日程などを明らかにしている。",
-      "summary_bullets": [
-        "GAZOO Racing（GR）は12月18日、2027年のモータースポーツ活動計画を発表した。SUPER GTや全日本スーパーフォーミュラ選手権などの国内トップカテゴリーへの参戦体制に加え、ドライバー育成プログラムや参加型モータースポーツの2027年シーズン日程などを明らかにしている。"
-      ],
-      "published_at": "2026-12-18T13:15:46+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "13:15",
-      "is_today": false
-    },
-    {
-      "id": "130ced20b0bf",
-      "title": "真っ赤なダイソン登場　Supreme限定モデル",
-      "url": "https://kaden.watch.impress.co.jp/docs/news/2165975.html",
-      "media": "家電 Watch",
-      "genre": "appliance",
-      "genre_name": "家電・ライフ",
-      "thumbnail": "https://kaden.watch.impress.co.jp/img/kdw/list/2165/975/01.jpg",
-      "summary": "ダイソンのスティック掃除機が、Supremeブランドとコラボした限定モデル「Supreme/Dyson V12 Detect」が登場する。",
-      "summary_bullets": [
-        "ダイソンのスティック掃除機が、Supremeブランドとコラボした限定モデル「Supreme/Dyson V12 Detect」が登場する。"
-      ],
-      "published_at": "2026-12-18T13:04:00+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "13:04",
-      "is_today": false
-    },
-    {
-      "id": "b4bc045886fe",
-      "title": "ノートPCのバッテリー寿命を延ばすAnkerの100W充電器　専用アプリで充電上限を制御　劣化を抑える保護充電モードも",
-      "url": "https://dc.watch.impress.co.jp/docs/news/2165966.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2165/966/01.png",
-      "summary": "アンカー・ジャパン株式会社は、ノートPCのバッテリー寿命に着目したUSB充電器「Anker Laptop Charger Pro」を12月25日（金）に発売する。価格は8,990円。カラーはダークグレー、シルバー。",
-      "summary_bullets": [
-        "アンカー・ジャパン株式会社は、ノートPCのバッテリー寿命に着目したUSB充電器「Anker Laptop Charger Pro」を12月25日（金）に発売する。価格は8,990円。カラーはダークグレー、シルバー。"
-      ],
-      "published_at": "2026-12-18T12:49:23+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "12:49",
-      "is_today": false
-    },
-    {
-      "id": "1d53e82debf9",
-      "title": "12GBメモリと約5030万画素ライカカメラを搭載した「AQUOS R9（整備済み品）」が6万円",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/18/news080.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/18/l_amazon_k7m2p9x4124400-01.jpg",
-      "summary": "Amazon.co.jpで、Hi Secondによる整備済みのドコモ版スマートフォン「AQUOS R9」（SH-51E／ホワイト）が6万円で販売中だ。Snapdragon 7+ Gen 3と12GBメモリを搭載し、6.5型ディスプレイや背面に2眼の約5030万画素カメラを備える。",
-      "summary_bullets": [
-        "Amazon.co.jpで、Hi Secondによる整備済みのドコモ版スマートフォン「AQUOS R9」（SH-51E／ホワイト）が6万円で販売中だ。Snapdragon 7+ Gen 3と12GBメモリを搭載し、6.5型ディスプレイや背面に2眼の約5030万画素カメラを備える。"
-      ],
-      "published_at": "2026-12-18T12:45:00+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "12:45",
-      "is_today": false
-    },
-    {
-      "id": "0ab4436ffafa",
-      "title": "カード型AIボイスレコーダー「Rimo Recorder」発売、1万6800円",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2165936.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/936/04.jpg",
-      "summary": "Rimoは18日、カード型のAIボイスレコーダー「Rimo Recorder（リモ レコーダー）」を発売した。価格は1万6800円で、公式オンラインストアで取り扱う。AI議事録サービス「Rimo」のプロプラン3カ月分が付属する。",
-      "summary_bullets": [
-        "Rimoは18日、カード型のAIボイスレコーダー「Rimo Recorder（リモ レコーダー）」を発売した。価格は1万6800円で、公式オンラインストアで取り扱う。AI議事録サービス「Rimo」のプロプラン3カ月分が付属する。"
-      ],
-      "published_at": "2026-12-18T12:39:06+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "12:39",
-      "is_today": false
-    },
-    {
-      "id": "87fb9647f01a",
-      "title": "アンカー、ノートパソコンのバッテリー劣化を抑える充電器",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2165968.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/968/01.png",
-      "summary": "アンカー・ジャパンは、専用のデスクトップアプリと連携して、ノートパソコンの充電上限を設定するほか、出力を自動調整する保護モードにより、ノートパソコンのバッテリー劣化を抑えるUSB急速充電器「Anker Laptop Charger Pro」を12月25日に発売する。Anker Japan公式オンラインストアでの販売価格は8990円。",
-      "summary_bullets": [
-        "アンカー・ジャパンは、専用のデスクトップアプリと連携して、ノートパソコンの充電上限を設定するほか、出力を自動調整する保護モードにより、ノートパソコンのバッテリー劣化を抑えるUSB急速充電器「Anker Laptop Charger Pro」を12月25日に発売する。Anker Japan公式オンラインストアでの販売価格は8990円。"
-      ],
-      "published_at": "2026-12-18T12:38:41+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "12:38",
-      "is_today": false
-    },
-    {
-      "id": "296b47c299eb",
-      "title": "185Hz駆動ディスプレイと2億画素カメラを備えた「POCO F9 Pro 5G」が5％オフの11万3810円に",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/18/news079.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/18/l_amazon_8k9x2m4p123600-01.jpg",
-      "summary": "6330mAhの大容量バッテリーや185Hz駆動の6.59型AMOLEDディスプレイを搭載したスマートフォン「POCO F9 Pro 5G（12GB＋256GB）」が、Amazon.co.jpのタイムセールで5％オフの11万3810円で販売中だ。",
-      "summary_bullets": [
-        "6330mAhの大容量バッテリーや185Hz駆動の6.59型AMOLEDディスプレイを搭載したスマートフォン「POCO F9 Pro 5G（12GB＋256GB）」が、Amazon.co.jpのタイムセールで5％オフの11万3810円で販売中だ。"
-      ],
-      "published_at": "2026-12-18T12:38:00+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "12:38",
-      "is_today": false
-    },
-    {
-      "id": "06dc2b81f652",
-      "title": "LAOWAの等倍ティルト・シフトレンズ「55mm／100mm F2.8」にHasselblad Xマウントが追加",
-      "url": "https://dc.watch.impress.co.jp/docs/news/2165944.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2165/944/01.jpg",
-      "summary": "株式会社サイトロンジャパンは12月18日（金）、LAOWAのティルト・シフトレンズ「55mm F2.8 Tilt-Shift 1x Macro」および「100mm F2.8 Tilt-Shift 1x Macro」のHasselblad Xマウント用の受注販売を開始した。いずれも市場予想価格は27万円前後。",
-      "summary_bullets": [
-        "株式会社サイトロンジャパンは12月18日（金）、LAOWAのティルト・シフトレンズ「55mm F2.8 Tilt-Shift 1x Macro」および「100mm F2.8 Tilt-Shift 1x Macro」のHasselblad Xマウント用の受注販売を開始した。いずれも市場予想価格は27万円前後。"
-      ],
-      "published_at": "2026-12-18T12:23:07+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "12:23",
-      "is_today": false
-    },
-    {
-      "id": "2fe07ee18457",
-      "title": "ライカ5倍望遠カメラやFeliCaに対応した「Xiaomi 15T Pro（12GB＋512GB）」が6％オフの11万2482円に",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/18/news077.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/18/l_amazon_a7k9m2p4122000-01.jpg",
-      "summary": "ライカSummiluxの5倍望遠カメラやMediaTek Dimensity 9400+を搭載した「Xiaomi 15T Pro（12GB＋512GB）」が、Amazon.co.jpのタイムセールで6％オフの11万2482円で販売中だ。6.83型の144HzディスプレイやIP68防水防塵（じん）、おサイフケータイにも対応する。",
-      "summary_bullets": [
-        "ライカSummiluxの5倍望遠カメラやMediaTek Dimensity 9400+を搭載した「Xiaomi 15T Pro（12GB＋512GB）」が、Amazon.co.jpのタイムセールで6％オフの11万2482円で販売中だ。6.83型の144HzディスプレイやIP68防水防塵（じん）、おサイフケータイにも対応する。"
-      ],
-      "published_at": "2026-12-18T12:21:00+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "12:21",
-      "is_today": false
-    },
-    {
-      "id": "9261830f3abf",
-      "title": "言い直しはClaudeが整える、メールの返信も声で頼める「どこでも音声入力」",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2165938.html",
-      "media": "PC Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2165/938/1.jpg",
-      "summary": "途中で言い直しても、Claudeが整えた文章にして入力してくれる。Anthropicは12月17日(米国時間)、macOS、Windows、Linux(X11)向けのClaudeデスクトップアプリに、ほぼすべてのアプリやWebサイトの入力欄に音声で入力できる「どこでも音声入力」(英語名: quick write)をベータ版として追加した。Free、Pro、Max、Ultraプランで利用できる。TeamプランとEnterpriseプランは現時点で対象外。",
-      "summary_bullets": [
-        "途中で言い直しても、Claudeが整えた文章にして入力してくれる。Anthropicは12月17日(米国時間)、macOS、Windows、Linux(X11)向けのClaudeデスクトップアプリに、ほぼすべてのアプリやWebサイトの入力欄に音声で入力できる「どこでも音声入力」(英語名: quick write)をベータ版として追加した。Free、Pr..."
-      ],
-      "published_at": "2026-12-18T12:13:30+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "12:13",
-      "is_today": false
-    },
-    {
-      "id": "ab182b41187d",
-      "title": "2027年の写真トレンドがわかる、SNSで人気の写真家17名による「写真表現カタログ」　付録は「美しい日本の鉄道絶景カレンダー」",
-      "url": "https://dc.watch.impress.co.jp/docs/news/dcm/2165942.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2165/942/top.jpg",
-      "summary": "2027年の写真トレンドがわかる、SNSで人気の写真家17名による「写真表現カタログ」　付録は「美しい日本の鉄道絶景カレンダー」",
-      "summary_bullets": [
-        "（本文リンク先をご覧ください）"
-      ],
-      "published_at": "2026-12-18T12:07:44+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "12:07",
-      "is_today": false
-    },
-    {
-      "id": "fc30610a6291",
-      "title": "【家電ミニレビュー】ほんのり温かいドラえもんが家に! 抱っこして癒やされました",
-      "url": "https://kaden.watch.impress.co.jp/docs/column_review/kdnreview/2165533.html",
-      "media": "家電 Watch",
-      "genre": "appliance",
-      "genre_name": "家電・ライフ",
-      "thumbnail": "https://kaden.watch.impress.co.jp/img/kdw/list/2165/533/001.jpg",
-      "summary": "子供の頃から大好きなドラえもん。大人になった今でもその気持ちは変わらず、テレビ局にドラえもんの展示を見に行ったり、ドラえもんカフェに足を運んだり、コラボアイテムがあればチェックしています。",
-      "summary_bullets": [
-        "子供の頃から大好きなドラえもん。大人になった今でもその気持ちは変わらず、テレビ局にドラえもんの展示を見に行ったり、ドラえもんカフェに足を運んだり、コラボアイテムがあればチェックしています。"
-      ],
-      "published_at": "2026-12-18T12:04:00+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "12:04",
-      "is_today": false
-    },
-    {
-      "id": "320b027eb476",
-      "title": "Apple Studio Display XDRにも対応するモニターアーム　BenQがMac向け新ブランド「INFTYLAB」を始動",
-      "url": "https://dc.watch.impress.co.jp/docs/news/2165940.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2165/940/01.jpg",
-      "summary": "ベンキュージャパンは、Macユーザー向けデスクトップアクセサリーの新ブランド「INFTYLAB」を立ち上げた。第1弾として、モニターアーム「Studio Arm」、マウス「M Mouse」、デスクマット「Flow Desk Mat」の4製品を12月23日（水）に発売する。価格はいずれもオープン。楽天市場、Amazon.co.jp、一部量販店で販売する。",
-      "summary_bullets": [
-        "ベンキュージャパンは、Macユーザー向けデスクトップアクセサリーの新ブランド「INFTYLAB」を立ち上げた。第1弾として、モニターアーム「Studio Arm」、マウス「M Mouse」、デスクマット「Flow Desk Mat」の4製品を12月23日（水）に発売する。価格はいずれもオープン。楽天市場、Amazon.co.jp、一部量販店で販売する。"
-      ],
-      "published_at": "2026-12-18T12:00:10+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "12:00",
-      "is_today": false
-    },
-    {
-      "id": "c93b09792017",
-      "title": "日本は日常の延長、欧米は「区切り」　約1分でAI故人を生成できる「RightBack.ai」で日本語版だけに見られる“ある傾向”とは？",
-      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/18/news071.html",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://image.itmedia.co.jp/pcuser/articles/2612/18/cover_news071.jpg",
-      "summary": "欧州に拠点を置くソフトウェア開発チームが、双方向で会話できるAI故人を生成するアプリを開発した。2026年11月に複数の言語版をリリースしたところ、日本語版だけで突出した傾向が見られたという。",
-      "summary_bullets": [
-        "欧州に拠点を置くソフトウェア開発チームが、双方向で会話できるAI故人を生成するアプリを開発した。2026年11月に複数の言語版をリリースしたところ、日本語版だけで突出した傾向が見られたという。"
-      ],
-      "published_at": "2026-12-18T12:00:00+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "12:00",
-      "is_today": false
-    },
-    {
-      "id": "82cc121747ad",
-      "title": "フォルクスワーゲン、バッテリEVミニバン「ID. Buzz」を一部仕様変更して価格も改定",
-      "url": "https://car.watch.impress.co.jp/docs/news/2165945.html",
-      "media": "Car Watch",
-      "genre": "car",
-      "genre_name": "自動車・モビリティ",
-      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2165/945/001.jpg",
-      "summary": "フォルクスワーゲン ジャパンは、フル電動ミニバン「ID. Buzz」の一部仕様を変更し、価格およびオプション価格の変更を実施した。新価格はID. Buzz Proが888万9000円、ID. Buzz Pro Long Wheelbaseが997万9000円。",
-      "summary_bullets": [
-        "フォルクスワーゲン ジャパンは、フル電動ミニバン「ID. Buzz」の一部仕様を変更し、価格およびオプション価格の変更を実施した。新価格はID. Buzz Proが888万9000円、ID. Buzz Pro Long Wheelbaseが997万9000円。"
-      ],
-      "published_at": "2026-12-18T11:58:17+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "11:58",
-      "is_today": false
-    },
-    {
-      "id": "303fca8e3e2b",
-      "title": "光岡自動車、新型プロトタイプを「東京オートサロン2027」で初披露",
-      "url": "https://car.watch.impress.co.jp/docs/news/2165951.html",
-      "media": "Car Watch",
-      "genre": "car",
-      "genre_name": "自動車・モビリティ",
-      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2165/951/01.jpg",
-      "summary": "光岡自動車は12月18日、2027年1月15日～17日に幕張メッセ（千葉県千葉市美浜区）で開催される「東京オートサロン2027」に初出展すると発表した。会場では、同社の次なる挑戦として「新型プロトタイプ」を初披露、車両の詳細については、会場で発表予定。",
-      "summary_bullets": [
-        "光岡自動車は12月18日、2027年1月15日～17日に幕張メッセ（千葉県千葉市美浜区）で開催される「東京オートサロン2027」に初出展すると発表した。会場では、同社の次なる挑戦として「新型プロトタイプ」を初披露、車両の詳細については、会場で発表予定。"
-      ],
-      "published_at": "2026-12-18T11:57:22+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "11:57",
-      "is_today": false
-    },
-    {
-      "id": "4e98c29f80d0",
-      "title": "インプレス、出力の「AIっぽさ」を消す実践書を発売 西脇資哲氏が生成AIとの対話で違和感を解消する方法を解説",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2165923.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2165/923/00.jpg",
-      "summary": "インプレスは、生成AIの出力に残る「AIっぽさ」の原因と、その改善方法を解説する書籍「AIっぽさを消す技術 違和感を見つけ、会話で仕上げる」を12月23日に発売する。著者は、日本マイクロソフトの業務執行役員／エバンジェリストを務める西脇資哲氏。",
-      "summary_bullets": [
-        "インプレスは、生成AIの出力に残る「AIっぽさ」の原因と、その改善方法を解説する書籍「AIっぽさを消す技術 違和感を見つけ、会話で仕上げる」を12月23日に発売する。著者は、日本マイクロソフトの業務執行役員／エバンジェリストを務める西脇資哲氏。"
-      ],
-      "published_at": "2026-12-18T11:57:16+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "11:57",
-      "is_today": false
-    },
-    {
-      "id": "833d8163c16f",
-      "title": "【本日みつけたお買い得品】約2千円引き！アサヒのプレデターエナジーがAmazonクリスマスSaleでオトク",
-      "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2165949.html",
-      "media": "PC Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2165/949/05.jpg",
-      "summary": "Amazonでは12月17日から23日までクリスマスSaleを開催中だ。セールにおいては、アサヒ飲料のエナジードリンク「プレデターエナジー 500ml×24本」が、12月31日までのクーポン適用により、現在の価格から1,841円引きとなる2,762円で販売中だ。1本あたりの価格は約115円。",
-      "summary_bullets": [
-        "Amazonでは12月17日から23日までクリスマスSaleを開催中だ。セールにおいては、アサヒ飲料のエナジードリンク「プレデターエナジー 500ml×24本」が、12月31日までのクーポン適用により、現在の価格から1,841円引きとなる2,762円で販売中だ。1本あたりの価格は約115円。"
-      ],
-      "published_at": "2026-12-18T11:47:45+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "11:47",
-      "is_today": false
-    },
-    {
-      "id": "92d869341747",
-      "title": "【本日みつけたお買い得品】Edifierのゲーミングスピーカーが約1万1千円引き。AmazonクリスマスSale",
-      "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2165928.html",
-      "media": "PC Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2165/928/04.jpg",
-      "summary": "Amazonでは12月17日から23日までクリスマスSaleを開催中だ。セールにおいて、Edifierのゲーミングモニタースピーカー「QR65」が、セールによる割引と1月2日まで利用可能なクーポン適用により、直近価格から1万1,069円引きの3万7,911円で購入できる。",
-      "summary_bullets": [
-        "Amazonでは12月17日から23日までクリスマスSaleを開催中だ。セールにおいて、Edifierのゲーミングモニタースピーカー「QR65」が、セールによる割引と1月2日まで利用可能なクーポン適用により、直近価格から1万1,069円引きの3万7,911円で購入できる。"
-      ],
-      "published_at": "2026-12-18T11:43:56+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "11:43",
-      "is_today": false
-    },
-    {
-      "id": "2eb4037fa1e1",
-      "title": "Meta「Muse」がリアルタイム音声対話に対応　表情が変わるアバターと旅行計画や面接練習",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/18/news075.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/18/cover_news075.jpg",
-      "summary": "Metaは12月18日、パーソナルAIエージェント「Muse」のボイスモードを日本で提供開始した。表情が変わるアバターやリアルタイム音声応答により、旅行計画や面接練習を自然な会話で進められる。iOSやAndroidに加え、Apple WatchやWear OS、CarPlayにも対応する。",
-      "summary_bullets": [
-        "Metaは12月18日、パーソナルAIエージェント「Muse」のボイスモードを日本で提供開始した。表情が変わるアバターやリアルタイム音声応答により、旅行計画や面接練習を自然な会話で進められる。iOSやAndroidに加え、Apple WatchやWear OS、CarPlayにも対応する。"
-      ],
-      "published_at": "2026-12-18T11:36:00+09:00",
-      "published_date": "2026-12-18",
-      "published_time": "11:36",
       "is_today": false
     }
   ]
