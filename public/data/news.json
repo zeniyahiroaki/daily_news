@@ -1,48 +1,303 @@
 {
-  "generated_at": "2026-12-21T03:42:35.105571+09:00",
-  "generated_at_formatted": "2026/12/21 03:42",
+  "generated_at": "2026-12-21T08:45:30.333576+09:00",
+  "generated_at_formatted": "2026/12/21 08:45",
   "target_date": "2026-12-21",
   "yesterday_date": "2026-12-20",
-  "total_articles": 51,
-  "today_articles_count": 4,
+  "total_articles": 60,
+  "today_articles_count": 19,
   "genres": [
     {
       "id": "all",
       "name": "すべて",
-      "count": 51
+      "count": 60
     },
     {
       "id": "tech",
       "name": "テクノロジー・AI",
-      "count": 28
+      "count": 31
     },
     {
       "id": "mobile",
       "name": "モバイル・通信",
-      "count": 6
+      "count": 7
     },
     {
       "id": "camera",
       "name": "カメラ・写真",
-      "count": 3
+      "count": 4
     },
     {
       "id": "music",
       "name": "音楽・DJ",
-      "count": 13
+      "count": 12
     },
     {
       "id": "car",
       "name": "自動車・モビリティ",
-      "count": 1
+      "count": 4
     },
     {
       "id": "appliance",
       "name": "家電・ライフ",
-      "count": 0
+      "count": 2
     }
   ],
   "articles": [
+    {
+      "id": "ffa4abd89a09",
+      "title": "便座を替えたらトイレ掃除減って感動! 東芝の瞬間式温水洗浄便座【私の2026】",
+      "url": "https://kaden.watch.impress.co.jp/docs/column_special/nenmatsu/2165016.html",
+      "media": "家電 Watch",
+      "genre": "appliance",
+      "genre_name": "家電・ライフ",
+      "thumbnail": "https://kaden.watch.impress.co.jp/img/kdw/list/2165/016/0.jpg",
+      "summary": "2026年に一番感動したのは、交換した便座です。約20年使ったトイレが壊れて東芝ライフスタイルの瞬間式温水洗浄便座「SCS-SRA7020」にしました。",
+      "summary_bullets": [
+        "2026年に一番感動したのは、交換した便座です。約20年使ったトイレが壊れて東芝ライフスタイルの瞬間式温水洗浄便座「SCS-SRA7020」にしました。"
+      ],
+      "published_at": "2026-12-21T08:04:00+09:00",
+      "published_date": "2026-12-21",
+      "published_time": "08:04",
+      "is_today": true
+    },
+    {
+      "id": "6b4de3da081e",
+      "title": "アルファ ロメオ、レザーブランド「BONAVENTURA」とコラボレーションした「ジュニア」日本専用限定車",
+      "url": "https://car.watch.impress.co.jp/docs/news/2166224.html",
+      "media": "Car Watch",
+      "genre": "car",
+      "genre_name": "自動車・モビリティ",
+      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2166/224/001.jpg",
+      "summary": "アルファ ロメオ（Stellantisジャパン）は12月18日、コンパクトモデル「ジュニア」の限定車「Essenza with BONAVENTURA（エッセンツァ ウィズ ボナベンチュラ）」を発売した。価格は510万円で、販売台数は50台限定。",
+      "summary_bullets": [
+        "アルファ ロメオ（Stellantisジャパン）は12月18日、コンパクトモデル「ジュニア」の限定車「Essenza with BONAVENTURA（エッセンツァ ウィズ ボナベンチュラ）」を発売した。価格は510万円で、販売台数は50台限定。"
+      ],
+      "published_at": "2026-12-21T08:00:00+09:00",
+      "published_date": "2026-12-21",
+      "published_time": "08:00",
+      "is_today": true
+    },
+    {
+      "id": "6b020198ee3c",
+      "title": "物理とクラウド、どっちも使える。エレコムのちょっとお得なUSBメモリ",
+      "url": "https://www.gizmodo.jp/article/2612-elecom-usb-memory-cloud-storage/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/16/f5de7744-d175-4358-a3b9-20c14033dce7/original.jpg?w=1200",
+      "summary": "2026年11月下旬発売のエレコム製USBメモリは20GBのクラウドストレージが付属。価格は32GBが4980円から。AES256bit暗号化などのセキュリティ機能を備える。",
+      "summary_bullets": [
+        "2026年11月下旬発売のエレコム製USBメモリは20GBのクラウドストレージが付属。価格は32GBが4980円から。AES256bit暗号化などのセキュリティ機能を備える。"
+      ],
+      "published_at": "2026-12-21T08:00:00+09:00",
+      "published_date": "2026-12-21",
+      "published_time": "08:00",
+      "is_today": true
+    },
+    {
+      "id": "1e074e4ddbe3",
+      "title": "Meta、AIエージェント「Muse」との会話を広告に活用へ　無効化しても共有済み情報は利用継続の可能性",
+      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004214/",
+      "media": "ITmedia Top",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://www.itmedia.co.jp/news/article/ogp/2612/21/2000004214/10015389/2048",
+      "summary": "Metaは、AIエージェント「Muse」の会話から抽出した興味・関心の情報をInstagramやFacebookと共有する新機能「Interests Connector」を発表した。早ければ2027年3月31日から広告にも活用する。新規ユーザーは初期設定で有効になっており、無効化しても取得済み情報の利用は続く可能性がある。",
+      "summary_bullets": [
+        "Metaは、AIエージェント「Muse」の会話から抽出した興味・関心の情報をInstagramやFacebookと共有する新機能「Interests Connector」を発表した。早ければ2027年3月31日から広告にも活用する。新規ユーザーは初期設定で有効になっており、無効化しても取得済み情報の利用は続く可能性がある。"
+      ],
+      "published_at": "2026-12-21T07:25:00+09:00",
+      "published_date": "2026-12-21",
+      "published_time": "07:25",
+      "is_today": true
+    },
+    {
+      "id": "932ca5a32596",
+      "title": "【あってよかった】110円で洗剤6本分! ダイソーで見つけた年末掃除がはかどるグッズ3選",
+      "url": "https://kaden.watch.impress.co.jp/docs/column/atte/2164561.html",
+      "media": "家電 Watch",
+      "genre": "appliance",
+      "genre_name": "家電・ライフ",
+      "thumbnail": "https://kaden.watch.impress.co.jp/img/kdw/list/2164/561/C01.jpg",
+      "summary": "定期巡回していてもそのたびに目新しい商品に遭遇する摩訶不思議空間ダイソー。2026年、年末も照準に入ったタイミングで見つけた、大掃除でも使えそうな目新しい商品を3種ご紹介したい。",
+      "summary_bullets": [
+        "定期巡回していてもそのたびに目新しい商品に遭遇する摩訶不思議空間ダイソー。2026年、年末も照準に入ったタイミングで見つけた、大掃除でも使えそうな目新しい商品を3種ご紹介したい。"
+      ],
+      "published_at": "2026-12-21T07:04:00+09:00",
+      "published_date": "2026-12-21",
+      "published_time": "07:04",
+      "is_today": true
+    },
+    {
+      "id": "cb660dc9b6ec",
+      "title": "「JRPA AWARD 2026」大賞はJRP（日本レースプロモーション）、特別賞は中須賀克行選手",
+      "url": "https://car.watch.impress.co.jp/docs/news/2166304.html",
+      "media": "Car Watch",
+      "genre": "car",
+      "genre_name": "自動車・モビリティ",
+      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2166/304/001.jpg",
+      "summary": "JRPA（日本レース写真家協会）は12月14日、「JRPA AWARD 2026」の大賞に全日本スーパーフォーミュラ選手権を運営するJRP（日本レースプロモーション）を、特別賞に全日本ロードレース選手権の最高峰クラスで13度の王座に輝いた中須賀克行選手を選出したと発表した。",
+      "summary_bullets": [
+        "JRPA（日本レース写真家協会）は12月14日、「JRPA AWARD 2026」の大賞に全日本スーパーフォーミュラ選手権を運営するJRP（日本レースプロモーション）を、特別賞に全日本ロードレース選手権の最高峰クラスで13度の王座に輝いた中須賀克行選手を選出したと発表した。"
+      ],
+      "published_at": "2026-12-21T07:00:00+09:00",
+      "published_date": "2026-12-21",
+      "published_time": "07:00",
+      "is_today": true
+    },
+    {
+      "id": "55e494adf429",
+      "title": "岡嶋和幸の「あとで買う」 2,061点目：世界を変えたWindowsの40年の歴史を知る本 - デジカメ Watch",
+      "url": "https://dc.watch.impress.co.jp/docs/column/okajima/2166337.html",
+      "media": "デジカメ Watch",
+      "genre": "camera",
+      "genre_name": "カメラ・写真",
+      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2166/337/01.jpg",
+      "summary": "ネットショップのカートの中にある「あとで買う」には、様子見をしているなど気になるアイテムがたくさん入っています。この連載では、フォトライフに関連する製品を中心にその中身をお届けします。どのような物に興味を持ち、どのような視点で選んでいるのかなど、日々の物欲をお楽しみください。",
+      "summary_bullets": [
+        "ネットショップのカートの中にある「あとで買う」には、様子見をしているなど気になるアイテムがたくさん入っています。この連載では、フォトライフに関連する製品を中心にその中身をお届けします。どのような物に興味を持ち、どのような視点で選んでいるのかなど、日々の物欲をお楽しみください。"
+      ],
+      "published_at": "2026-12-21T07:00:00+09:00",
+      "published_date": "2026-12-21",
+      "published_time": "07:00",
+      "is_today": true
+    },
+    {
+      "id": "2ce0fb1fa4c5",
+      "title": "AIが船長に？　「釣り人の課題」が生んだシステムは「船のOS」になれるのか",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/21/news007.html",
+      "media": "ITmedia Top",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://image.itmedia.co.jp/business/articles/2612/21/cover_news007.jpg",
+      "summary": "船員不足が深刻化する船舶業界。AIによる自律航行技術は、離島の交通や海上の安全をどう変えるのか。「AI船長」の開発・実用化を進めるエイトノットのCEO木村氏に話を聞いた。",
+      "summary_bullets": [
+        "船員不足が深刻化する船舶業界。AIによる自律航行技術は、離島の交通や海上の安全をどう変えるのか。「AI船長」の開発・実用化を進めるエイトノットのCEO木村氏に話を聞いた。"
+      ],
+      "published_at": "2026-12-21T07:00:00+09:00",
+      "published_date": "2026-12-21",
+      "published_time": "07:00",
+      "is_today": true
+    },
+    {
+      "id": "2ecad32fba61",
+      "title": "エレコムの半個体モバイルバッテリー。買い換え時期をランプでお知らせ",
+      "url": "https://www.gizmodo.jp/article/2612-elecom-semi-solid-mobile-battery/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/18/5a5dc776-c1b9-4d38-ab58-568bdc5b8177/original.jpg?w=1200",
+      "summary": "エレコムの10,000mAhモバイルバッテリー「DE-C101-10K」は6,480円で12月中旬発売。半個体リチウムイオン電池を搭載し、LEDの色で劣化状態を把握して買い換え時期がわかる。",
+      "summary_bullets": [
+        "エレコムの10,000mAhモバイルバッテリー「DE-C101-10K」は6,480円で12月中旬発売。半個体リチウムイオン電池を搭載し、LEDの色で劣化状態を把握して買い換え時期がわかる。"
+      ],
+      "published_at": "2026-12-21T07:00:00+09:00",
+      "published_date": "2026-12-21",
+      "published_time": "07:00",
+      "is_today": true
+    },
+    {
+      "id": "a9788c6c21e6",
+      "title": "【ギア推し】手汗を気にせずゲームに熱中！あのNoctua製ファン内蔵マウスが超クールだった",
+      "url": "https://pc.watch.impress.co.jp/docs/column/gamingdevice/2164246.html",
+      "media": "PC Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2164/246/04.jpg",
+      "summary": "ゲーミングマウスを握る手のひらは思いのほか熱を持つ。長時間のゲームプレイで手のひらが蒸れてきて、不快な気分になった経験を持つゲーマーたちは多いはず。",
+      "summary_bullets": [
+        "ゲーミングマウスを握る手のひらは思いのほか熱を持つ。長時間のゲームプレイで手のひらが蒸れてきて、不快な気分になった経験を持つゲーマーたちは多いはず。"
+      ],
+      "published_at": "2026-12-21T06:21:00+09:00",
+      "published_date": "2026-12-21",
+      "published_time": "06:21",
+      "is_today": true
+    },
+    {
+      "id": "82e1c688c272",
+      "title": "【やじうまミニレビュー】HDMIもDisplayPortも同じポートに挿せる！出先で便利なサンワのドックを試す",
+      "url": "https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2166346.html",
+      "media": "PC Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2166/346/01.jpg",
+      "summary": "【やじうまミニレビュー】HDMIもDisplayPortも同じポートに挿せる！出先で便利なサンワのドックを試す",
+      "summary_bullets": [
+        "（本文リンク先をご覧ください）"
+      ],
+      "published_at": "2026-12-21T06:14:00+09:00",
+      "published_date": "2026-12-21",
+      "published_time": "06:14",
+      "is_today": true
+    },
+    {
+      "id": "c843c648da68",
+      "title": "難局の折りたたみスマホ、iPhone Duo参入でも比率は3%台の予測。関心が高まらない理由",
+      "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2166348.html",
+      "media": "PC Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2166/348/P1018770.jpg",
+      "summary": "2026年に発売され、注目を集めたスマホといえば、多くの人はAppleの「iPhone Duo」を思い起こすのではないだろうか。iPhone Duoは同社初となる、ディスプレイを折り曲げて畳むことができる「折りたたみスマホ」ということもあって、さまざまな面で注目を集めたことは確かだ。",
+      "summary_bullets": [
+        "2026年に発売され、注目を集めたスマホといえば、多くの人はAppleの「iPhone Duo」を思い起こすのではないだろうか。iPhone Duoは同社初となる、ディスプレイを折り曲げて畳むことができる「折りたたみスマホ」ということもあって、さまざまな面で注目を集めたことは確かだ。"
+      ],
+      "published_at": "2026-12-21T06:01:00+09:00",
+      "published_date": "2026-12-21",
+      "published_time": "06:01",
+      "is_today": true
+    },
+    {
+      "id": "ca2b6f71a10e",
+      "title": "[DATAで見るケータイ業界] 国内キャリア投資は2025年度に約2.5兆円へ拡大",
+      "url": "https://k-tai.watch.impress.co.jp/docs/column/mca/2166001.html",
+      "media": "ケータイ Watch",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
+      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2166/001/00.jpg",
+      "summary": "MCAは、国内主要キャリア各社の設備投資に関する調査を実施し、その結果を調査レポート「主要キャリアのネットワーク投資戦略と通信インフラ市場 2026年版」に取りまとめた。そこで同レポートから、国内キャリアの設備投資額推移および予測を紹介する。",
+      "summary_bullets": [
+        "MCAは、国内主要キャリア各社の設備投資に関する調査を実施し、その結果を調査レポート「主要キャリアのネットワーク投資戦略と通信インフラ市場 2026年版」に取りまとめた。そこで同レポートから、国内キャリアの設備投資額推移および予測を紹介する。"
+      ],
+      "published_at": "2026-12-21T06:00:00+09:00",
+      "published_date": "2026-12-21",
+      "published_time": "06:00",
+      "is_today": true
+    },
+    {
+      "id": "84e1b7aa8668",
+      "title": "覆面HIP HOPグループ「oops cool」とホンダ新型「ヴェゼル」がコラボ！ スペシャル楽曲「かなりラブいVEZEL Remix」発表",
+      "url": "https://car.watch.impress.co.jp/docs/news/2166297.html",
+      "media": "Car Watch",
+      "genre": "car",
+      "genre_name": "自動車・モビリティ",
+      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2166/297/230.jpg",
+      "summary": "本田技研工業は12月18日、コンパクトSUV「VEZEL（ヴェゼル）」と覆面HIP HOPグループ「oops cool（ウップスクール）」のコラボレーション楽曲「かなりラブい（VEZEL Remix）」の発表会を実施した。楽曲は同日からApple Music、Spotifyなど各種音楽配信サービスで配信が開始されている。",
+      "summary_bullets": [
+        "本田技研工業は12月18日、コンパクトSUV「VEZEL（ヴェゼル）」と覆面HIP HOPグループ「oops cool（ウップスクール）」のコラボレーション楽曲「かなりラブい（VEZEL Remix）」の発表会を実施した。楽曲は同日からApple Music、Spotifyなど各種音楽配信サービスで配信が開始されている。"
+      ],
+      "published_at": "2026-12-21T06:00:00+09:00",
+      "published_date": "2026-12-21",
+      "published_time": "06:00",
+      "is_today": true
+    },
+    {
+      "id": "f367edbc17e1",
+      "title": "MicrosoftがPQC移行を「2027年末」へ再び前倒し――3月に迫るブラウザの証明書変更でユーザーと管理者がすべきこと",
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/21/news043.html",
+      "media": "ITmedia Top",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://image.itmedia.co.jp/pcuser/articles/2612/21/cover_news043.jpg",
+      "summary": "Microsoftが、主要製品やサービスの耐量子暗号（PQC）への移行時期を「2027年末まで」に前倒しした。わずか1年あまりで2回目の前倒しとなる。背景にあるのは量子コンピュータの進化だけではない。AIによる暗号解析の脅威だ。Windowsユーザーやサービス運営者が今取るべき対応を整理する。",
+      "summary_bullets": [
+        "Microsoftが、主要製品やサービスの耐量子暗号（PQC）への移行時期を「2027年末まで」に前倒しした。わずか1年あまりで2回目の前倒しとなる。背景にあるのは量子コンピュータの進化だけではない。AIによる暗号解析の脅威だ。Windowsユーザーやサービス運営者が今取るべき対応を整理する。"
+      ],
+      "published_at": "2026-12-21T06:00:00+09:00",
+      "published_date": "2026-12-21",
+      "published_time": "06:00",
+      "is_today": true
+    },
     {
       "id": "ac445e4c981b",
       "title": "[スタパ齋藤の「スタパトロニクスMobile」]写真のホコリ取りはAIに丸投げ!!!",
@@ -806,108 +1061,6 @@
       "published_at": "2026-12-19T23:00:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "23:00",
-      "is_today": false
-    },
-    {
-      "id": "7f446df82af9",
-      "title": "Dotsとの会話ってAI学習に使われる？勝手にメール送ったりしない？",
-      "url": "https://www.gizmodo.jp/article/2612-dots-ai-learning-email-privacy/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/17/407ea83f-e5cc-43b8-87b0-88fe75fabc9b/original.jpg?w=1200",
-      "summary": "未設定だとAI学習に使われるし、「勝手なメール送信」も指示が曖昧だと起きうる仕様です。先日からPlusプランでも利用可能になったChatGPTのAI秘書「Dots」は強力な機能ですが、プライバシー周りで知っておいたほうがいいことがまぁまぁあ…",
-      "summary_bullets": [
-        "未設定だとAI学習に使われるし、「勝手なメール送信」も指示が曖昧だと起きうる仕様です。先日からPlusプランでも利用可能になったChatGPTのAI秘書「Dots」は強力な機能ですが、プライバシー周りで知っておいたほうがいいことがまぁまぁあ…"
-      ],
-      "published_at": "2026-12-19T22:30:00+09:00",
-      "published_date": "2026-12-19",
-      "published_time": "22:30",
-      "is_today": false
-    },
-    {
-      "id": "842b89c54afd",
-      "title": "Siriに求めていたのはこれなんですけど。ChatGPTがiPhoneの標準アプリと連携",
-      "url": "https://www.gizmodo.jp/article/2612-chatgpt-iphone-integration/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/19/0d00aaff-e3bb-436e-a5b1-2ddb349d3d44/original.png?w=1200",
-      "summary": "OpenAIが12月18日に発表したiPhone連携機能により、ChatGPTからリマインダーやアラームなどの標準アプリを操作できるようになりました。 過去の会話からタスクを自動でリストアップして登録するなど、複数のアプリを横断した作業が可能になったんです。",
-      "summary_bullets": [
-        "OpenAIが12月18日に発表したiPhone連携機能により、ChatGPTからリマインダーやアラームなどの標準アプリを操作できるようになりました。 過去の会話からタスクを自動でリストアップして登録するなど、複数のアプリを横断した作業が可能になったんです。"
-      ],
-      "published_at": "2026-12-19T21:30:00+09:00",
-      "published_date": "2026-12-19",
-      "published_time": "21:30",
-      "is_today": false
-    },
-    {
-      "id": "f2c8bb1b640d",
-      "title": "1Password、不正アクセスの調査結果を公表　偽の採用面接が発端、保管庫の流出なし",
-      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004207/",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://www.itmedia.co.jp/news/article/ogp/2612/19/2000004207/10015345/2048",
-      "summary": "「1Password」を手掛けるAgileBitsは、11月の不正アクセスに関する調査結果を公表した。LinkedInでの偽の採用面接を装う攻撃が発端で、GitHubトークンを悪用して一部顧客の氏名やメールアドレスなどが流出した。AI支援の可能性も指摘する一方、暗号化された保管庫やパスワードへの影響はないとしている。",
-      "summary_bullets": [
-        "「1Password」を手掛けるAgileBitsは、11月の不正アクセスに関する調査結果を公表した。LinkedInでの偽の採用面接を装う攻撃が発端で、GitHubトークンを悪用して一部顧客の氏名やメールアドレスなどが流出した。AI支援の可能性も指摘する一方、暗号化された保管庫やパスワードへの影響はないとしている。"
-      ],
-      "published_at": "2026-12-19T18:56:00+09:00",
-      "published_date": "2026-12-19",
-      "published_time": "18:56",
-      "is_today": false
-    },
-    {
-      "id": "d9b2d5332dc9",
-      "title": "OpenAI、「GPT-Live-1.2」発表　見る、聞く、話すを同時に処理　「dot」との音声通話にも採用",
-      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://www.itmedia.co.jp/news/article/ogp/2612/19/2000004206/10015340/2048",
-      "summary": "OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料プラン向けに順次提供し、iOS／Android版でカメラ映像や画面共有をしながら自然な会話ができる。APIやCodex、dotとの通話にも対応する。",
-      "summary_bullets": [
-        "OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料プラン向けに順次提供し、iOS／Android版でカメラ映像や画面共有をしながら自然な会話ができる。APIやCodex、dotとの通話にも対応する。"
-      ],
-      "published_at": "2026-12-19T18:13:00+09:00",
-      "published_date": "2026-12-19",
-      "published_time": "18:13",
-      "is_today": false
-    },
-    {
-      "id": "526ec474cd0f",
-      "title": "「ウマ娘」2週間で緊急AWS移行、間に合うのか？　見えてきたシステム移行の難しさ",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/19/news014.html",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://image.itmedia.co.jp/business/articles/2612/19/cover_news014.jpg",
-      "summary": "Cygamesが「ウマ娘」「グラブル」など5作品のシステムを、AWSに移行すると発表した。移行期間は2週間。SNSでは「本当に間に合うのか」「通信費がかさむのではないか」といった声が上がった。試算して確かめてみた。",
-      "summary_bullets": [
-        "Cygamesが「ウマ娘」「グラブル」など5作品のシステムを、AWSに移行すると発表した。移行期間は2週間。SNSでは「本当に間に合うのか」「通信費がかさむのではないか」といった声が上がった。試算して確かめてみた。"
-      ],
-      "published_at": "2026-12-19T17:30:00+09:00",
-      "published_date": "2026-12-19",
-      "published_time": "17:30",
-      "is_today": false
-    },
-    {
-      "id": "ebb7073bae0b",
-      "title": "自動ピッチ補正プラグイン Universal Audio Topline Vocal Tune（通常価格：16,335円）が無償配布中…… 12月31日まで",
-      "url": "https://icon.jp/archives/29180",
-      "media": "ICON",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://icon.jp/wp-content/uploads/2026/12/29180.jpg",
-      "summary": "Universal Audioが、自動ピッチ補正プラグイン Topline Vocal Tune（通常価格：16,335円）の無償配布を実施中です。 Universal Audio – Topline Voc […]",
-      "summary_bullets": [
-        "Universal Audioが、自動ピッチ補正プラグイン Topline Vocal Tune（通常価格：16,335円）の無償配布を実施中です。 Universal Audio – Topline Voc […]"
-      ],
-      "published_at": "2026-12-19T17:00:00+09:00",
-      "published_date": "2026-12-19",
-      "published_time": "17:00",
       "is_today": false
     }
   ]
