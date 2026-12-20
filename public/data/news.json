@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-20T21:45:12.230079+09:00",
-  "generated_at_formatted": "2026/12/20 21:45",
-  "target_date": "2026-12-20",
-  "yesterday_date": "2026-12-19",
-  "total_articles": 58,
-  "today_articles_count": 38,
+  "generated_at": "2026-12-21T03:42:35.105571+09:00",
+  "generated_at_formatted": "2026/12/21 03:42",
+  "target_date": "2026-12-21",
+  "yesterday_date": "2026-12-20",
+  "total_articles": 51,
+  "today_articles_count": 4,
   "genres": [
     {
       "id": "all",
       "name": "すべて",
-      "count": 58
+      "count": 51
     },
     {
       "id": "tech",
       "name": "テクノロジー・AI",
-      "count": 34
+      "count": 28
     },
     {
       "id": "mobile",
@@ -24,17 +24,17 @@
     {
       "id": "camera",
       "name": "カメラ・写真",
-      "count": 4
+      "count": 3
     },
     {
       "id": "music",
       "name": "音楽・DJ",
-      "count": 14
+      "count": 13
     },
     {
       "id": "car",
       "name": "自動車・モビリティ",
-      "count": 0
+      "count": 1
     },
     {
       "id": "appliance",
@@ -43,6 +43,108 @@
     }
   ],
   "articles": [
+    {
+      "id": "ac445e4c981b",
+      "title": "[スタパ齋藤の「スタパトロニクスMobile」]写真のホコリ取りはAIに丸投げ!!!",
+      "url": "https://k-tai.watch.impress.co.jp/docs/column/stapa/2165735.html",
+      "media": "ケータイ Watch",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
+      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/735/01-1.jpg",
+      "summary": "画家の金子ナンペイさんが、あることをしていて、それがきっかけで「長年熱望していたアプリ」を発見した。「Retouch4me Dust」というAI駆動の「写真のホコリ消し専用アプリ」である。",
+      "summary_bullets": [
+        "画家の金子ナンペイさんが、あることをしていて、それがきっかけで「長年熱望していたアプリ」を発見した。「Retouch4me Dust」というAI駆動の「写真のホコリ消し専用アプリ」である。"
+      ],
+      "published_at": "2026-12-21T00:00:00+09:00",
+      "published_date": "2026-12-21",
+      "published_time": "00:00",
+      "is_today": true
+    },
+    {
+      "id": "fcf000568940",
+      "title": "[みんなのケータイ]足を怪我してしまった今秋、筆者の相棒はAIでした",
+      "url": "https://k-tai.watch.impress.co.jp/docs/column/minna/2165035.html",
+      "media": "ケータイ Watch",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
+      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/035/01.jpg",
+      "summary": "2026年も残すところあと2週間弱となりました。今年のスマホ生活を振り返ると、最大のトピックは“AI”だったと思います。",
+      "summary_bullets": [
+        "2026年も残すところあと2週間弱となりました。今年のスマホ生活を振り返ると、最大のトピックは“AI”だったと思います。"
+      ],
+      "published_at": "2026-12-21T00:00:00+09:00",
+      "published_date": "2026-12-21",
+      "published_time": "00:00",
+      "is_today": true
+    },
+    {
+      "id": "279ac13d7c04",
+      "title": "[本日の一品]オタ仲間に薦めまくっている“動く缶バッジ”、「Adget Can-Badge」",
+      "url": "https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2163370.html",
+      "media": "ケータイ Watch",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
+      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2163/370/001.jpg",
+      "summary": "筆者は言うまでもなくオタです。はい。",
+      "summary_bullets": [
+        "筆者は言うまでもなくオタです。はい。"
+      ],
+      "published_at": "2026-12-21T00:00:00+09:00",
+      "published_date": "2026-12-21",
+      "published_time": "00:00",
+      "is_today": true
+    },
+    {
+      "id": "b4508d12527e",
+      "title": "【日下部保雄の悠悠閑閑】スズキのe SKY",
+      "url": "https://car.watch.impress.co.jp/docs/column/kusakabe/2166207.html",
+      "media": "Car Watch",
+      "genre": "car",
+      "genre_name": "自動車・モビリティ",
+      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2166/207/001.jpg",
+      "summary": "スズキの軽EV、e SKYの公道試乗会に行ってきた。これまでナンバーがついていなかったため、袖ヶ浦フォレストレースウェイや富士スピードウェイのショートコースでの試乗だったので、公道試乗は今回が初めてだ。試乗場所は千葉の幕張近郊である。",
+      "summary_bullets": [
+        "スズキの軽EV、e SKYの公道試乗会に行ってきた。これまでナンバーがついていなかったため、袖ヶ浦フォレストレースウェイや富士スピードウェイのショートコースでの試乗だったので、公道試乗は今回が初めてだ。試乗場所は千葉の幕張近郊である。"
+      ],
+      "published_at": "2026-12-21T00:00:00+09:00",
+      "published_date": "2026-12-21",
+      "published_time": "00:00",
+      "is_today": true
+    },
+    {
+      "id": "6a94422a4a61",
+      "title": "もう化石燃料に頼らなくてすむかも。画期的な技術が開発中",
+      "url": "https://www.gizmodo.jp/article/2612-artificial-quartz-solar-heat-1000-degrees/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/gizmodo/dist/images/2024/05/17/240517_supersunlight_top.jpg?w=1200",
+      "summary": "地球に降り注ぐ太陽エネルギー135個分を人工水晶に注ぎこんで、シリコンの円盤を1000℃以上まで熱する実験に成功。鉄やガラスの製造に必要な化石燃料の代替として期待されます。",
+      "summary_bullets": [
+        "地球に降り注ぐ太陽エネルギー135個分を人工水晶に注ぎこんで、シリコンの円盤を1000℃以上まで熱する実験に成功。鉄やガラスの製造に必要な化石燃料の代替として期待されます。"
+      ],
+      "published_at": "2026-12-20T23:00:00+09:00",
+      "published_date": "2026-12-20",
+      "published_time": "23:00",
+      "is_today": false
+    },
+    {
+      "id": "bf5ecdd2c8ec",
+      "title": "【謎技術】1ポートでHDMI・DP両対応。ノートPCからの映像出力はこのアダプタがベストかも！",
+      "url": "https://www.gizmodo.jp/article/7f1e72c9-9346-4007-bd5c-1f7628cd36d2/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/18/300486c5-5e0d-4f00-80c9-aa5f1baf8dad/original.jpg?w=1200",
+      "summary": "もう、ケーブルの種類とか気にしないでください。PCの映像出力に使われるHDMIとDiplayPort。これらのケーブル（ポート）は用途は同じでも、規格は別物。端子の形状や配線の種類も違うので、普通ならそれぞれのポートに対応したケーブルもセッ…",
+      "summary_bullets": [
+        "もう、ケーブルの種類とか気にしないでください。PCの映像出力に使われるHDMIとDiplayPort。これらのケーブル（ポート）は用途は同じでも、規格は別物。端子の形状や配線の種類も違うので、普通ならそれぞれのポートに対応したケーブルもセッ…"
+      ],
+      "published_at": "2026-12-20T22:30:00+09:00",
+      "published_date": "2026-12-20",
+      "published_time": "22:30",
+      "is_today": false
+    },
     {
       "id": "829fb966439e",
       "title": "星が星を食べる瞬間が激写される。太陽の100万倍の輝きが…",
@@ -58,7 +160,7 @@
       "published_at": "2026-12-20T21:00:00+09:00",
       "published_date": "2026-12-20",
       "published_time": "21:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "9e7f88e68582",
@@ -75,7 +177,7 @@
       "published_at": "2026-12-20T20:00:00+09:00",
       "published_date": "2026-12-20",
       "published_time": "20:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "5221ed87f90c",
@@ -92,7 +194,7 @@
       "published_at": "2026-12-20T19:00:00+09:00",
       "published_date": "2026-12-20",
       "published_time": "19:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "7d11d671c177",
@@ -109,7 +211,7 @@
       "published_at": "2026-12-20T18:00:00+09:00",
       "published_date": "2026-12-20",
       "published_time": "18:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "ead762f2ed0b",
@@ -126,7 +228,7 @@
       "published_at": "2026-12-20T18:00:00+09:00",
       "published_date": "2026-12-20",
       "published_time": "18:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "5e195d69c6f3",
@@ -143,7 +245,7 @@
       "published_at": "2026-12-20T17:35:00+09:00",
       "published_date": "2026-12-20",
       "published_time": "17:35",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "579e80d1715c",
@@ -160,7 +262,7 @@
       "published_at": "2026-12-20T17:00:00+09:00",
       "published_date": "2026-12-20",
       "published_time": "17:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "c25d430f57cb",
@@ -177,7 +279,7 @@
       "published_at": "2026-12-20T16:35:00+09:00",
       "published_date": "2026-12-20",
       "published_time": "16:35",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "d442cbae429e",
@@ -194,7 +296,7 @@
       "published_at": "2026-12-20T15:01:01+09:00",
       "published_date": "2026-12-20",
       "published_time": "15:01",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "fd4e2269ea1f",
@@ -211,7 +313,7 @@
       "published_at": "2026-12-20T15:00:00+09:00",
       "published_date": "2026-12-20",
       "published_time": "15:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "2f205231a286",
@@ -228,7 +330,7 @@
       "published_at": "2026-12-20T14:31:27+09:00",
       "published_date": "2026-12-20",
       "published_time": "14:31",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "9851658a20ea",
@@ -245,7 +347,7 @@
       "published_at": "2026-12-20T14:01:50+09:00",
       "published_date": "2026-12-20",
       "published_time": "14:01",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "14b2a3c311e2",
@@ -262,7 +364,7 @@
       "published_at": "2026-12-20T13:31:24+09:00",
       "published_date": "2026-12-20",
       "published_time": "13:31",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "6efa46b55284",
@@ -279,7 +381,7 @@
       "published_at": "2026-12-20T13:01:13+09:00",
       "published_date": "2026-12-20",
       "published_time": "13:01",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "5faf2518ecd6",
@@ -296,7 +398,7 @@
       "published_at": "2026-12-20T13:00:00+09:00",
       "published_date": "2026-12-20",
       "published_time": "13:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "ee0088e0c36b",
@@ -313,7 +415,7 @@
       "published_at": "2026-12-20T12:46:33+09:00",
       "published_date": "2026-12-20",
       "published_time": "12:46",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "008e0ae30ce3",
@@ -330,7 +432,7 @@
       "published_at": "2026-12-20T12:31:11+09:00",
       "published_date": "2026-12-20",
       "published_time": "12:31",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "1424e86fc2dd",
@@ -347,7 +449,7 @@
       "published_at": "2026-12-20T12:30:00+09:00",
       "published_date": "2026-12-20",
       "published_time": "12:30",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "da930729e2be",
@@ -364,7 +466,7 @@
       "published_at": "2026-12-20T12:16:16+09:00",
       "published_date": "2026-12-20",
       "published_time": "12:16",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "85860ef23082",
@@ -381,7 +483,7 @@
       "published_at": "2026-12-20T12:01:05+09:00",
       "published_date": "2026-12-20",
       "published_time": "12:01",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "eb4620507be4",
@@ -398,7 +500,7 @@
       "published_at": "2026-12-20T12:00:00+09:00",
       "published_date": "2026-12-20",
       "published_time": "12:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "d4ca81578ced",
@@ -415,7 +517,7 @@
       "published_at": "2026-12-20T12:00:00+09:00",
       "published_date": "2026-12-20",
       "published_time": "12:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "475043476687",
@@ -432,7 +534,7 @@
       "published_at": "2026-12-20T11:46:20+09:00",
       "published_date": "2026-12-20",
       "published_time": "11:46",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "3fe56c274944",
@@ -449,7 +551,7 @@
       "published_at": "2026-12-20T11:35:00+09:00",
       "published_date": "2026-12-20",
       "published_time": "11:35",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "adc8315248d6",
@@ -466,7 +568,7 @@
       "published_at": "2026-12-20T11:30:00+09:00",
       "published_date": "2026-12-20",
       "published_time": "11:30",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "1bbec194e3fb",
@@ -483,7 +585,7 @@
       "published_at": "2026-12-20T11:00:00+09:00",
       "published_date": "2026-12-20",
       "published_time": "11:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "cb0ed2722ef7",
@@ -500,7 +602,7 @@
       "published_at": "2026-12-20T10:20:41+09:00",
       "published_date": "2026-12-20",
       "published_time": "10:20",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "e047bc40f523",
@@ -517,7 +619,7 @@
       "published_at": "2026-12-20T10:00:00+09:00",
       "published_date": "2026-12-20",
       "published_time": "10:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "a3480f4f1e8a",
@@ -534,7 +636,7 @@
       "published_at": "2026-12-20T08:17:00+09:00",
       "published_date": "2026-12-20",
       "published_time": "08:17",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "63bcce3c520b",
@@ -551,7 +653,7 @@
       "published_at": "2026-12-20T08:00:00+09:00",
       "published_date": "2026-12-20",
       "published_time": "08:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "985bfb253e69",
@@ -568,7 +670,7 @@
       "published_at": "2026-12-20T07:32:00+09:00",
       "published_date": "2026-12-20",
       "published_time": "07:32",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "2d54c569e5b1",
@@ -585,7 +687,7 @@
       "published_at": "2026-12-20T07:00:00+09:00",
       "published_date": "2026-12-20",
       "published_time": "07:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "dcc86293098c",
@@ -602,7 +704,7 @@
       "published_at": "2026-12-20T07:00:00+09:00",
       "published_date": "2026-12-20",
       "published_time": "07:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "22e6e090546f",
@@ -619,7 +721,7 @@
       "published_at": "2026-12-20T07:00:00+09:00",
       "published_date": "2026-12-20",
       "published_time": "07:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "0d07bcc81dc5",
@@ -636,7 +738,7 @@
       "published_at": "2026-12-20T07:00:00+09:00",
       "published_date": "2026-12-20",
       "published_time": "07:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "977d4acbe01a",
@@ -653,7 +755,7 @@
       "published_at": "2026-12-20T07:00:00+09:00",
       "published_date": "2026-12-20",
       "published_time": "07:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "4048af659054",
@@ -670,7 +772,7 @@
       "published_at": "2026-12-20T06:00:00+09:00",
       "published_date": "2026-12-20",
       "published_time": "06:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "20f7ff624dc5",
@@ -687,7 +789,7 @@
       "published_at": "2026-12-20T06:00:00+09:00",
       "published_date": "2026-12-20",
       "published_time": "06:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "aeb1df2bbe9a",
@@ -738,40 +840,6 @@
       "published_at": "2026-12-19T21:30:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "21:30",
-      "is_today": false
-    },
-    {
-      "id": "999b059a68c6",
-      "title": "最新iOS 27.3はこれがべんり。古めなiPhoneでも使える機能が登場したよ",
-      "url": "https://www.gizmodo.jp/article/ios27-3-features-older-iphone-siriai-healthcare/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/19/b1f7819e-aabc-456a-ab01-f6cecaaa3fd8/original.png?w=1200",
-      "summary": "12月15日から配信が始まったiOS 27.3では、スタンバイの新文字盤やSafariの適応型ダークモードがiPhone 11以降の機種で利用可能に。登場した新機能をまとめました。",
-      "summary_bullets": [
-        "12月15日から配信が始まったiOS 27.3では、スタンバイの新文字盤やSafariの適応型ダークモードがiPhone 11以降の機種で利用可能に。登場した新機能をまとめました。"
-      ],
-      "published_at": "2026-12-19T21:15:00+09:00",
-      "published_date": "2026-12-19",
-      "published_time": "21:15",
-      "is_today": false
-    },
-    {
-      "id": "e10175e7c16f",
-      "title": "1万台が完売した『サイバーパンク』のスマートグラス。さらにサイバーになって帰ってきた",
-      "url": "https://www.gizmodo.jp/article/viture-luma-cyber-ultra_smart-glasses/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/16/661d0977-e611-4226-ae8c-937dc2f3aa26/original.jpg?w=1200",
-      "summary": "VITUREとCD PROJEKT REDのコラボ第2弾となるXRグラス「VITURE Luma Cyber Ultra」が登場。6DoF対応で頭の動きや顔の接近を認識し、152インチ相当の大画面でのゲーム体験が向上する。価格は599ドル。",
-      "summary_bullets": [
-        "VITUREとCD PROJEKT REDのコラボ第2弾となるXRグラス「VITURE Luma Cyber Ultra」が登場。6DoF対応で頭の動きや顔の接近を認識し、152インチ相当の大画面でのゲーム体験が向上する。価格は599ドル。"
-      ],
-      "published_at": "2026-12-19T21:00:00+09:00",
-      "published_date": "2026-12-19",
-      "published_time": "21:00",
       "is_today": false
     },
     {
@@ -840,193 +908,6 @@
       "published_at": "2026-12-19T17:00:00+09:00",
       "published_date": "2026-12-19",
       "published_time": "17:00",
-      "is_today": false
-    },
-    {
-      "id": "ea862db320a8",
-      "title": "“3年前”の新品フォルダブルスマホの特価セールが話題に　古いスマホに興味を示すのはなぜなのか？",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/19/news013.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/19/cover_news013.jpg",
-      "summary": "モトローラ・モビリティが3年前に出したスマホが半額以下の価格になったことが話題です。ITmedia Mobileでも紹介した記事を掲載したところ、多くのアクセスを集めました。",
-      "summary_bullets": [
-        "モトローラ・モビリティが3年前に出したスマホが半額以下の価格になったことが話題です。ITmedia Mobileでも紹介した記事を掲載したところ、多くのアクセスを集めました。"
-      ],
-      "published_at": "2026-12-19T15:00:00+09:00",
-      "published_date": "2026-12-19",
-      "published_time": "15:00",
-      "is_today": false
-    },
-    {
-      "id": "6daa467a5222",
-      "title": "遂にAIミックスがここまで来た！衝撃の結果を人間ミックスと比較してレビュー",
-      "url": "https://sleepfreaks-dtm.com/ai-agent/codex-reaper-ai-mix/",
-      "media": "Sleepfreaks",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://sleepfreaks-dtm.com/wordpress/wp-content/uploads/2026/12/reaper-ai-mix-02-8f3c16a3126590.jpg?type=original",
-      "summary": "サビの高音はよく聴こえるのに、次の低い歌い出しが伴奏に埋もれてしまう。 同じ曲をAIにミックスしてもらい、ボーカルの音量や伴奏のEQ、キックとベースの処理をREAPERの画面で確認します。",
-      "summary_bullets": [
-        "サビの高音はよく聴こえるのに、次の低い歌い出しが伴奏に埋もれてしまう。 同じ曲をAIにミックスしてもらい、ボーカルの音量や伴奏のEQ、キックとベースの処理をREAPERの画面で確認します。"
-      ],
-      "published_at": "2026-12-19T13:32:10+09:00",
-      "published_date": "2026-12-19",
-      "published_time": "13:32",
-      "is_today": false
-    },
-    {
-      "id": "9861c214a288",
-      "title": "折りたたみスマホは「約3mmの異物」で壊れる？　 国民生活センターの警告とサムスン電子の対策",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/19/news001.html",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/19/cover_news001.jpg",
-      "summary": "国民生活センターが折りたたみスマートフォンのディスプレイ破損に関するテスト結果を公表した。約3ミリの異物を挟み約2キロの荷重をかけると、約20回の開閉で画面に傷が入り表示異常が起きるという。サムスン電子ジャパン広報への取材をもとに、日常で避けるべき行動や修理・保証体制をまとめた。",
-      "summary_bullets": [
-        "国民生活センターが折りたたみスマートフォンのディスプレイ破損に関するテスト結果を公表した。約3ミリの異物を挟み約2キロの荷重をかけると、約20回の開閉で画面に傷が入り表示異常が起きるという。サムスン電子ジャパン広報への取材をもとに、日常で避けるべき行動や修理・保証体制をまとめた。"
-      ],
-      "published_at": "2026-12-19T13:00:00+09:00",
-      "published_date": "2026-12-19",
-      "published_time": "13:00",
-      "is_today": false
-    },
-    {
-      "id": "9f823f94121a",
-      "title": "忘れられない1台～私の愛したデジタルカメラ～富士フイルム FinePix F700/F710",
-      "url": "https://dc.watch.impress.co.jp/docs/reader/memory/2166167.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2166/167/02.jpg",
-      "summary": "忘れられない1台～私の愛したデジタルカメラ～富士フイルム FinePix F700/F710",
-      "summary_bullets": [
-        "（本文リンク先をご覧ください）"
-      ],
-      "published_at": "2026-12-19T12:00:00+09:00",
-      "published_date": "2026-12-19",
-      "published_time": "12:00",
-      "is_today": false
-    },
-    {
-      "id": "117e85e5062d",
-      "title": "Suicaの新キャラ「B案」紫のうさぎを描いたのは誰？　原案者・世戸ヒロアキ氏は「みんなの銀行」アプリのイラストも手掛けていた",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/18/news101.html",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/18/cover_news101.png",
-      "summary": "Suicaのペンギンの後継に決まった「B案」の紫のうさぎ。その原案者である世戸ヒロアキ氏は、デジタルバンク「みんなの銀行」のアプリを彩るイラストも手掛けている。同氏のこれまでの仕事を振り返る。",
-      "summary_bullets": [
-        "Suicaのペンギンの後継に決まった「B案」の紫のうさぎ。その原案者である世戸ヒロアキ氏は、デジタルバンク「みんなの銀行」のアプリを彩るイラストも手掛けている。同氏のこれまでの仕事を振り返る。"
-      ],
-      "published_at": "2026-12-19T12:00:00+09:00",
-      "published_date": "2026-12-19",
-      "published_time": "12:00",
-      "is_today": false
-    },
-    {
-      "id": "6d2006ef8102",
-      "title": "ダイソーで550円の「Type-C充電池」は実用的か？　USB Type-Cケーブルで充電してから無線マウスの電池として使ってみた結果",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/19/news012.html",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/19/cover_news012.jpg",
-      "summary": "100円ショップなどの安価なガジェットを実際に試す連載。今回はダイソーにおいて550円で販売されている単3形の「Type-C充電池」を取り上げる。充電池本体にUSB Type-C端子を備えていて、ケーブルを直接挿して充電できることが特徴だ。",
-      "summary_bullets": [
-        "100円ショップなどの安価なガジェットを実際に試す連載。今回はダイソーにおいて550円で販売されている単3形の「Type-C充電池」を取り上げる。充電池本体にUSB Type-C端子を備えていて、ケーブルを直接挿して充電できることが特徴だ。"
-      ],
-      "published_at": "2026-12-19T11:00:00+09:00",
-      "published_date": "2026-12-19",
-      "published_time": "11:00",
-      "is_today": false
-    },
-    {
-      "id": "2f111d6dbbec",
-      "title": "【本日みつけたお買い得品】120Hz表示の27型モニターが約6千円引きで1万円ちょっと。アイリスオーヤマ製",
-      "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2166290.html",
-      "media": "PC Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2166/290/01.png",
-      "summary": "Amazonで、アイリスオーヤマの27型モニター「DT-LF276S-B」が 直近価格から6,180円引きの1万800円 で販売されている。",
-      "summary_bullets": [
-        "Amazonで、アイリスオーヤマの27型モニター「DT-LF276S-B」が 直近価格から6,180円引きの1万800円 で販売されている。"
-      ],
-      "published_at": "2026-12-19T10:38:56+09:00",
-      "published_date": "2026-12-19",
-      "published_time": "10:38",
-      "is_today": false
-    },
-    {
-      "id": "9e19d4fe7d62",
-      "title": "【本日みつけたお買い得品】アイリスオーヤマの27型4Kモニターが5千円引き。USB Type-Cで65W給電",
-      "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2166287.html",
-      "media": "PC Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2166/287/01.png",
-      "summary": "Amazonで、アイリスオーヤマの27型4Kモニター「DC-DU276P-B」が 直近価格から5,000円引きの3万4,800円 で販売されている。",
-      "summary_bullets": [
-        "Amazonで、アイリスオーヤマの27型4Kモニター「DC-DU276P-B」が 直近価格から5,000円引きの3万4,800円 で販売されている。"
-      ],
-      "published_at": "2026-12-19T10:21:23+09:00",
-      "published_date": "2026-12-19",
-      "published_time": "10:21",
-      "is_today": false
-    },
-    {
-      "id": "62e277ff38b4",
-      "title": "AULUMU、映画「デューン 砂の惑星 PART3」とコラボしたiPhoneケースなど発売",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2166187.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2166/187/01.jpg",
-      "summary": "中国のアクセサリーブランド「AULUMU（オルム）」は18日、映画「デューン 砂の惑星 PART3」とのコラボレーション製品を国内で発売した。",
-      "summary_bullets": [
-        "中国のアクセサリーブランド「AULUMU（オルム）」は18日、映画「デューン 砂の惑星 PART3」とのコラボレーション製品を国内で発売した。"
-      ],
-      "published_at": "2026-12-19T10:00:00+09:00",
-      "published_date": "2026-12-19",
-      "published_time": "10:00",
-      "is_today": false
-    },
-    {
-      "id": "b77351550a13",
-      "title": "トリプル5000万画素カメラ搭載スマホ「Xiaomi 15」、Amazonで15％オフの約10万円に",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/19/news003.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/19/l_asa_amazon_01.jpg",
-      "summary": "Xiaomiのスマートフォン「Xiaomi 15」がAmazonで販売されている。ライカと共同開発したトリプル5000万画素カメラシステムや、6.36型ディスプレイなどを搭載する。現在は15％オフの10万4000円で提供中だ。",
-      "summary_bullets": [
-        "Xiaomiのスマートフォン「Xiaomi 15」がAmazonで販売されている。ライカと共同開発したトリプル5000万画素カメラシステムや、6.36型ディスプレイなどを搭載する。現在は15％オフの10万4000円で提供中だ。"
-      ],
-      "published_at": "2026-12-19T10:00:00+09:00",
-      "published_date": "2026-12-19",
-      "published_time": "10:00",
-      "is_today": false
-    },
-    {
-      "id": "4207f256d60a",
-      "title": "【本日みつけたお買い得品】ノートPCにもう1画面！アイリスオーヤマの15.6型モニターが5千円引き",
-      "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2166285.html",
-      "media": "PC Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2166/285/01.png",
-      "summary": "Amazonで、アイリスオーヤマの15.6型モバイルモニター「DP-FF164S-B」が 直近価格から5,000円引きの1万4,800円 で販売されている。",
-      "summary_bullets": [
-        "Amazonで、アイリスオーヤマの15.6型モバイルモニター「DP-FF164S-B」が 直近価格から5,000円引きの1万4,800円 で販売されている。"
-      ],
-      "published_at": "2026-12-19T09:56:36+09:00",
-      "published_date": "2026-12-19",
-      "published_time": "09:56",
       "is_today": false
     }
   ]
