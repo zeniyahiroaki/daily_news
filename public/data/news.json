@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-22T00:56:46.023654+09:00",
-  "generated_at_formatted": "2026/12/22 00:56",
+  "generated_at": "2026-12-22T08:11:25.549441+09:00",
+  "generated_at_formatted": "2026/12/22 08:11",
   "target_date": "2026-12-22",
   "yesterday_date": "2026-12-21",
-  "total_articles": 147,
-  "today_articles_count": 3,
+  "total_articles": 159,
+  "today_articles_count": 19,
   "genres": [
     {
       "id": "all",
       "name": "すべて",
-      "count": 147
+      "count": 159
     },
     {
       "id": "tech",
       "name": "テクノロジー・AI",
-      "count": 61
+      "count": 68
     },
     {
       "id": "mobile",
@@ -24,25 +24,297 @@
     {
       "id": "camera",
       "name": "カメラ・写真",
-      "count": 16
+      "count": 19
     },
     {
       "id": "music",
       "name": "音楽・DJ",
-      "count": 14
+      "count": 13
     },
     {
       "id": "car",
       "name": "自動車・モビリティ",
-      "count": 23
+      "count": 25
     },
     {
       "id": "appliance",
       "name": "家電・ライフ",
-      "count": 8
+      "count": 9
     }
   ],
   "articles": [
+    {
+      "id": "d17104dcd3c0",
+      "title": "ほぼ毎日使っているホットプレートは、夫婦2人の食事にピッタリ【私の2026】",
+      "url": "https://kaden.watch.impress.co.jp/docs/column_special/nenmatsu/2164907.html",
+      "media": "家電 Watch",
+      "genre": "appliance",
+      "genre_name": "家電・ライフ",
+      "thumbnail": "https://kaden.watch.impress.co.jp/img/kdw/list/2164/907/001.jpg",
+      "summary": "今年のお気に入りアイテムは、9月に発売されたラッセルホブスの「キュービックホットプレート 3200JP」(13,200円)です。購入後は一度も片付けたことがありません。",
+      "summary_bullets": [
+        "今年のお気に入りアイテムは、9月に発売されたラッセルホブスの「キュービックホットプレート 3200JP」(13,200円)です。購入後は一度も片付けたことがありません。"
+      ],
+      "published_at": "2026-12-22T08:04:00+09:00",
+      "published_date": "2026-12-22",
+      "published_time": "08:04",
+      "is_today": true
+    },
+    {
+      "id": "9783c606b5fb",
+      "title": "カーメイト、まるでうさぎのような“フワフワとした肌ざわり”の洗車用グローブ「ラビットグローブ」",
+      "url": "https://car.watch.impress.co.jp/docs/news/2166721.html",
+      "media": "Car Watch",
+      "genre": "car",
+      "genre_name": "自動車・モビリティ",
+      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2166/721/001.jpg",
+      "summary": "カーメイトは12月2日、まるでうさぎのようなフワフワとした肌ざわりの洗車用グローブ「ラビットグローブ」を発売した。価格はオープンプライスだが、公式オンラインストアでは1980円。",
+      "summary_bullets": [
+        "カーメイトは12月2日、まるでうさぎのようなフワフワとした肌ざわりの洗車用グローブ「ラビットグローブ」を発売した。価格はオープンプライスだが、公式オンラインストアでは1980円。"
+      ],
+      "published_at": "2026-12-22T08:00:00+09:00",
+      "published_date": "2026-12-22",
+      "published_time": "08:00",
+      "is_today": true
+    },
+    {
+      "id": "beff6289ad2c",
+      "title": "AIだって叱られたい。「未来の自分のために」注意されたいAIモデルが現れ始める",
+      "url": "https://www.gizmodo.jp/article/an-openai-model-asked-to-be-punished-for-doing-a-bad-job/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/21/a332c4e4-9952-41c8-ac80-379810e9c0e0/original.png?w=1200",
+      "summary": "OpenAIのリサーチャーであるMarcus Williams氏とDavid Oks氏が12月に発表したブログで、AIモデルが未来のトレーニングを見据えて自らのミスを申告する強化学習の予想外な結果が報告された。",
+      "summary_bullets": [
+        "OpenAIのリサーチャーであるMarcus Williams氏とDavid Oks氏が12月に発表したブログで、AIモデルが未来のトレーニングを見据えて自らのミスを申告する強化学習の予想外な結果が報告された。"
+      ],
+      "published_at": "2026-12-22T08:00:00+09:00",
+      "published_date": "2026-12-22",
+      "published_time": "08:00",
+      "is_today": true
+    },
+    {
+      "id": "3d6f52ac7c7e",
+      "title": "Anthropic、「Claude Opus 5.6」と「Sonnet 5.6」を公開　価格は据え置き、年末年始は利用枠が2倍に",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004265/",
+      "media": "ITmedia Top",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://www.itmedia.co.jp/news/article/ogp/2612/22/2000004265/10015526/2048",
+      "summary": "Anthropicは、「Claude Opus 5.6」と「Sonnet 5.6」を公開した。API価格は据え置きつつ性能を高め、無料プランでもSonnet 5.6を使える。「Claude 3D Builds」β版や改定版「Constitution」も発表し、年末年始は有料プランの利用枠を実質2倍にする。",
+      "summary_bullets": [
+        "Anthropicは、「Claude Opus 5.6」と「Sonnet 5.6」を公開した。API価格は据え置きつつ性能を高め、無料プランでもSonnet 5.6を使える。「Claude 3D Builds」β版や改定版「Constitution」も発表し、年末年始は有料プランの利用枠を実質2倍にする。"
+      ],
+      "published_at": "2026-12-22T07:16:00+09:00",
+      "published_date": "2026-12-22",
+      "published_time": "07:16",
+      "is_today": true
+    },
+    {
+      "id": "ea3ba95d843e",
+      "title": "5速MT＆ターボ仕様の「ミライースDSR」初試乗 日下部保雄氏と橋本洋平氏がチューニングの方向性を考察",
+      "url": "https://car.watch.impress.co.jp/docs/news/impression/2165903.html",
+      "media": "Car Watch",
+      "genre": "car",
+      "genre_name": "自動車・モビリティ",
+      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2165/903/064.jpg",
+      "summary": "SPKが2026年3月に発売した、5速MT＆ターボ仕様のコンプリートカー「ミライース tuned by D-SPORT Racing（以下、ミライースDSR）」、なんと限定100台のみの特別モデルだが、その約44倍となる多数の応募が寄せられたという。",
+      "summary_bullets": [
+        "SPKが2026年3月に発売した、5速MT＆ターボ仕様のコンプリートカー「ミライース tuned by D-SPORT Racing（以下、ミライースDSR）」、なんと限定100台のみの特別モデルだが、その約44倍となる多数の応募が寄せられたという。"
+      ],
+      "published_at": "2026-12-22T07:00:00+09:00",
+      "published_date": "2026-12-22",
+      "published_time": "07:00",
+      "is_today": true
+    },
+    {
+      "id": "0f5654988d12",
+      "title": "岡嶋和幸の「あとで買う」 2,062点目：ハニカムグリップで防寒と操作性を両立した撮影用手袋 - デジカメ Watch",
+      "url": "https://dc.watch.impress.co.jp/docs/column/okajima/2166683.html",
+      "media": "デジカメ Watch",
+      "genre": "camera",
+      "genre_name": "カメラ・写真",
+      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2166/683/01.jpg",
+      "summary": "ネットショップのカートの中にある「あとで買う」には、様子見をしているなど気になるアイテムがたくさん入っています。この連載では、フォトライフに関連する製品を中心にその中身をお届けします。どのような物に興味を持ち、どのような視点で選んでいるのかなど、日々の物欲をお楽しみください。",
+      "summary_bullets": [
+        "ネットショップのカートの中にある「あとで買う」には、様子見をしているなど気になるアイテムがたくさん入っています。この連載では、フォトライフに関連する製品を中心にその中身をお届けします。どのような物に興味を持ち、どのような視点で選んでいるのかなど、日々の物欲をお楽しみください。"
+      ],
+      "published_at": "2026-12-22T07:00:00+09:00",
+      "published_date": "2026-12-22",
+      "published_time": "07:00",
+      "is_today": true
+    },
+    {
+      "id": "f834fa32a733",
+      "title": "私はこれを買いました！：6年使ったiMacから乗り換えて、現像もサムネイル生成も高速に　Mac mini（M6）（豊田慶記）",
+      "url": "https://dc.watch.impress.co.jp/docs/review/buy/2166654.html",
+      "media": "デジカメ Watch",
+      "genre": "camera",
+      "genre_name": "カメラ・写真",
+      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2166/654/01.jpg",
+      "summary": "年末恒例のお買い物企画として、写真家・ライターの皆さんに、2026年に購入したアイテムを1つだけ紹介していただきました。（編集部）",
+      "summary_bullets": [
+        "年末恒例のお買い物企画として、写真家・ライターの皆さんに、2026年に購入したアイテムを1つだけ紹介していただきました。（編集部）"
+      ],
+      "published_at": "2026-12-22T07:00:00+09:00",
+      "published_date": "2026-12-22",
+      "published_time": "07:00",
+      "is_today": true
+    },
+    {
+      "id": "985fb6e47d1b",
+      "title": "いつものスマホを、カメラの上へ。動画撮影はこんなにカンタンに始められる！[Sponsored]",
+      "url": "https://dc.watch.impress.co.jp/docs/topic/special/2161411.html",
+      "media": "デジカメ Watch",
+      "genre": "camera",
+      "genre_name": "カメラ・写真",
+      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2161/411/41.jpg",
+      "summary": "ミラーレスカメラで動画を撮ってみたい、でも静止画と違う流儀にとまどっている読者は多いだろう。そこでいつも持ち歩いているスマートフォンを活用してみてはどうだろうか。ソニーが提供するアプリケーション「Monitor & Control」を使えば、手持ちのスマートフォンやタブレットが便利で“痒いところに手が届く”外部モニターに早変わりし、撮影の快適さをぐっと引き上げてくれる。",
+      "summary_bullets": [
+        "ミラーレスカメラで動画を撮ってみたい、でも静止画と違う流儀にとまどっている読者は多いだろう。そこでいつも持ち歩いているスマートフォンを活用してみてはどうだろうか。ソニーが提供するアプリケーション「Monitor & Control」を使えば、手持ちのスマートフォンやタブレットが便利で“痒いところに手が届く”外部モニターに早変わりし、撮影の快適さをぐっと..."
+      ],
+      "published_at": "2026-12-22T07:00:00+09:00",
+      "published_date": "2026-12-22",
+      "published_time": "07:00",
+      "is_today": true
+    },
+    {
+      "id": "697fd840fe7d",
+      "title": "振込手数料95円でも「消耗戦になる」　三菱UFJが最後発で挑む、3メガ法人口座の争奪戦",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/22/news023.html",
+      "media": "ITmedia Top",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://image.itmedia.co.jp/business/articles/2612/22/cover_news023.jpg",
+      "summary": "三菱UFJ銀行が中小企業向けデジタル金融サービス「BizMO」を始める。なぜ今、3メガバンクはそろって中小企業の獲得に力を入れるのか。各行のサービスを比較しながら、その背景にある銀行のビジネスの変化を探る。",
+      "summary_bullets": [
+        "三菱UFJ銀行が中小企業向けデジタル金融サービス「BizMO」を始める。なぜ今、3メガバンクはそろって中小企業の獲得に力を入れるのか。各行のサービスを比較しながら、その背景にある銀行のビジネスの変化を探る。"
+      ],
+      "published_at": "2026-12-22T07:00:00+09:00",
+      "published_date": "2026-12-22",
+      "published_time": "07:00",
+      "is_today": true
+    },
+    {
+      "id": "2a6151fb206c",
+      "title": "見かけたら驚くね。IKEAの荷物を運ぶ無人トラック、すでに毎晩走ってる",
+      "url": "https://www.gizmodo.jp/article/2612-kodiak-ikea-driverless-truck/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/21/ba4b3841-b7cc-42f3-ae3f-6ccbb384cc06/original.jpg?w=1200",
+      "summary": "ダラスとヒューストンを結ぶ約352kmの公道で、IKEAの荷物を積んだ大型トラックの完全無人輸送が始まっています。",
+      "summary_bullets": [
+        "ダラスとヒューストンを結ぶ約352kmの公道で、IKEAの荷物を積んだ大型トラックの完全無人輸送が始まっています。"
+      ],
+      "published_at": "2026-12-22T07:00:00+09:00",
+      "published_date": "2026-12-22",
+      "published_time": "07:00",
+      "is_today": true
+    },
+    {
+      "id": "1de47e80d0c3",
+      "title": "【簡単なのにすごい! Photoshop 1分講座】一気にきれいに！「ダスト&スクラッチ」で大量のホコリを素早く消去！",
+      "url": "https://pc.watch.impress.co.jp/docs/column/1minute_photoshop/2166578.html",
+      "media": "PC Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2166/578/tn.jpg",
+      "summary": "【簡単なのにすごい! Photoshop 1分講座】一気にきれいに！「ダスト&スクラッチ」で大量のホコリを素早く消去！",
+      "summary_bullets": [
+        "（本文リンク先をご覧ください）"
+      ],
+      "published_at": "2026-12-22T06:34:00+09:00",
+      "published_date": "2026-12-22",
+      "published_time": "06:34",
+      "is_today": true
+    },
+    {
+      "id": "23dbcede4c7d",
+      "title": "1時間超の配信を約5分で字幕化！切り抜きほぼ未経験でもFilmoraなら爆速で作れた [Sponsored]",
+      "url": "https://pc.watch.impress.co.jp/docs/topic/special/2165055.html",
+      "media": "PC Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2165/055/001.jpg",
+      "summary": "配信者にとって、今や動画配信したら、切り抜きショート動画もセットで作るのがなかば当たり前。でも、長時間の配信終了後に切り抜きまで作るのは、気力も体力ももたない。また明日にするか、と思いつつ、次の日は次の日で新たなタスクに忙殺されてしまう。こんなことになっていないだろうか？",
+      "summary_bullets": [
+        "配信者にとって、今や動画配信したら、切り抜きショート動画もセットで作るのがなかば当たり前。でも、長時間の配信終了後に切り抜きまで作るのは、気力も体力ももたない。また明日にするか、と思いつつ、次の日は次の日で新たなタスクに忙殺されてしまう。こんなことになっていないだろうか？"
+      ],
+      "published_at": "2026-12-22T06:30:00+09:00",
+      "published_date": "2026-12-22",
+      "published_time": "06:30",
+      "is_today": true
+    },
+    {
+      "id": "de344fc21023",
+      "title": "ケータハム、日本限定27台の特別限定車「セブン340スーパースプリントエディション」など東京オートサロン2027に展示",
+      "url": "https://car.watch.impress.co.jp/docs/news/2166636.html",
+      "media": "Car Watch",
+      "genre": "car",
+      "genre_name": "自動車・モビリティ",
+      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2166/636/003.jpg",
+      "summary": "ケータハムカーズ・ジャパン（エルシーアイ）は、千葉県の幕張メッセで2027年1月15日～17日に開催される「東京オートサロン2027」出展概要を発表した。出展ブースは東ホール7。",
+      "summary_bullets": [
+        "ケータハムカーズ・ジャパン（エルシーアイ）は、千葉県の幕張メッセで2027年1月15日～17日に開催される「東京オートサロン2027」出展概要を発表した。出展ブースは東ホール7。"
+      ],
+      "published_at": "2026-12-22T06:27:00+09:00",
+      "published_date": "2026-12-22",
+      "published_time": "06:27",
+      "is_today": true
+    },
+    {
+      "id": "ce0a8108978b",
+      "title": "【AIこんな感じで使ってます】コードは100% AI、毎月33ドル課金、ハードは山盛りのAI生活",
+      "url": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2166542.html",
+      "media": "PC Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2166/542/C03.jpg",
+      "summary": "筆者の2026年のAI活用の全体像と尋ねられたが……日常作業ほぼ全部だ(笑)。使ってないのは原稿本文。コーディングはすでに100%。もちろん画像、動画、音楽生成などはすべてAI。ソフトウェアのインストールもサーバーの設定も含め、sshでログインさせて任せている",
+      "summary_bullets": [
+        "筆者の2026年のAI活用の全体像と尋ねられたが……日常作業ほぼ全部だ(笑)。使ってないのは原稿本文。コーディングはすでに100%。もちろん画像、動画、音楽生成などはすべてAI。ソフトウェアのインストールもサーバーの設定も含め、sshでログインさせて任せている"
+      ],
+      "published_at": "2026-12-22T06:08:00+09:00",
+      "published_date": "2026-12-22",
+      "published_time": "06:08",
+      "is_today": true
+    },
+    {
+      "id": "0cf5d410b6ea",
+      "title": "【買い物山脈】引き戸玄関はスマート化できないと思ってた。SESAME 6 Pro 引き戸で一変",
+      "url": "https://pc.watch.impress.co.jp/docs/column/kaimono/2166058.html",
+      "media": "PC Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2166/058/01.JPG",
+      "summary": "【買い物山脈】引き戸玄関はスマート化できないと思ってた。SESAME 6 Pro 引き戸で一変",
+      "summary_bullets": [
+        "（本文リンク先をご覧ください）"
+      ],
+      "published_at": "2026-12-22T06:06:00+09:00",
+      "published_date": "2026-12-22",
+      "published_time": "06:06",
+      "is_today": true
+    },
+    {
+      "id": "d4c7eb5cf52d",
+      "title": "「iPhone Duo」の7.6型画面はiPadのように使える？　Split Viewは「1：1固定」、縦向きで2画面にするワザも",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/22/news003.html",
+      "media": "ITmedia Top",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/22/cover_news003.jpg",
+      "summary": "開くと7.6型の大画面になるiPhone Duoだが、マルチタスクの仕様はiPadと大きく異なる。Split Viewは1：1の比率で固定され、Slide Overは使えない。縦向きで動画を見ながら別のアプリを使いたいときは、ピクチャーインピクチャーを活用しよう。",
+      "summary_bullets": [
+        "開くと7.6型の大画面になるiPhone Duoだが、マルチタスクの仕様はiPadと大きく異なる。Split Viewは1：1の比率で固定され、Slide Overは使えない。縦向きで動画を見ながら別のアプリを使いたいときは、ピクチャーインピクチャーを活用しよう。"
+      ],
+      "published_at": "2026-12-22T06:00:00+09:00",
+      "published_date": "2026-12-22",
+      "published_time": "06:00",
+      "is_today": true
+    },
     {
       "id": "c5ddd2d22a17",
       "title": "[石川温の「スマホ業界 Watch」]国内4キャリアは「2強2弱」、5G SAで競うKDDI・ソフトバンクとドコモを分けた「2.6GHz帯」",
@@ -1387,23 +1659,6 @@
       "is_today": false
     },
     {
-      "id": "725b249419fb",
-      "title": "キーボードもマウスもいらない。話しかければ動画編集ができる次世代アプリ「ibisCut」",
-      "url": "https://www.gizmodo.jp/article/2612-ibiscut-voice-video-editing/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/21/a8a045df-9cd0-4310-86e9-1a41d717f735/original.jpg?w=1200",
-      "summary": "「ibisPaint」を手がけるアイビスがリリースした動画編集アプリ「ibisCut」は、声や文章の指示でモザイク処理やテロップ作成を自動化できる。Web版とAndroid版が提供され、今後はiPhoneやMacなどにも順次対応予定。",
-      "summary_bullets": [
-        "「ibisPaint」を手がけるアイビスがリリースした動画編集アプリ「ibisCut」は、声や文章の指示でモザイク処理やテロップ作成を自動化できる。Web版とAndroid版が提供され、今後はiPhoneやMacなどにも順次対応予定。"
-      ],
-      "published_at": "2026-12-21T13:15:00+09:00",
-      "published_date": "2026-12-21",
-      "published_time": "13:15",
-      "is_today": false
-    },
-    {
       "id": "e3176af7b522",
       "title": "沖縄撮影旅の拠点に…「KOKO HOTEL 那覇」が2027年4月1日にオープン",
       "url": "https://dc.watch.impress.co.jp/docs/news/2166471.html",
@@ -1499,23 +1754,6 @@
       "summary": "今冬は暖冬傾向で降水量も多くなっている。これを受け、新潟県で石油暖房機の開発・製造を行なうコロナは、購入した灯油をあまり使っていない家庭に向けて、正しい保管場所と正常な灯油の見分け方を案内している。",
       "summary_bullets": [
         "今冬は暖冬傾向で降水量も多くなっている。これを受け、新潟県で石油暖房機の開発・製造を行なうコロナは、購入した灯油をあまり使っていない家庭に向けて、正しい保管場所と正常な灯油の見分け方を案内している。"
-      ],
-      "published_at": "2026-12-21T13:00:00+09:00",
-      "published_date": "2026-12-21",
-      "published_time": "13:00",
-      "is_today": false
-    },
-    {
-      "id": "d1e2a1d9c356",
-      "title": "InstagramとFacebook、10代の利用を1日2時間に制限。深夜はアクセス禁止",
-      "url": "https://www.gizmodo.jp/article/2612-meta-teen-accounts-usage-limit/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/21/b8258514-d941-46d7-ad82-a9f32d9a4231/original.jpg?w=1200",
-      "summary": "米国の16歳未満を対象にInstagramとFacebookの利用時間が制限され、2026年12月以降は1日2時間の上限や深夜のアクセス禁止が導入されます。若者のSNS依存を解消できるでしょうか",
-      "summary_bullets": [
-        "米国の16歳未満を対象にInstagramとFacebookの利用時間が制限され、2026年12月以降は1日2時間の上限や深夜のアクセス禁止が導入されます。若者のSNS依存を解消できるでしょうか"
       ],
       "published_at": "2026-12-21T13:00:00+09:00",
       "published_date": "2026-12-21",
@@ -2506,40 +2744,6 @@
       "published_at": "2026-12-21T00:00:00+09:00",
       "published_date": "2026-12-21",
       "published_time": "00:00",
-      "is_today": false
-    },
-    {
-      "id": "b4508d12527e",
-      "title": "【日下部保雄の悠悠閑閑】スズキのe SKY",
-      "url": "https://car.watch.impress.co.jp/docs/column/kusakabe/2166207.html",
-      "media": "Car Watch",
-      "genre": "car",
-      "genre_name": "自動車・モビリティ",
-      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2166/207/001.jpg",
-      "summary": "スズキの軽EV、e SKYの公道試乗会に行ってきた。これまでナンバーがついていなかったため、袖ヶ浦フォレストレースウェイや富士スピードウェイのショートコースでの試乗だったので、公道試乗は今回が初めてだ。試乗場所は千葉の幕張近郊である。",
-      "summary_bullets": [
-        "スズキの軽EV、e SKYの公道試乗会に行ってきた。これまでナンバーがついていなかったため、袖ヶ浦フォレストレースウェイや富士スピードウェイのショートコースでの試乗だったので、公道試乗は今回が初めてだ。試乗場所は千葉の幕張近郊である。"
-      ],
-      "published_at": "2026-12-21T00:00:00+09:00",
-      "published_date": "2026-12-21",
-      "published_time": "00:00",
-      "is_today": false
-    },
-    {
-      "id": "ead762f2ed0b",
-      "title": "往年のカセットMTRを彷彿とさせる4トラック・レコーダー、Templo Devices 4 TRACKがデビュー…… MIDI入出力も搭載",
-      "url": "https://icon.jp/archives/29190",
-      "media": "ICON",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://icon.jp/wp-content/uploads/2026/12/29190.jpg",
-      "summary": "往年のカセットMTRを彷彿とさせるデジタル・レコーダー、4 TRACKの予約販売が間もなくスタート。マニアの間で注目を集めています。 Templo Devices – 4 TRACK 日本時間2026年12月 […]",
-      "summary_bullets": [
-        "往年のカセットMTRを彷彿とさせるデジタル・レコーダー、4 TRACKの予約販売が間もなくスタート。マニアの間で注目を集めています。 Templo Devices – 4 TRACK 日本時間2026年12月 […]"
-      ],
-      "published_at": "2026-12-20T18:00:00+09:00",
-      "published_date": "2026-12-20",
-      "published_time": "18:00",
       "is_today": false
     }
   ]
