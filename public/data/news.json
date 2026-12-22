@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-23T01:03:04.065822+09:00",
-  "generated_at_formatted": "2026/12/23 01:03",
+  "generated_at": "2026-12-23T06:37:51.859940+09:00",
+  "generated_at_formatted": "2026/12/23 06:37",
   "target_date": "2026-12-23",
   "yesterday_date": "2026-12-22",
-  "total_articles": 192,
-  "today_articles_count": 5,
+  "total_articles": 178,
+  "today_articles_count": 16,
   "genres": [
     {
       "id": "all",
       "name": "すべて",
-      "count": 192
+      "count": 178
     },
     {
       "id": "tech",
       "name": "テクノロジー・AI",
-      "count": 81
+      "count": 72
     },
     {
       "id": "mobile",
@@ -29,20 +29,207 @@
     {
       "id": "music",
       "name": "音楽・DJ",
-      "count": 13
+      "count": 11
     },
     {
       "id": "car",
       "name": "自動車・モビリティ",
-      "count": 25
+      "count": 23
     },
     {
       "id": "appliance",
       "name": "家電・ライフ",
-      "count": 10
+      "count": 9
     }
   ],
   "articles": [
+    {
+      "id": "45abf38a7703",
+      "title": "あなたが買ったPC、本当にメーカーから届いてますか？デルなら安心の理由 ～頭を悩ませるIT担当者にDell Proシリーズの高セキュリティと対策を解説[Sponsored]",
+      "url": "https://pc.watch.impress.co.jp/docs/topic/special/2164485.html",
+      "media": "PC Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2164/485/01.jpg",
+      "summary": "企業を狙ったサイバー攻撃は連日のように報じられている。大手企業のシステムが停止し、その影響が取引先や一般消費者にまで及ぶケースも少なくない。そして、AIを活用して効率化を図っているのは、企業だけではない。企業の情報を狙う攻撃者もまた、AIを大いに活用しているのだ。",
+      "summary_bullets": [
+        "企業を狙ったサイバー攻撃は連日のように報じられている。大手企業のシステムが停止し、その影響が取引先や一般消費者にまで及ぶケースも少なくない。そして、AIを活用して効率化を図っているのは、企業だけではない。企業の情報を狙う攻撃者もまた、AIを大いに活用しているのだ。"
+      ],
+      "published_at": "2026-12-23T06:30:00+09:00",
+      "published_date": "2026-12-23",
+      "published_time": "06:30",
+      "is_today": true
+    },
+    {
+      "id": "6ab5e4a0632c",
+      "title": "4万円台の31.5型4Kモニター、INNOCN「D32U1」。65W給電に対応",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2167109.html",
+      "media": "PC Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2167/109/01.jpg",
+      "summary": "INNOCNは12月21日、31.5型のIPSパネルを採用した4K UHD(3,840×2,160ドット)のビジネスモニター「D32U1」を発売した。直販価格は4万7,800円。",
+      "summary_bullets": [
+        "INNOCNは12月21日、31.5型のIPSパネルを採用した4K UHD(3,840×2,160ドット)のビジネスモニター「D32U1」を発売した。直販価格は4万7,800円。"
+      ],
+      "published_at": "2026-12-23T06:21:00+09:00",
+      "published_date": "2026-12-23",
+      "published_time": "06:21",
+      "is_today": true
+    },
+    {
+      "id": "f73578952e4a",
+      "title": "【PC短評】5.5型タッチ液晶&バッテリ内蔵でケーブル不要のミニPC「TENKU PICO 5」",
+      "url": "https://pc.watch.impress.co.jp/docs/column/short-review/2167013.html",
+      "media": "PC Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2167/013/mw_pcmr_01_01.jpg",
+      "summary": "天空が12月4日に発表した「TENKU PICO 5」は、5.5型フルHDタッチ液晶と4,000mAhバッテリを内蔵したタブレットタイプの超小型Windows PCだ。CPUには、Eコアのみで8コア/8スレッドを構成するAlder Lake-Nの「Core i3-N300」を搭載する。",
+      "summary_bullets": [
+        "天空が12月4日に発表した「TENKU PICO 5」は、5.5型フルHDタッチ液晶と4,000mAhバッテリを内蔵したタブレットタイプの超小型Windows PCだ。CPUには、Eコアのみで8コア/8スレッドを構成するAlder Lake-Nの「Core i3-N300」を搭載する。"
+      ],
+      "published_at": "2026-12-23T06:14:00+09:00",
+      "published_date": "2026-12-23",
+      "published_time": "06:14",
+      "is_today": true
+    },
+    {
+      "id": "bcf9750f8fa3",
+      "title": "【AIこんな感じで使ってます】拡張性に乏しい衰えゆく筆者の脳。じゃあどうする？月額課金で第二の脳を育てろ",
+      "url": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2166990.html",
+      "media": "PC Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2166/990/1.jpg",
+      "summary": "12月半ば、在宅勤務をいいことに、昼休みにソファでスヤスヤ寝ていた筆者の携帯にPC Watchのリューさんから連絡が入った。",
+      "summary_bullets": [
+        "12月半ば、在宅勤務をいいことに、昼休みにソファでスヤスヤ寝ていた筆者の携帯にPC Watchのリューさんから連絡が入った。"
+      ],
+      "published_at": "2026-12-23T06:11:00+09:00",
+      "published_date": "2026-12-23",
+      "published_time": "06:11",
+      "is_today": true
+    },
+    {
+      "id": "c2ee4cb0d2b0",
+      "title": "パナのマンション向け電動自転車シェアサービス　停電時は非常用バッテリーに",
+      "url": "https://kaden.watch.impress.co.jp/docs/news/2166962.html",
+      "media": "家電 Watch",
+      "genre": "appliance",
+      "genre_name": "家電・ライフ",
+      "thumbnail": "https://kaden.watch.impress.co.jp/img/kdw/list/2166/962/001.jpg",
+      "summary": "パナソニック サイクルテックは、マンション入居者専用の電動アシスト自転車シェアサービスの実証実験を2027年2月から開始する。エフ・ジェー・コミュニティが管理する「ガーラ・レジデンスシリーズ」(神奈川県の一部)で、入居者の利便性向上と管理負担の軽減を両立する新たなシェアサービスの実現を目指す。",
+      "summary_bullets": [
+        "パナソニック サイクルテックは、マンション入居者専用の電動アシスト自転車シェアサービスの実証実験を2027年2月から開始する。エフ・ジェー・コミュニティが管理する「ガーラ・レジデンスシリーズ」(神奈川県の一部)で、入居者の利便性向上と管理負担の軽減を両立する新たなシェアサービスの実現を目指す。"
+      ],
+      "published_at": "2026-12-23T06:04:00+09:00",
+      "published_date": "2026-12-23",
+      "published_time": "06:04",
+      "is_today": true
+    },
+    {
+      "id": "7066d7e968ff",
+      "title": "【大原雄介の半導体業界こぼれ話】抱き付かないと傍受が難しい通信「Wi-R」が量産へ。DDR6の96bitは中途半端？",
+      "url": "https://pc.watch.impress.co.jp/docs/column/tidbit/2166859.html",
+      "media": "PC Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2166/859/Photo01.png",
+      "summary": "筆者執筆のDRAM/フラッシュ価格動向周りの話は別記事でご紹介したし、その中でNVIDIAのちょっとした動向にも触れたので、その辺の話は今回のコラムで全部割愛したい。またAMDは11月18日に、Intelは12月2日にそれぞれ次世代プロセッサについての予告をX(旧Twitter)に投稿しており、AMDはもう明確にCESで発表すると表明している。つまり現時点では何も新情報がなかったりする。というわけで今月はWi-Rチップとメモリ技術について、語っていきたい。",
+      "summary_bullets": [
+        "筆者執筆のDRAM/フラッシュ価格動向周りの話は別記事でご紹介したし、その中でNVIDIAのちょっとした動向にも触れたので、その辺の話は今回のコラムで全部割愛したい。またAMDは11月18日に、Intelは12月2日にそれぞれ次世代プロセッサについての予告をX(旧Twitter)に投稿しており、AMDはもう明確にCESで発表すると表明している。つまり現..."
+      ],
+      "published_at": "2026-12-23T06:03:00+09:00",
+      "published_date": "2026-12-23",
+      "published_time": "06:03",
+      "is_today": true
+    },
+    {
+      "id": "1f2e17d0a040",
+      "title": "[電子書籍人気ランキング] 電子書籍人気ランキング（12月11日～12月17日）",
+      "url": "https://k-tai.watch.impress.co.jp/docs/ranking/galapagos_ranking/2166854.html",
+      "media": "ケータイ Watch",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
+      "thumbnail": "https://k-tai.watch.impress.co.jp/include/common/p01/images/logo/ktw.l.png",
+      "summary": "今週の書籍ランキングは、トップから8位までを人気ファンタジー「十二国記」シリーズが独占！コミックは2位に『戦国小町苦労譚２１ 北近江の愁嘆』、破竹の勢いの信長軍！3位の『本好きの下剋上 第四部 13』は、本好きの領主候補生と運命の出会い！4位には、引き抜きが進むヒーロー協会…『ワンパンマン 38』がランクインしました。",
+      "summary_bullets": [
+        "今週の書籍ランキングは、トップから8位までを人気ファンタジー「十二国記」シリーズが独占！コミックは2位に『戦国小町苦労譚２１ 北近江の愁嘆』、破竹の勢いの信長軍！3位の『本好きの下剋上 第四部 13』は、本好きの領主候補生と運命の出会い！4位には、引き抜きが進むヒーロー協会…『ワンパンマン 38』がランクインしました。"
+      ],
+      "published_at": "2026-12-23T06:00:00+09:00",
+      "published_date": "2026-12-23",
+      "published_time": "06:00",
+      "is_today": true
+    },
+    {
+      "id": "692b6d703d74",
+      "title": "“機電一体”がコンセプトのトヨタ第6世代ハイブリッド 新型「RAV4 PHEV」の最新THSはSiC半導体で効率を大きく向上[Sponsored]",
+      "url": "https://car.watch.impress.co.jp/docs/topic/special/2162964.html",
+      "media": "Car Watch",
+      "genre": "car",
+      "genre_name": "自動車・モビリティ",
+      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2162/964/040.jpg",
+      "summary": "現在、世界的にクルマの技術競争が激しくなっているのが、SDV（Software Defined Vehicle、ソフトウェア定義車両）や自動運転などソフトウェアと、バッテリEVやPHEV（プラグインハイブリッド車両）、HEV（ハイブリッド車両）などの電動化分野になる。",
+      "summary_bullets": [
+        "現在、世界的にクルマの技術競争が激しくなっているのが、SDV（Software Defined Vehicle、ソフトウェア定義車両）や自動運転などソフトウェアと、バッテリEVやPHEV（プラグインハイブリッド車両）、HEV（ハイブリッド車両）などの電動化分野になる。"
+      ],
+      "published_at": "2026-12-23T05:01:00+09:00",
+      "published_date": "2026-12-23",
+      "published_time": "05:01",
+      "is_today": true
+    },
+    {
+      "id": "f339816adc62",
+      "title": "EMT、「EMTA」ブランドの車両を生産する中国・塩城工場を初公開 2027年発売予定の新型軽EVを擬装姿で公開",
+      "url": "https://car.watch.impress.co.jp/docs/news/2152048.html",
+      "media": "Car Watch",
+      "genre": "car",
+      "genre_name": "自動車・モビリティ",
+      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2152/048/1001.jpg",
+      "summary": "2027年に軽自動車の新型EV（電気自動車）の発売を予定するEMTは、中国・江蘇省に構える「EMTA塩城工場」において、メディア向け工場公開イベントを10月28日に開催。イベントでは、同社のCTO（取材当時、現在は代表取締役） 山本浩二氏らが登壇し、工場の生産思想や品質保証体制などを説明するとともに、カモフラージュ仕様の開発車両が先行披露された。",
+      "summary_bullets": [
+        "2027年に軽自動車の新型EV（電気自動車）の発売を予定するEMTは、中国・江蘇省に構える「EMTA塩城工場」において、メディア向け工場公開イベントを10月28日に開催。イベントでは、同社のCTO（取材当時、現在は代表取締役） 山本浩二氏らが登壇し、工場の生産思想や品質保証体制などを説明するとともに、カモフラージュ仕様の開発車両が先行披露された。"
+      ],
+      "published_at": "2026-12-23T05:00:00+09:00",
+      "published_date": "2026-12-23",
+      "published_time": "05:00",
+      "is_today": true
+    },
+    {
+      "id": "50c50023c125",
+      "title": "【本日みつけたお買い得品】約3万円引き！ファンが付いて背中の動きにも追従するLiberNovoの電動チェア",
+      "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2167122.html",
+      "media": "PC Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2167/122/01.jpg",
+      "summary": "Amazonにおいて、LiberNovoのオフィスチェアがタイムセール中。8枚のフレキシブルパネルを背もたれに搭載する「Omni Pro AirFlow」は 直近価格から2万9,559円引きの16万7,200円 で購入できる。",
+      "summary_bullets": [
+        "Amazonにおいて、LiberNovoのオフィスチェアがタイムセール中。8枚のフレキシブルパネルを背もたれに搭載する「Omni Pro AirFlow」は 直近価格から2万9,559円引きの16万7,200円 で購入できる。"
+      ],
+      "published_at": "2026-12-23T01:30:13+09:00",
+      "published_date": "2026-12-23",
+      "published_time": "01:30",
+      "is_today": true
+    },
+    {
+      "id": "737fde6b7324",
+      "title": "【本日みつけたお買い得品】AmazonベーシックのUSB Type-C電源タップが674円オフ",
+      "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2167116.html",
+      "media": "PC Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2167/116/01.jpg",
+      "summary": "Amazonにて電源タップがタイムセール中。Amazonベーシック製で、コンセント4口、USB Type-C 2基、USB Type-Aを搭載した「ASPD-20UXC-D00」は 12月14日付近の価格から674円引きの1,893円 で購入できる。",
+      "summary_bullets": [
+        "Amazonにて電源タップがタイムセール中。Amazonベーシック製で、コンセント4口、USB Type-C 2基、USB Type-Aを搭載した「ASPD-20UXC-D00」は 12月14日付近の価格から674円引きの1,893円 で購入できる。"
+      ],
+      "published_at": "2026-12-23T01:17:06+09:00",
+      "published_date": "2026-12-23",
+      "published_time": "01:17",
+      "is_today": true
+    },
     {
       "id": "dabba0d5afd7",
       "title": "[本日の一品]スマホ充電もできる電動空気入れ、車載しておくと何かと便利",
@@ -2356,23 +2543,6 @@
       "is_today": false
     },
     {
-      "id": "2c928626a3f8",
-      "title": "【本日みつけたお買い得品】7万5千円引き! XPPenの26.9型4K液タブがAmazonクリスマスSaleでオトク",
-      "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2166746.html",
-      "media": "PC Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2166/746/02.jpg",
-      "summary": "Amazonでは12月17日から23日までクリスマスSaleを開催中だ。セールにおいて、XPPenの26.9型液晶ペンタブレット「Artist Pro 27(Gen 2)」が、 直近価格から7万4,500円引きの22万3,500円 で販売されている。",
-      "summary_bullets": [
-        "Amazonでは12月17日から23日までクリスマスSaleを開催中だ。セールにおいて、XPPenの26.9型液晶ペンタブレット「Artist Pro 27(Gen 2)」が、 直近価格から7万4,500円引きの22万3,500円 で販売されている。"
-      ],
-      "published_at": "2026-12-22T10:30:09+09:00",
-      "published_date": "2026-12-22",
-      "published_time": "10:30",
-      "is_today": false
-    },
-    {
       "id": "53a96b5ba510",
       "title": "11型「iPad Air（M4、128GB）」が8％オフの11万9800円に",
       "url": "https://www.itmedia.co.jp/mobile/articles/2612/22/news070.html",
@@ -2404,23 +2574,6 @@
       "published_at": "2026-12-22T10:06:34+09:00",
       "published_date": "2026-12-22",
       "published_time": "10:06",
-      "is_today": false
-    },
-    {
-      "id": "5005831b5a92",
-      "title": "【本日みつけたお買い得品】3万1千円引き! Dellの27型液晶一体型PCがオトク! Amazon クリスマスSale",
-      "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2166743.html",
-      "media": "PC Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2166/743/01.jpg",
-      "summary": "Amazonでは12月17日から23日までクリスマスSaleを開催中だ。このセールにおいて、デルの27型液晶一体型デスクトップPC「Dell 27 EC27250」(AD69-GHM3A)が、 直近価格から3万1,000円引きの23万8,980円 で販売中だ。",
-      "summary_bullets": [
-        "Amazonでは12月17日から23日までクリスマスSaleを開催中だ。このセールにおいて、デルの27型液晶一体型デスクトップPC「Dell 27 EC27250」(AD69-GHM3A)が、 直近価格から3万1,000円引きの23万8,980円 で販売中だ。"
-      ],
-      "published_at": "2026-12-22T10:05:50+09:00",
-      "published_date": "2026-12-22",
-      "published_time": "10:05",
       "is_today": false
     },
     {
@@ -2523,23 +2676,6 @@
       "published_at": "2026-12-22T09:30:00+09:00",
       "published_date": "2026-12-22",
       "published_time": "09:30",
-      "is_today": false
-    },
-    {
-      "id": "b134c6170a69",
-      "title": "AI開発に関する能力はあえて制限、Claude Opus 5.6が価格据え置きで登場",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2166729.html",
-      "media": "PC Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2166/729/1.jpg",
-      "summary": "Anthropicは12月21日(現地時間)、AIモデル「Claude Opus 5.6」および「Claude Sonnet 5.6」を発表し、提供開始した。100万トークンあたりのAPI価格は、Opus 5.6が入力4ドル(約647円)/出力20ドル(約3,233円)、Sonnet 5.6が入力2ドル(約323円)/出力10ドル(約1,617円)。いずれも前世代から据え置いた(1ドル=161.65円で換算)。Claudeのアプリでは両モデルを全有料プランで利用でき、無料プランではSonnet 5.6が標準となる。",
-      "summary_bullets": [
-        "Anthropicは12月21日(現地時間)、AIモデル「Claude Opus 5.6」および「Claude Sonnet 5.6」を発表し、提供開始した。100万トークンあたりのAPI価格は、Opus 5.6が入力4ドル(約647円)/出力20ドル(約3,233円)、Sonnet 5.6が入力2ドル(約323円)/出力10ドル(約1,617円)。い..."
-      ],
-      "published_at": "2026-12-22T09:19:04+09:00",
-      "published_date": "2026-12-22",
-      "published_time": "09:19",
       "is_today": false
     },
     {
@@ -2815,40 +2951,6 @@
       "is_today": false
     },
     {
-      "id": "1de47e80d0c3",
-      "title": "【簡単なのにすごい! Photoshop 1分講座】一気にきれいに！「ダスト&スクラッチ」で大量のホコリを素早く消去！",
-      "url": "https://pc.watch.impress.co.jp/docs/column/1minute_photoshop/2166578.html",
-      "media": "PC Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2166/578/tn.jpg",
-      "summary": "【簡単なのにすごい! Photoshop 1分講座】一気にきれいに！「ダスト&スクラッチ」で大量のホコリを素早く消去！",
-      "summary_bullets": [
-        "（本文リンク先をご覧ください）"
-      ],
-      "published_at": "2026-12-22T06:34:00+09:00",
-      "published_date": "2026-12-22",
-      "published_time": "06:34",
-      "is_today": false
-    },
-    {
-      "id": "23dbcede4c7d",
-      "title": "1時間超の配信を約5分で字幕化！切り抜きほぼ未経験でもFilmoraなら爆速で作れた [Sponsored]",
-      "url": "https://pc.watch.impress.co.jp/docs/topic/special/2165055.html",
-      "media": "PC Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2165/055/001.jpg",
-      "summary": "配信者にとって、今や動画配信したら、切り抜きショート動画もセットで作るのがなかば当たり前。でも、長時間の配信終了後に切り抜きまで作るのは、気力も体力ももたない。また明日にするか、と思いつつ、次の日は次の日で新たなタスクに忙殺されてしまう。こんなことになっていないだろうか？",
-      "summary_bullets": [
-        "配信者にとって、今や動画配信したら、切り抜きショート動画もセットで作るのがなかば当たり前。でも、長時間の配信終了後に切り抜きまで作るのは、気力も体力ももたない。また明日にするか、と思いつつ、次の日は次の日で新たなタスクに忙殺されてしまう。こんなことになっていないだろうか？"
-      ],
-      "published_at": "2026-12-22T06:30:00+09:00",
-      "published_date": "2026-12-22",
-      "published_time": "06:30",
-      "is_today": false
-    },
-    {
       "id": "de344fc21023",
       "title": "ケータハム、日本限定27台の特別限定車「セブン340スーパースプリントエディション」など東京オートサロン2027に展示",
       "url": "https://car.watch.impress.co.jp/docs/news/2166636.html",
@@ -2863,40 +2965,6 @@
       "published_at": "2026-12-22T06:27:00+09:00",
       "published_date": "2026-12-22",
       "published_time": "06:27",
-      "is_today": false
-    },
-    {
-      "id": "ce0a8108978b",
-      "title": "【AIこんな感じで使ってます】コードは100% AI、毎月33ドル課金、ハードは山盛りのAI生活",
-      "url": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2166542.html",
-      "media": "PC Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2166/542/C03.jpg",
-      "summary": "筆者の2026年のAI活用の全体像と尋ねられたが……日常作業ほぼ全部だ(笑)。使ってないのは原稿本文。コーディングはすでに100%。もちろん画像、動画、音楽生成などはすべてAI。ソフトウェアのインストールもサーバーの設定も含め、sshでログインさせて任せている",
-      "summary_bullets": [
-        "筆者の2026年のAI活用の全体像と尋ねられたが……日常作業ほぼ全部だ(笑)。使ってないのは原稿本文。コーディングはすでに100%。もちろん画像、動画、音楽生成などはすべてAI。ソフトウェアのインストールもサーバーの設定も含め、sshでログインさせて任せている"
-      ],
-      "published_at": "2026-12-22T06:08:00+09:00",
-      "published_date": "2026-12-22",
-      "published_time": "06:08",
-      "is_today": false
-    },
-    {
-      "id": "0cf5d410b6ea",
-      "title": "【買い物山脈】引き戸玄関はスマート化できないと思ってた。SESAME 6 Pro 引き戸で一変",
-      "url": "https://pc.watch.impress.co.jp/docs/column/kaimono/2166058.html",
-      "media": "PC Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2166/058/01.JPG",
-      "summary": "【買い物山脈】引き戸玄関はスマート化できないと思ってた。SESAME 6 Pro 引き戸で一変",
-      "summary_bullets": [
-        "（本文リンク先をご覧ください）"
-      ],
-      "published_at": "2026-12-22T06:06:00+09:00",
-      "published_date": "2026-12-22",
-      "published_time": "06:06",
       "is_today": false
     },
     {
@@ -2927,23 +2995,6 @@
       "summary": "いま、国内4キャリアのネットワークは「2強2弱」となっている。安定した通信品質を誇るKDDIとソフトバンク、一方で苦戦を強いられているNTTドコモと楽天モバイルという構図だ。",
       "summary_bullets": [
         "いま、国内4キャリアのネットワークは「2強2弱」となっている。安定した通信品質を誇るKDDIとソフトバンク、一方で苦戦を強いられているNTTドコモと楽天モバイルという構図だ。"
-      ],
-      "published_at": "2026-12-22T00:00:00+09:00",
-      "published_date": "2026-12-22",
-      "published_time": "00:00",
-      "is_today": false
-    },
-    {
-      "id": "78eff530347f",
-      "title": "[みんなのケータイ]1つの画面に2つの頭脳！　「XREAL AURA」とGalaxy Z Flip8でミニマムなモバイルワーク環境を実現",
-      "url": "https://k-tai.watch.impress.co.jp/docs/column/minna/2166703.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2166/703/MW_gfp8_05_01.jpg",
-      "summary": "Galaxy Z Flip7の購入時に「これを数年間使い倒すぞ」と息巻いていたのに、次世代が登場した際にあっけなくGalaxy Z Flip8に乗り換えてしまった。その最大の理由は、閉じた状態でもデスクトップモードの「Samsung DeX」（以下、DeX）をこの世代から使えるようになったからである。",
-      "summary_bullets": [
-        "Galaxy Z Flip7の購入時に「これを数年間使い倒すぞ」と息巻いていたのに、次世代が登場した際にあっけなくGalaxy Z Flip8に乗り換えてしまった。その最大の理由は、閉じた状態でもデスクトップモードの「Samsung DeX」（以下、DeX）をこの世代から使えるようになったからである。"
       ],
       "published_at": "2026-12-22T00:00:00+09:00",
       "published_date": "2026-12-22",
@@ -3016,295 +3067,6 @@
       "published_at": "2026-12-21T18:43:11+09:00",
       "published_date": "2026-12-21",
       "published_time": "18:43",
-      "is_today": false
-    },
-    {
-      "id": "9360e07b475e",
-      "title": "RLWRLD、日本政府とフィジカルAIの社会実装に向けた意見交換",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2166643.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2166/643/00.jpg",
-      "summary": "RLWRLD（リアルワールド）は12月21日、日本政府のAI政策担当者とフィジカルAI関連事業について意見交換を実施したと発表した。",
-      "summary_bullets": [
-        "RLWRLD（リアルワールド）は12月21日、日本政府のAI政策担当者とフィジカルAI関連事業について意見交換を実施したと発表した。"
-      ],
-      "published_at": "2026-12-21T18:15:31+09:00",
-      "published_date": "2026-12-21",
-      "published_time": "18:15",
-      "is_today": false
-    },
-    {
-      "id": "f89d2654cdd8",
-      "title": "「ロリポップ！AIゲートウェイ」Sakana AIらと連携しAIモデルに順次対応",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2166644.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2166/644/0400.jpg",
-      "summary": "GMOペパボは、マネージドAIゲートウェイ「ロリポップ！AIゲートウェイ by GMOペパボ」において、Sakana AI、SB Intuitions、フィックスターズ、Preferred Networksの国内企業4社と連携し、各社が提供するAIモデルに12月21日より順次対応する。",
-      "summary_bullets": [
-        "GMOペパボは、マネージドAIゲートウェイ「ロリポップ！AIゲートウェイ by GMOペパボ」において、Sakana AI、SB Intuitions、フィックスターズ、Preferred Networksの国内企業4社と連携し、各社が提供するAIモデルに12月21日より順次対応する。"
-      ],
-      "published_at": "2026-12-21T18:13:55+09:00",
-      "published_date": "2026-12-21",
-      "published_time": "18:13",
-      "is_today": false
-    },
-    {
-      "id": "1fb7e2a54bec",
-      "title": "D-SPORT、ムーヴ・タント・タフト用「スポーツエアフィルター」",
-      "url": "https://car.watch.impress.co.jp/docs/news/2166620.html",
-      "media": "Car Watch",
-      "genre": "car",
-      "genre_name": "自動車・モビリティ",
-      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2166/620/002.jpg",
-      "summary": "D-SPORTは、ダイハツ「ムーヴ（LA850S/LA860S）」「ムーヴキャンバス（LA850S/LA860S）」「タント（LA650S/LA660S）」「タフト（LA900S/LA910S）」用の新製品「スポーツエアフィルター」を12月下旬に発売する。ターボエンジン用と自然吸気エンジン用があり価格はいずれも4400円。",
-      "summary_bullets": [
-        "D-SPORTは、ダイハツ「ムーヴ（LA850S/LA860S）」「ムーヴキャンバス（LA850S/LA860S）」「タント（LA650S/LA660S）」「タフト（LA900S/LA910S）」用の新製品「スポーツエアフィルター」を12月下旬に発売する。ターボエンジン用と自然吸気エンジン用があり価格はいずれも4400円。"
-      ],
-      "published_at": "2026-12-21T17:34:46+09:00",
-      "published_date": "2026-12-21",
-      "published_time": "17:34",
-      "is_today": false
-    },
-    {
-      "id": "a60ae07fad43",
-      "title": "キャムショップ、「頭文字D名言アクリル御守り」のイベント限定“ゴールド仕様”を東京オートサロン2027で先行販売",
-      "url": "https://car.watch.impress.co.jp/docs/news/2166603.html",
-      "media": "Car Watch",
-      "genre": "car",
-      "genre_name": "自動車・モビリティ",
-      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2166/603/002.jpg",
-      "summary": "ノリモノ雑貨ブランド「CAMSHOP.JP（キャムショップ）」は12月21日、講談社公認の「頭文字D名言アクリル御守り」のゴールド仕様を、2027年1月15日から幕張メッセ（千葉県）で開催される「東京オートサロン2027」のCAMSHOP.JPブース（ブースNo.602）にて先行販売すると発表した。価格は1650円で、数量限定のためなくなり次第終了。",
-      "summary_bullets": [
-        "ノリモノ雑貨ブランド「CAMSHOP.JP（キャムショップ）」は12月21日、講談社公認の「頭文字D名言アクリル御守り」のゴールド仕様を、2027年1月15日から幕張メッセ（千葉県）で開催される「東京オートサロン2027」のCAMSHOP.JPブース（ブースNo.602）にて先行販売すると発表した。価格は1650円で、数量限定のためなくなり次第終了。"
-      ],
-      "published_at": "2026-12-21T17:30:36+09:00",
-      "published_date": "2026-12-21",
-      "published_time": "17:30",
-      "is_today": false
-    },
-    {
-      "id": "57efde6b8974",
-      "title": "Noetra、AIの音理解を日本語で評価する「MMAX-ja」公開",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2166600.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2166/600/0.jpg",
-      "summary": "Noetraは12月21日、AIが音を理解する能力を日本語で評価するための新たなベンチマーク「MMAX-ja」を公開した。同ベンチマークは、人の話し声や街の環境音、音楽など、さまざまな音に関する日本語の設問を通してAIの理解力を評価するもの。",
-      "summary_bullets": [
-        "Noetraは12月21日、AIが音を理解する能力を日本語で評価するための新たなベンチマーク「MMAX-ja」を公開した。同ベンチマークは、人の話し声や街の環境音、音楽など、さまざまな音に関する日本語の設問を通してAIの理解力を評価するもの。"
-      ],
-      "published_at": "2026-12-21T16:54:24+09:00",
-      "published_date": "2026-12-21",
-      "published_time": "16:54",
-      "is_today": false
-    },
-    {
-      "id": "22cee61b7177",
-      "title": "レクサス新型「TZ」にLIXILの「PremiAL R70」初採用 リサイクルアルミ使用比率70％で製造時CO2排出量を約55％削減する循環型低炭素アルミ",
-      "url": "https://car.watch.impress.co.jp/docs/news/2166592.html",
-      "media": "Car Watch",
-      "genre": "car",
-      "genre_name": "自動車・モビリティ",
-      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2166/592/06.jpg",
-      "summary": "LIXILは12月17日、レクサスの新型BEV（バッテリ電気自動車）3列シートSUVモデル「TZ」に、循環型低炭素アルミ「PremiAL R70」が採用されたことを明らかにした。LIXILがトヨタ自動車へ本素材を提供するのは今回が初めてとしている。",
-      "summary_bullets": [
-        "LIXILは12月17日、レクサスの新型BEV（バッテリ電気自動車）3列シートSUVモデル「TZ」に、循環型低炭素アルミ「PremiAL R70」が採用されたことを明らかにした。LIXILがトヨタ自動車へ本素材を提供するのは今回が初めてとしている。"
-      ],
-      "published_at": "2026-12-21T16:39:31+09:00",
-      "published_date": "2026-12-21",
-      "published_time": "16:39",
-      "is_today": false
-    },
-    {
-      "id": "0b6e1147c589",
-      "title": "LINEヤフー、AIが情報を自動収集・要約する「情報収集」エージェントを提供開始",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2166576.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2166/576/00.jpg",
-      "summary": "LINEヤフーは12月21日、AIエージェント「Agent i」において、ユーザーが興味のある300以上のテーマを対象にAIが情報を収集・整理し、ひとつのコンテンツとしてまとめて届ける「情報収集」エージェントの提供を開始した。",
-      "summary_bullets": [
-        "LINEヤフーは12月21日、AIエージェント「Agent i」において、ユーザーが興味のある300以上のテーマを対象にAIが情報を収集・整理し、ひとつのコンテンツとしてまとめて届ける「情報収集」エージェントの提供を開始した。"
-      ],
-      "published_at": "2026-12-21T16:28:10+09:00",
-      "published_date": "2026-12-21",
-      "published_time": "16:28",
-      "is_today": false
-    },
-    {
-      "id": "4a4f0b95096c",
-      "title": "歌いながら鍵盤を弾けば、自分の声で6声コーラスに！bs-16iの開発者が20年以上の構想を形にした「bs-v」",
-      "url": "https://www.dtmstation.com/archives/82785.html",
-      "media": "DTMステーション",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://www.dtmstation.com/wp-content/uploads/2026/12/e035defa8c68f2e3c86ae7ee9db6af21.png",
-      "summary": "iOSのスタンダード音源ともいえるGM/GS互換のソフトシンセ「bs-16i」の開発者として知られるbismark(@_bismark)さんが、新たなAudio Units（AUv3）プラグイン「bs-v」をリリースしま […]",
-      "summary_bullets": [
-        "iOSのスタンダード音源ともいえるGM/GS互換のソフトシンセ「bs-16i」の開発者として知られるbismark(@_bismark)さんが、新たなAudio Units（AUv3）プラグイン「bs-v」をリリースしま […]"
-      ],
-      "published_at": "2026-12-21T16:19:03+09:00",
-      "published_date": "2026-12-21",
-      "published_time": "16:19",
-      "is_today": false
-    },
-    {
-      "id": "42c2ff24c54a",
-      "title": "トミカ、新年を祝うくじ形式の「福宴トミカ」 おせち料理と干支の未を題材にした全6種をラインアップ",
-      "url": "https://car.watch.impress.co.jp/docs/news/2166583.html",
-      "media": "Car Watch",
-      "genre": "car",
-      "genre_name": "自動車・モビリティ",
-      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2166/583/001.jpg",
-      "summary": "タカラトミーは、ダイキャスト製ミニカー「トミカ」の新商品として、新年を祝うくじ形式の「福宴（ふくえん）トミカ」（全6種/種類は選択不可）を12月26日に発売する。価格は各770円。",
-      "summary_bullets": [
-        "タカラトミーは、ダイキャスト製ミニカー「トミカ」の新商品として、新年を祝うくじ形式の「福宴（ふくえん）トミカ」（全6種/種類は選択不可）を12月26日に発売する。価格は各770円。"
-      ],
-      "published_at": "2026-12-21T16:15:47+09:00",
-      "published_date": "2026-12-21",
-      "published_time": "16:15",
-      "is_today": false
-    },
-    {
-      "id": "ca3562e54b7f",
-      "title": "小さな電動空気入れが首位【週刊ランキング2026年12月14日～12月20日】",
-      "url": "https://kaden.watch.impress.co.jp/docs/accessranking/2166462.html",
-      "media": "家電 Watch",
-      "genre": "appliance",
-      "genre_name": "家電・ライフ",
-      "thumbnail": "https://kaden.watch.impress.co.jp/img/kdw/list/2162/479/list.jpg",
-      "summary": "コンパクトな電動空気入れ 自転車や車のタイヤに",
-      "summary_bullets": [
-        "コンパクトな電動空気入れ 自転車や車のタイヤに"
-      ],
-      "published_at": "2026-12-21T16:04:00+09:00",
-      "published_date": "2026-12-21",
-      "published_time": "16:04",
-      "is_today": false
-    },
-    {
-      "id": "78347d81f898",
-      "title": "つくば市の自動運転バス、路側カメラで自転車の接近検知を実証へ KDDIスマートモビリティら、路車協調を2027年1月25日から開始",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2166551.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2166/551/0.jpg",
-      "summary": "KDDIスマートモビリティは、茨城県つくば市、筑波大学、関東鉄道と共同で、2027年1月25日から2月26日まで、つくば市内で運行中の関東鉄道バス「筑波大学循環」において、「路車協調」の実証を実施する。国土交通省道路局の「路車協調実証実験」として行なわれる。実施主体は、つくば自動運転社会実装推進事業コンソーシアム。",
-      "summary_bullets": [
-        "KDDIスマートモビリティは、茨城県つくば市、筑波大学、関東鉄道と共同で、2027年1月25日から2月26日まで、つくば市内で運行中の関東鉄道バス「筑波大学循環」において、「路車協調」の実証を実施する。国土交通省道路局の「路車協調実証実験」として行なわれる。実施主体は、つくば自動運転社会実装推進事業コンソーシアム。"
-      ],
-      "published_at": "2026-12-21T15:38:51+09:00",
-      "published_date": "2026-12-21",
-      "published_time": "15:38",
-      "is_today": false
-    },
-    {
-      "id": "9827c4e567d1",
-      "title": "Anthropic、次期OpusからLLMプレトレーニングの研究をブロック",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2166557.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2166/557/0300.jpg",
-      "summary": "Anthropicは、大規模言語モデル（LLM）構築の最初の段階である「事前学習（プレトレーニング）」に関する研究を、次期Opusモデルからブロックすると発表した。また、Claude Fable 5.2のリリース以降、一般公開モデルの学習方法にも的を絞った変更を加えており、LLMの研究開発能力が向上するペースを緩やかにしていくとしている。",
-      "summary_bullets": [
-        "Anthropicは、大規模言語モデル（LLM）構築の最初の段階である「事前学習（プレトレーニング）」に関する研究を、次期Opusモデルからブロックすると発表した。また、Claude Fable 5.2のリリース以降、一般公開モデルの学習方法にも的を絞った変更を加えており、LLMの研究開発能力が向上するペースを緩やかにしていくとしている。"
-      ],
-      "published_at": "2026-12-21T15:30:08+09:00",
-      "published_date": "2026-12-21",
-      "published_time": "15:30",
-      "is_today": false
-    },
-    {
-      "id": "ac2b033d850f",
-      "title": "冷蔵庫の自動製氷機に不適切な部材　6社2,230万台が対象",
-      "url": "https://kaden.watch.impress.co.jp/docs/news/2166445.html",
-      "media": "家電 Watch",
-      "genre": "appliance",
-      "genre_name": "家電・ライフ",
-      "thumbnail": "https://kaden.watch.impress.co.jp/img/kdw/list/2166/445/P01.jpg",
-      "summary": "厚生労働省は、家庭用冷蔵庫の自動製氷機に使用される給水ポンプの部品について、食品衛生法の材質規格基準を超えるビスフェノールA類が検出されたとして、複数の事業者が自主回収を届け出たと12月18日に発表した。",
-      "summary_bullets": [
-        "厚生労働省は、家庭用冷蔵庫の自動製氷機に使用される給水ポンプの部品について、食品衛生法の材質規格基準を超えるビスフェノールA類が検出されたとして、複数の事業者が自主回収を届け出たと12月18日に発表した。"
-      ],
-      "published_at": "2026-12-21T14:04:00+09:00",
-      "published_date": "2026-12-21",
-      "published_time": "14:04",
-      "is_today": false
-    },
-    {
-      "id": "6dd607122c65",
-      "title": "XLN Audio「Addictive Drums 2.10」新Coreキットと豊富なプリセット、Master Busを搭載",
-      "url": "https://sleepfreaks-dtm.com/dtm-materials/addictive-drums-2-10/",
-      "media": "Sleepfreaks",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://sleepfreaks-dtm.com/wordpress/wp-content/uploads/2026/12/50f1c4738bbb32a6888116a4b7ac78d4-2.jpg?type=original",
-      "summary": "XLN Audio Addictive Drums 2.10とは 長く使われてきたドラム音源が新しくなると、どこがどう変わったのかが気になるところです。 「Addictive Drums」は、高品位に収録されたアコーステ […]",
-      "summary_bullets": [
-        "XLN Audio Addictive Drums 2.10とは 長く使われてきたドラム音源が新しくなると、どこがどう変わったのかが気になるところです。 「Addictive Drums」は、高品位に収録されたアコーステ […]"
-      ],
-      "published_at": "2026-12-21T13:53:20+09:00",
-      "published_date": "2026-12-21",
-      "published_time": "13:53",
-      "is_today": false
-    },
-    {
-      "id": "9b7d10635de4",
-      "title": "Meta、ローカル環境で動作するエージェントモデル「Muse Glimmer 1.5」を発表",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2166509.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2166/509/0200.jpg",
-      "summary": "Metaは、約300億個のパラメータのマルチモーダル言語モデル「Muse Glimmer 1.5」を、dev.meta.aiおよびHugging Faceにて、フル精度版に加え2種類の量子化版およびDFlash-2ドラフターとともに公開した。Muse Glimmer 1.5はApache 2.0ライセンスの下で公開されている。",
-      "summary_bullets": [
-        "Metaは、約300億個のパラメータのマルチモーダル言語モデル「Muse Glimmer 1.5」を、dev.meta.aiおよびHugging Faceにて、フル精度版に加え2種類の量子化版およびDFlash-2ドラフターとともに公開した。Muse Glimmer 1.5はApache 2.0ライセンスの下で公開されている。"
-      ],
-      "published_at": "2026-12-21T13:52:59+09:00",
-      "published_date": "2026-12-21",
-      "published_time": "13:52",
-      "is_today": false
-    },
-    {
-      "id": "b6dfcd6e4a15",
-      "title": "NTTグループ、AIによる暗号解読に備え「PQC移行支援ソリューション」を提供",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2166505.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2166/505/00.jpg",
-      "summary": "NTT、NTTデータ、NTTドコモビジネスは12月21日、AI時代においても、企業や組織が安心して使い続けられる安全性と柔軟性を兼ね備えた暗号システムへの移行を支援するPQC移行支援ソリューションを提供すると発表した。",
-      "summary_bullets": [
-        "NTT、NTTデータ、NTTドコモビジネスは12月21日、AI時代においても、企業や組織が安心して使い続けられる安全性と柔軟性を兼ね備えた暗号システムへの移行を支援するPQC移行支援ソリューションを提供すると発表した。"
-      ],
-      "published_at": "2026-12-21T13:46:59+09:00",
-      "published_date": "2026-12-21",
-      "published_time": "13:46",
-      "is_today": false
-    },
-    {
-      "id": "5cd558fcedf6",
-      "title": "富士ソフトとイクシスが協業、4脚ロボを点検から設備操作へ自律化",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2166478.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2166/478/0.jpg",
-      "summary": "富士ソフトとイクシスは12月21日、組込・制御技術とAIを融合したフィジカルAIの社会実装に向け、4脚ロボットを活用したロボットソリューションの開発で協業を開始すると発表した。",
-      "summary_bullets": [
-        "富士ソフトとイクシスは12月21日、組込・制御技術とAIを融合したフィジカルAIの社会実装に向け、4脚ロボットを活用したロボットソリューションの開発で協業を開始すると発表した。"
-      ],
-      "published_at": "2026-12-21T13:05:04+09:00",
-      "published_date": "2026-12-21",
-      "published_time": "13:05",
       "is_today": false
     }
   ]
