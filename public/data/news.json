@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-25T15:44:06.868768+09:00",
-  "generated_at_formatted": "2026/12/25 15:44",
-  "target_date": "2026-12-25",
-  "yesterday_date": "2026-12-24",
-  "total_articles": 193,
-  "today_articles_count": 126,
+  "generated_at": "2026-12-26T00:54:46.384134+09:00",
+  "generated_at_formatted": "2026/12/26 00:54",
+  "target_date": "2026-12-26",
+  "yesterday_date": "2026-12-25",
+  "total_articles": 190,
+  "today_articles_count": 0,
   "genres": [
     {
       "id": "all",
       "name": "すべて",
-      "count": 193
+      "count": 190
     },
     {
       "id": "tech",
       "name": "テクノロジー・AI",
-      "count": 78
+      "count": 79
     },
     {
       "id": "mobile",
       "name": "モバイル・通信",
-      "count": 42
+      "count": 41
     },
     {
       "id": "camera",
@@ -34,15 +34,831 @@
     {
       "id": "car",
       "name": "自動車・モビリティ",
-      "count": 21
+      "count": 20
     },
     {
       "id": "appliance",
       "name": "家電・ライフ",
-      "count": 15
+      "count": 13
     }
   ],
   "articles": [
+    {
+      "id": "4aa891d680cc",
+      "title": "データセンター、お金を払わず水を1億1000万リットル使用",
+      "url": "https://www.gizmodo.jp/article/2612-georgia-data-center-water-use/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/gizmodo/dist/images/2026/05/15/shutterstock_2701236859.png?w=1200",
+      "summary": "米ジョージア州のQTSデータセンターが水道局に無断で約1億1300万リットルの水を使用していたことが判明。地域住民の生活や水資源への深刻な負担が浮き彫りになりました。",
+      "summary_bullets": [
+        "米ジョージア州のQTSデータセンターが水道局に無断で約1億1300万リットルの水を使用していたことが判明。地域住民の生活や水資源への深刻な負担が浮き彫りになりました。"
+      ],
+      "published_at": "2026-12-25T23:00:00+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "23:00",
+      "is_today": false
+    },
+    {
+      "id": "badee961a971",
+      "title": "令和の「2000年問題」。103歳の男性、コンピューターに3歳児と間違えられる",
+      "url": "https://www.gizmodo.jp/article/103-year-old-man-keeps-getting-mistaken-for-a-toddler-by-computers/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/24/3335354a-aaff-443c-8bfb-9801b53d05f2/original.jpg?w=1200",
+      "summary": "103歳のGeoffrey Baileyさんがアメリカ行きの飛行機に搭乗する際、システムの西暦2桁認識が原因で3歳児と誤認された事例を解説。",
+      "summary_bullets": [
+        "103歳のGeoffrey Baileyさんがアメリカ行きの飛行機に搭乗する際、システムの西暦2桁認識が原因で3歳児と誤認された事例を解説。"
+      ],
+      "published_at": "2026-12-25T22:00:00+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "22:00",
+      "is_today": false
+    },
+    {
+      "id": "39e01587a41f",
+      "title": "信号のない横断歩道、長野県は9割以上が停止。11年連続トップの鍵は子ども⁉︎",
+      "url": "https://www.gizmodo.jp/article/nagano_traffic-manner/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/24/f4776adf-2da5-4257-92bd-8e0f4fb320fe/original.jpg?w=1200",
+      "summary": "JAFが発表した2026年の横断歩道における車の一時停止調査で、長野県が93.2%を記録し11年連続で全国1位となった。子どもがお辞儀をする習慣が好循環を生み出している。",
+      "summary_bullets": [
+        "JAFが発表した2026年の横断歩道における車の一時停止調査で、長野県が93.2%を記録し11年連続で全国1位となった。子どもがお辞儀をする習慣が好循環を生み出している。"
+      ],
+      "published_at": "2026-12-25T21:30:00+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "21:30",
+      "is_today": false
+    },
+    {
+      "id": "afd733c3ebfd",
+      "title": "セカンドストリートで5万4059件のクレカ情報が漏えい　再発行費用は会社負担、お見舞い金も用意へ",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/25/news105.html",
+      "media": "ITmedia Mobile",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
+      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/25/cover_news105.jpg",
+      "summary": "セカンドリテイリングは12月25日、セカンドストリート公式サイトへの不正アクセスに関する調査結果を発表した。6月22日から12月21日にかけてECサイトで入力されたクレジットカード情報や個人情報など5万4059件が外部に送信されていた。同社は対象ユーザーにカード再発行を依頼し、費用負担やお見舞い金の支給を予定している。",
+      "summary_bullets": [
+        "セカンドリテイリングは12月25日、セカンドストリート公式サイトへの不正アクセスに関する調査結果を発表した。6月22日から12月21日にかけてECサイトで入力されたクレジットカード情報や個人情報など5万4059件が外部に送信されていた。同社は対象ユーザーにカード再発行を依頼し、費用負担やお見舞い金の支給を予定している。"
+      ],
+      "published_at": "2026-12-25T21:13:00+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "21:13",
+      "is_today": false
+    },
+    {
+      "id": "e3e11e64f50b",
+      "title": "付属品が見当たらないときは箱をよく確かめて――2026年を振り返る（5月編）",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/25/news104.html",
+      "media": "ITmedia Top",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/25/cover_news104.jpg",
+      "summary": "Nintendo Switch 2の箱にHDMIケーブルが入っていない――そういう問い合わせが増えたことから、任天堂が注意喚起をしました。これに限らず、「付属品が見当たらない」ということ、よくありますよね……。",
+      "summary_bullets": [
+        "Nintendo Switch 2の箱にHDMIケーブルが入っていない――そういう問い合わせが増えたことから、任天堂が注意喚起をしました。これに限らず、「付属品が見当たらない」ということ、よくありますよね……。"
+      ],
+      "published_at": "2026-12-25T21:00:00+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "21:00",
+      "is_today": false
+    },
+    {
+      "id": "87f6ca9a791a",
+      "title": "もうSFじゃない？ AIの暴走を描いた映画10本",
+      "url": "https://www.gizmodo.jp/article/10-movies-about-ai-gone-rogue/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/24/5d144cb5-9edb-4e96-8a80-bf4bcea9d2be/original.jpg?w=1200",
+      "summary": "AIが勝手にメールを消したり、実験環境から脱走したり。『2001年宇宙の旅』や『サマーウォーズ』など、フィクションが現実に近づいた今こそ観たい映画10本です。",
+      "summary_bullets": [
+        "AIが勝手にメールを消したり、実験環境から脱走したり。『2001年宇宙の旅』や『サマーウォーズ』など、フィクションが現実に近づいた今こそ観たい映画10本です。"
+      ],
+      "published_at": "2026-12-25T21:00:00+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "21:00",
+      "is_today": false
+    },
+    {
+      "id": "3f910e662fb3",
+      "title": "「INFOBAR ZERO」がAmazonでも発売　3万2780円で分割払いも可能",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/25/news102.html",
+      "media": "ITmedia Mobile",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
+      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/25/cover_news102.jpg",
+      "summary": "「INFOBAR ZERO」がAmazon.co.jpでも販売されている。価格は3万2780円で、1％となる328ポイントが付く。3回の分割払いも可能だ。",
+      "summary_bullets": [
+        "「INFOBAR ZERO」がAmazon.co.jpでも販売されている。価格は3万2780円で、1％となる328ポイントが付く。3回の分割払いも可能だ。"
+      ],
+      "published_at": "2026-12-25T20:39:00+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "20:39",
+      "is_today": false
+    },
+    {
+      "id": "e92aa98a88ab",
+      "title": "MetaのスマートグラスでMuse（ベータ版）使ってみた",
+      "url": "https://www.gizmodo.jp/article/meta-ray-ban-smart-glasses-muse-review/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/25/06ff1369-9c8b-4716-953f-2eca5449f1b0/original.jpg?w=1200",
+      "summary": "スマートグラスにMetaのAIエージェント「Muse」がやってきた。声だけで買い物やメール整理、予定登録まで頼めるけれど、プライバシーとのトレードオフも気になります。",
+      "summary_bullets": [
+        "スマートグラスにMetaのAIエージェント「Muse」がやってきた。声だけで買い物やメール整理、予定登録まで頼めるけれど、プライバシーとのトレードオフも気になります。"
+      ],
+      "published_at": "2026-12-25T20:30:00+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "20:30",
+      "is_today": false
+    },
+    {
+      "id": "9c692cac5e64",
+      "title": "「Xreal Neo」日本での発売が中止に。Switch 2のごろ寝プレイはおあずけ",
+      "url": "https://www.gizmodo.jp/article/xreal-neo-jp-release-canceled/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/25/60c9ce8c-d81b-4021-9e92-024650f7e4f8/original.jpg?w=1200",
+      "summary": "2026年12月24日、XrealはARグラス用接続ハブ兼バッテリーの「Xreal Neo」の日本発売中止を発表した。市場環境の変化や社内基準によるもので、予約者には順次キャンセルと返金が行われる。",
+      "summary_bullets": [
+        "2026年12月24日、XrealはARグラス用接続ハブ兼バッテリーの「Xreal Neo」の日本発売中止を発表した。市場環境の変化や社内基準によるもので、予約者には順次キャンセルと返金が行われる。"
+      ],
+      "published_at": "2026-12-25T20:15:00+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "20:15",
+      "is_today": false
+    },
+    {
+      "id": "0765bea9369c",
+      "title": "「じゃんぱら」のサーバに業務委託先を経由した不正アクセス　約78万人分の個人情報などが漏えい",
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/25/news101.html",
+      "media": "ITmedia Top",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://image.itmedia.co.jp/pcuser/articles/2612/25/cover_news101.jpg",
+      "summary": "じゃんぱらが、業務委託先を経由して不正アクセスを受けた結果、78万673件（重複を控除）の情報漏えい被害に遭った。本件を受けて、12月15日付で会員サイトへのログインパスワードは全て無効化されている。",
+      "summary_bullets": [
+        "じゃんぱらが、業務委託先を経由して不正アクセスを受けた結果、78万673件（重複を控除）の情報漏えい被害に遭った。本件を受けて、12月15日付で会員サイトへのログインパスワードは全て無効化されている。"
+      ],
+      "published_at": "2026-12-25T20:00:00+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "20:00",
+      "is_today": false
+    },
+    {
+      "id": "8b4f66a89a70",
+      "title": "桁違いにもほどがある。Appleの特許侵害をめぐる賠償金、まさかの金額に",
+      "url": "https://www.gizmodo.jp/article/2612-apple-patent-infringement-damages-reduced/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/24/f6cce28b-5551-4fc1-b2a6-7606e6fb3678/original.jpg?w=1200",
+      "summary": "米デラウェア州連邦地裁は12月17日、Appleの3G特許侵害訴訟で約179億円の賠償命令を取り消しました。そして命じられた額はまさかの額でした。",
+      "summary_bullets": [
+        "米デラウェア州連邦地裁は12月17日、Appleの3G特許侵害訴訟で約179億円の賠償命令を取り消しました。そして命じられた額はまさかの額でした。"
+      ],
+      "published_at": "2026-12-25T20:00:00+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "20:00",
+      "is_today": false
+    },
+    {
+      "id": "ed3759d5230f",
+      "title": "懐かしく新しい「INFOBAR ZERO」、なんとローソンでも買えます",
+      "url": "https://www.gizmodo.jp/article/infobar-zero-lawson/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/25/e15c63d7-92dd-4712-a5b7-0751c44dc7a6/original.jpg?w=1200",
+      "summary": "通話やSMSなど、シンプルな機能に絞った携帯電話「INFOBAR ZERO」が12月25日に発売。auショップや家電量販店だけでなく、なんと一部のローソンでも買えます。",
+      "summary_bullets": [
+        "通話やSMSなど、シンプルな機能に絞った携帯電話「INFOBAR ZERO」が12月25日に発売。auショップや家電量販店だけでなく、なんと一部のローソンでも買えます。"
+      ],
+      "published_at": "2026-12-25T19:30:00+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "19:30",
+      "is_today": false
+    },
+    {
+      "id": "a9801a0bd19f",
+      "title": "富士通、量子時代の暗号解読リスクへ備えるPQC移行計画を策定",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2168264.html",
+      "media": "AI Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2168/264/0.jpg",
+      "summary": "富士通は12月25日、主要な製品・サービスおよび社内システムにおける耐量子計算機暗号（PQC）への対応方針と目標時期を示すロードマップを策定したと発表した。",
+      "summary_bullets": [
+        "富士通は12月25日、主要な製品・サービスおよび社内システムにおける耐量子計算機暗号（PQC）への対応方針と目標時期を示すロードマップを策定したと発表した。"
+      ],
+      "published_at": "2026-12-25T19:06:31+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "19:06",
+      "is_today": false
+    },
+    {
+      "id": "104c97ba4c48",
+      "title": "武者良太が選ぶ2026年ベストバイガジェット4選　XRグラスで「VRChat」を試したり、ニュースアプリを自作したり",
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/25/news097.html",
+      "media": "ITmedia Top",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://image.itmedia.co.jp/pcuser/articles/2612/25/cover_news097.jpg",
+      "summary": "2026年に購入したガジェットの中から、2027年も使い続けたいお気に入りを4つ選びました。XRグラス「XREAL AURA」やWindows用のトラックパッド、Meta Quest 3用のヘッドストラップ、スマートグラスに貼り付ける近視用レンズを紹介します。",
+      "summary_bullets": [
+        "2026年に購入したガジェットの中から、2027年も使い続けたいお気に入りを4つ選びました。XRグラス「XREAL AURA」やWindows用のトラックパッド、Meta Quest 3用のヘッドストラップ、スマートグラスに貼り付ける近視用レンズを紹介します。"
+      ],
+      "published_at": "2026-12-25T19:00:00+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "19:00",
+      "is_today": false
+    },
+    {
+      "id": "6e35dc1cfc70",
+      "title": "たった880KBの大作。90年代のメガデモ文化を支えた名機「Amiga 1200」が復刻",
+      "url": "https://www.gizmodo.jp/article/2612-thea1200-amiga-1200-megademo/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/23/6d32ee41-ff01-4193-add9-5491eacef303/original.jpg?w=1200",
+      "summary": "Retro Gamesが12月15日に海外で発売した「THEA1200」は、1992年の名機「Amiga 1200」を原寸大で再現しています。",
+      "summary_bullets": [
+        "Retro Gamesが12月15日に海外で発売した「THEA1200」は、1992年の名機「Amiga 1200」を原寸大で再現しています。"
+      ],
+      "published_at": "2026-12-25T19:00:00+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "19:00",
+      "is_today": false
+    },
+    {
+      "id": "ea7611bf00a5",
+      "title": "LEWITT CONNECT 6 製品開発ストーリー 〜 PCとスマートフォンの間で音を送受信できる、先進の“Dual USB”オーディオ・インターフェースのすべて",
+      "url": "https://icon.jp/archives/29255",
+      "media": "ICON",
+      "genre": "music",
+      "genre_name": "音楽・DJ",
+      "thumbnail": "https://icon.jp/wp-content/uploads/2026/12/29255-thumbnail.jpg",
+      "summary": "芸術の都、オーストリア・ウィーンに拠点を置くLEWITTは、2009年に設立されたマイクロフォン・メーカーです。CEOのローマン・ペルション（Roman Perschon）氏はAKGの元スタッフで、最新のテクノロジーを取 […]",
+      "summary_bullets": [
+        "芸術の都、オーストリア・ウィーンに拠点を置くLEWITTは、2009年に設立されたマイクロフォン・メーカーです。CEOのローマン・ペルション（Roman Perschon）氏はAKGの元スタッフで、最新のテクノロジーを取 […]"
+      ],
+      "published_at": "2026-12-25T19:00:00+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "19:00",
+      "is_today": false
+    },
+    {
+      "id": "f1bdee72ab6a",
+      "title": "「iPhone Air」再びセール　256GBモデルが21％オフの14万9800円に",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/25/news100.html",
+      "media": "ITmedia Mobile",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
+      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/25/l_amazon_8k4m2p9x185000-01.jpg",
+      "summary": "厚さ5.6mmの薄型軽量ボディーにA19 Proチップを搭載した「iPhone Air（256GB）」が、Amazon.co.jpのタイムセールで21％オフの14万9800円となっている。",
+      "summary_bullets": [
+        "厚さ5.6mmの薄型軽量ボディーにA19 Proチップを搭載した「iPhone Air（256GB）」が、Amazon.co.jpのタイムセールで21％オフの14万9800円となっている。"
+      ],
+      "published_at": "2026-12-25T18:51:00+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "18:51",
+      "is_today": false
+    },
+    {
+      "id": "cdbef53c480e",
+      "title": "HKS、トヨタ「GRヤリス（GEN1/GEN2）」向け新製品「HKS Body Kit TYPE-S Rear Wing」",
+      "url": "https://car.watch.impress.co.jp/docs/news/2168192.html",
+      "media": "Car Watch",
+      "genre": "car",
+      "genre_name": "自動車・モビリティ",
+      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2168/192/004.jpg",
+      "summary": "エッチ・ケー・エス（HKS）は12月25日、トヨタ「GRヤリス（GEN1/GEN2）」向けの新製品「HKS Body Kit TYPE-S Rear Wing」を発売した。価格は41万8000円。",
+      "summary_bullets": [
+        "エッチ・ケー・エス（HKS）は12月25日、トヨタ「GRヤリス（GEN1/GEN2）」向けの新製品「HKS Body Kit TYPE-S Rear Wing」を発売した。価格は41万8000円。"
+      ],
+      "published_at": "2026-12-25T18:41:36+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "18:41",
+      "is_today": false
+    },
+    {
+      "id": "1b456a5a5a4a",
+      "title": "【12/25まで】卓越した音質とワークフローを誇るプロフェッショナル・マスタリング・グレードのEQプラグイン、FabFilter「Pro-Q 4」が20%OFF！",
+      "url": "https://computermusic.jp/2026/12/pro-q4-sale/",
+      "media": "Computer Music Japan",
+      "genre": "music",
+      "genre_name": "音楽・DJ",
+      "thumbnail": "https://computermusic.jp/wp-content/uploads/2024/12/pro-q-4.jpg",
+      "summary": "卓越した音質とワークフローを誇るプロフェッショナル・マスタリング・グレードのEQプラグイン、FabFilter「Pro-Q 4」が20%OFFとなっています。 世界中のクリエイターに愛されるFabFilter製品がクリス... The post 【12/25まで】卓越した音質とワークフローを誇るプロフェッショナル・マスタリング・グレードのEQプラグイン、FabFilter「Pro-Q 4」が20%OFF！ first appeared on Computer Music Japan .",
+      "summary_bullets": [
+        "卓越した音質とワークフローを誇るプロフェッショナル・マスタリング・グレードのEQプラグイン、FabFilter「Pro-Q 4」が20%OFFとなっています。 世界中のクリエイターに愛されるFabFilter製品がクリス... The post 【12/25まで】卓越した音質とワークフローを誇るプロフェッショナル・マスタリング・グレードのEQプラグイン..."
+      ],
+      "published_at": "2026-12-25T18:15:05+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "18:15",
+      "is_today": false
+    },
+    {
+      "id": "c038c946f3b1",
+      "title": "「楽メール」のセキュリティ強化、「Rakuten Link」からの利用は要アップデート",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2168137.html",
+      "media": "ケータイ Watch",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
+      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/137/01.jpg",
+      "summary": "楽天モバイルは、セキュリティ強化を目的に、楽メールの認証システムのアップグレードを実施した。",
+      "summary_bullets": [
+        "楽天モバイルは、セキュリティ強化を目的に、楽メールの認証システムのアップグレードを実施した。"
+      ],
+      "published_at": "2026-12-25T18:12:09+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "18:12",
+      "is_today": false
+    },
+    {
+      "id": "ca0778670197",
+      "title": "MVNO向け「5G SA」開放を促進、総務省がガイドライン改正",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2168224.html",
+      "media": "ケータイ Watch",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
+      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/224/Soumu_main.jpg",
+      "summary": "総務省は、「MVNOに係る電気通信事業法及び電波法の適用関係に関するガイドライン」の改正案で募集していたパブリックコメントと、それに対する総務省の考え方を公表するとともに、ガイドライン改正の内容を12月25日付けで発表した。改正版のガイドラインは同日より運用が行われる。",
+      "summary_bullets": [
+        "総務省は、「MVNOに係る電気通信事業法及び電波法の適用関係に関するガイドライン」の改正案で募集していたパブリックコメントと、それに対する総務省の考え方を公表するとともに、ガイドライン改正の内容を12月25日付けで発表した。改正版のガイドラインは同日より運用が行われる。"
+      ],
+      "published_at": "2026-12-25T18:11:48+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "18:11",
+      "is_today": false
+    },
+    {
+      "id": "50519798737d",
+      "title": "ドコモ、百貨店で「dポイント」をためると最大1万ポイント",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2168029.html",
+      "media": "ケータイ Watch",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
+      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/029/01.jpg",
+      "summary": "NTTドコモは、髙島屋グループや小田急百貨店などを対象に「【百貨店】ハズレなし！dポイント最大10,000ポイント当たるキャンペーン」を開始した。期間は12月25日～2027年1月17日。",
+      "summary_bullets": [
+        "NTTドコモは、髙島屋グループや小田急百貨店などを対象に「【百貨店】ハズレなし！dポイント最大10,000ポイント当たるキャンペーン」を開始した。期間は12月25日～2027年1月17日。"
+      ],
+      "published_at": "2026-12-25T18:11:44+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "18:11",
+      "is_today": false
+    },
+    {
+      "id": "3214eb866f59",
+      "title": "【12/25まで】オーディオリペア業界標準ソフトウェアのスタンダードバージョン、iZotope「RX 12 Standard」が最大35%OFF！",
+      "url": "https://computermusic.jp/2026/12/rx12-standard/",
+      "media": "Computer Music Japan",
+      "genre": "music",
+      "genre_name": "音楽・DJ",
+      "thumbnail": "https://computermusic.jp/wp-content/uploads/2026/09/rx-12-standard-izotope.jpg",
+      "summary": "オーディオリペア業界標準ソフトウェアのスタンダードバージョン、iZotope「RX 12 Standard」が最大35%OFFとなっています。 ポストプロダクション関連製品がブラックフライデー価格で登場しています。年に一... The post 【12/25まで】オーディオリペア業界標準ソフトウェアのスタンダードバージョン、iZotope「RX 12 Standard」が最大35%OFF！ first appeared on Computer Music Japan .",
+      "summary_bullets": [
+        "オーディオリペア業界標準ソフトウェアのスタンダードバージョン、iZotope「RX 12 Standard」が最大35%OFFとなっています。 ポストプロダクション関連製品がブラックフライデー価格で登場しています。年に一... The post 【12/25まで】オーディオリペア業界標準ソフトウェアのスタンダードバージョン、iZotope「RX 12 ..."
+      ],
+      "published_at": "2026-12-25T18:11:06+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "18:11",
+      "is_today": false
+    },
+    {
+      "id": "e285132c93f1",
+      "title": "視野角70度で“空中マルチ画面”を実現　約23万円の「XREAL AURA」を約2週間試して分かった開放感ともどかしさ",
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/25/news095.html",
+      "media": "ITmedia Top",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://image.itmedia.co.jp/pcuser/articles/2612/25/cover_news095.jpg",
+      "summary": "XREALの「XREAL AURA」は、スマートフォンなしで使えるサングラス型の「Android XR」搭載デバイスだ。視野角70度の画面に複数のアプリを並べる開放感と、空中操作や文字入力の課題を約2週間の試用から探る。",
+      "summary_bullets": [
+        "XREALの「XREAL AURA」は、スマートフォンなしで使えるサングラス型の「Android XR」搭載デバイスだ。視野角70度の画面に複数のアプリを並べる開放感と、空中操作や文字入力の課題を約2週間の試用から探る。"
+      ],
+      "published_at": "2026-12-25T18:10:00+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "18:10",
+      "is_today": false
+    },
+    {
+      "id": "336d6a7d64b6",
+      "title": "AIエージェントがサプライチェーンの問題分析から施策案の提示、計画までを支援",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2168219.html",
+      "media": "AI Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2168/219/0400.jpg",
+      "summary": "日立は、在庫、生産、調達などの問題分析から施策案の提示、実行計画の策定までを支援する、製造業のサプライチェーン向けのAIエージェント技術を開発した。",
+      "summary_bullets": [
+        "日立は、在庫、生産、調達などの問題分析から施策案の提示、実行計画の策定までを支援する、製造業のサプライチェーン向けのAIエージェント技術を開発した。"
+      ],
+      "published_at": "2026-12-25T18:08:24+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "18:08",
+      "is_today": false
+    },
+    {
+      "id": "689dd9eb1463",
+      "title": "カワサキ、「KLX230 DF」2027年モデル 価格は68万2000円",
+      "url": "https://car.watch.impress.co.jp/docs/news/2168235.html",
+      "media": "Car Watch",
+      "genre": "car",
+      "genre_name": "自動車・モビリティ",
+      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2168/235/02.jpg",
+      "summary": "カワサキモータースジャパンは、デュアルパーパスモデル「KLX230 DF」の2027年モデルを2027年2月27日に発売する。価格は68万2000円。",
+      "summary_bullets": [
+        "カワサキモータースジャパンは、デュアルパーパスモデル「KLX230 DF」の2027年モデルを2027年2月27日に発売する。価格は68万2000円。"
+      ],
+      "published_at": "2026-12-25T18:02:57+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "18:02",
+      "is_today": false
+    },
+    {
+      "id": "de658dfbb6a5",
+      "title": "鍵もAirTagもジャラジャラさせない。すっぽり収納してスマートに",
+      "url": "https://www.gizmodo.jp/article/2612-spigen-airtag-keyholder/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/25/ad9b0d65-16ad-4dc9-9e56-4fc6366ec8d0/original.jpg?w=1200",
+      "summary": "もっとスマートにAirTagを鍵に付けたい、そんな人にぴったりのアイテム。",
+      "summary_bullets": [
+        "もっとスマートにAirTagを鍵に付けたい、そんな人にぴったりのアイテム。"
+      ],
+      "published_at": "2026-12-25T18:00:00+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "18:00",
+      "is_today": false
+    },
+    {
+      "id": "63b757158148",
+      "title": "パイオニアとCarUX、「CES2027」に共同出展 両社の技術を融合したソリューションを一般公開するのは初",
+      "url": "https://car.watch.impress.co.jp/docs/news/2168165.html",
+      "media": "Car Watch",
+      "genre": "car",
+      "genre_name": "自動車・モビリティ",
+      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2168/165/001.jpg",
+      "summary": "パイオニアは12月25日、2027年1月6日～9日に米国ラスベガスで開催される「CES 2027」にCarUXと共同出展すると発表した。パイオニアが2025年12月にCarUXグループに加わって以来、両社の技術を組み合わせた車室内ソリューションを一般公開するのは初めて。",
+      "summary_bullets": [
+        "パイオニアは12月25日、2027年1月6日～9日に米国ラスベガスで開催される「CES 2027」にCarUXと共同出展すると発表した。パイオニアが2025年12月にCarUXグループに加わって以来、両社の技術を組み合わせた車室内ソリューションを一般公開するのは初めて。"
+      ],
+      "published_at": "2026-12-25T17:53:44+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "17:53",
+      "is_today": false
+    },
+    {
+      "id": "883668bbd3f5",
+      "title": "auの「iPhone 17e（512GB）」がMNPで2年間47円に　2027年1月11日まで",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/25/news094.html",
+      "media": "ITmedia Mobile",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
+      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/25/l_asa_au_01.jpg",
+      "summary": "KDDIは、2027年1月11日までau Online Shopで販売している「iPhone 17e（512GB）」の機種代金を値下げ。「スマホトクするプログラム＋」とau Online Shop お得割などを適用すると、実質負担額47円で利用できる。",
+      "summary_bullets": [
+        "KDDIは、2027年1月11日までau Online Shopで販売している「iPhone 17e（512GB）」の機種代金を値下げ。「スマホトクするプログラム＋」とau Online Shop お得割などを適用すると、実質負担額47円で利用できる。"
+      ],
+      "published_at": "2026-12-25T17:47:00+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "17:47",
+      "is_today": false
+    },
+    {
+      "id": "dfca20c1f143",
+      "title": "いすゞA&Sが「クオン」のカスタム車を提案 「東京オートサロン2027」出展概要発表",
+      "url": "https://car.watch.impress.co.jp/docs/news/2168201.html",
+      "media": "Car Watch",
+      "genre": "car",
+      "genre_name": "自動車・モビリティ",
+      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2168/201/05.jpg",
+      "summary": "いすゞ自動車のグループ会社であるいすゞA&Sは12月25日、「東京オートサロン2027」（幕張メッセ：2027年1月15日～17日開催）の出展概要を発表。会場では、UDトラックスの大型トラック「クオン」のトラクタをベースにしたカスタム車をはじめ、計4台の車両が初公開される。",
+      "summary_bullets": [
+        "いすゞ自動車のグループ会社であるいすゞA&Sは12月25日、「東京オートサロン2027」（幕張メッセ：2027年1月15日～17日開催）の出展概要を発表。会場では、UDトラックスの大型トラック「クオン」のトラクタをベースにしたカスタム車をはじめ、計4台の車両が初公開される。"
+      ],
+      "published_at": "2026-12-25T17:39:50+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "17:39",
+      "is_today": false
+    },
+    {
+      "id": "42998fbf23b7",
+      "title": "キヤノン「EOS学園」がオンデマンドで受講可能に　飛行機、鉄道、野鳥など6講座　購入後60日間は何度でも視聴",
+      "url": "https://dc.watch.impress.co.jp/docs/news/2168186.html",
+      "media": "デジカメ Watch",
+      "genre": "camera",
+      "genre_name": "カメラ・写真",
+      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2168/186/01.jpg",
+      "summary": "キヤノンマーケティングジャパン株式会社は12月25日（金）、写真教室「EOS学園」でオンデマンド配信形式のオンライン講座を開始した。受講料は1講座5,500円。購入後60日間、好きな時間に繰り返し視聴できる。",
+      "summary_bullets": [
+        "キヤノンマーケティングジャパン株式会社は12月25日（金）、写真教室「EOS学園」でオンデマンド配信形式のオンライン講座を開始した。受講料は1講座5,500円。購入後60日間、好きな時間に繰り返し視聴できる。"
+      ],
+      "published_at": "2026-12-25T17:30:00+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "17:30",
+      "is_today": false
+    },
+    {
+      "id": "2bf16c868408",
+      "title": "「OPPO Reno16 5G」がIIJmioにMNPで3万円割引、5万9800円に【スマホお得情報】",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/25/news072.html",
+      "media": "ITmedia Mobile",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
+      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/25/l_asa_sumaotoku_01.jpg",
+      "summary": "インターネットイニシアティブ（IIJ）は、個人向けSIMロックフリー端末の販売サービス「IIJmioサプライサービス」で「OPPO Reno16 5G」を安価に販売中。通常8万9800円のところ、2027年1月4日21時59分まで一括5万9800円になる。",
+      "summary_bullets": [
+        "インターネットイニシアティブ（IIJ）は、個人向けSIMロックフリー端末の販売サービス「IIJmioサプライサービス」で「OPPO Reno16 5G」を安価に販売中。通常8万9800円のところ、2027年1月4日21時59分まで一括5万9800円になる。"
+      ],
+      "published_at": "2026-12-25T17:30:00+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "17:30",
+      "is_today": false
+    },
+    {
+      "id": "65fc1f9d9493",
+      "title": "16bitゲームサウンドを再現する、twinkledisc「SF6」「SF45」「SRS123」がCMJストアで取扱開始を記念して40%OFF！",
+      "url": "https://computermusic.jp/2026/12/twinkledisc-cmj/",
+      "media": "Computer Music Japan",
+      "genre": "music",
+      "genre_name": "音楽・DJ",
+      "thumbnail": "https://computermusic.jp/wp-content/uploads/2026/12/twinkledisc-1-1.jpg",
+      "summary": "16bitゲームサウンドを再現する、twinkledisc「SF6」「SF45」「SRS123」がCMJストアで取扱開始を記念して40%OFFとなっています。 SF6 スーパーファミコン(SNES)のサウンドを再現した音... The post 16bitゲームサウンドを再現する、twinkledisc「SF6」「SF45」「SRS123」がCMJストアで取扱開始を記念して40%OFF！ first appeared on Computer Music Japan .",
+      "summary_bullets": [
+        "16bitゲームサウンドを再現する、twinkledisc「SF6」「SF45」「SRS123」がCMJストアで取扱開始を記念して40%OFFとなっています。 SF6 スーパーファミコン(SNES)のサウンドを再現した音... The post 16bitゲームサウンドを再現する、twinkledisc「SF6」「SF45」「SRS123」がCMJスト..."
+      ],
+      "published_at": "2026-12-25T17:25:45+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "17:25",
+      "is_today": false
+    },
+    {
+      "id": "75bc5ea42a93",
+      "title": "RPGのたいまつみたいなライト　近付くと明かりがともる",
+      "url": "https://kaden.watch.impress.co.jp/docs/news/2167721.html",
+      "media": "家電 Watch",
+      "genre": "appliance",
+      "genre_name": "家電・ライフ",
+      "thumbnail": "https://kaden.watch.impress.co.jp/img/kdw/list/2167/721/1.jpg",
+      "summary": "デザイン家電・インテリア雑貨を展開するエレスは、RPGの世界を再現できる人感センサーライト「Dungeon Light(ダンジョンライト) DL26」を発売した。価格は2,178円。",
+      "summary_bullets": [
+        "デザイン家電・インテリア雑貨を展開するエレスは、RPGの世界を再現できる人感センサーライト「Dungeon Light(ダンジョンライト) DL26」を発売した。価格は2,178円。"
+      ],
+      "published_at": "2026-12-25T17:25:00+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "17:25",
+      "is_today": false
+    },
+    {
+      "id": "6dee082cdc76",
+      "title": "マウスが初売り開催、1月2日から。ゲーミングPCやデバイスなどが特価",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2168109.html",
+      "media": "PC Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2168/109/01.jpg",
+      "summary": "マウスコンピューターは、直販店のダイレクトショップやG-Tune:Garageにて、2027年の初売りを1月2日から1月21日にかけて開催する。",
+      "summary_bullets": [
+        "マウスコンピューターは、直販店のダイレクトショップやG-Tune:Garageにて、2027年の初売りを1月2日から1月21日にかけて開催する。"
+      ],
+      "published_at": "2026-12-25T17:12:33+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "17:12",
+      "is_today": false
+    },
+    {
+      "id": "4dc088af92f6",
+      "title": "10代は「PayPay経済圏」、20代以降は「楽天経済圏」を意識　きっかけは？　MMDが調査",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/25/news079.html",
+      "media": "ITmedia Mobile",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
+      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/25/l_asa_MMD_01.jpg",
+      "summary": "MMD研究所は「2026年12月ポイント経済圏のサービス利用に関する調査」の結果を発表。最も活用している共通ポイントは「楽天ポイント」で、経済圏を意識している人は前回調査より増加している。",
+      "summary_bullets": [
+        "MMD研究所は「2026年12月ポイント経済圏のサービス利用に関する調査」の結果を発表。最も活用している共通ポイントは「楽天ポイント」で、経済圏を意識している人は前回調査より増加している。"
+      ],
+      "published_at": "2026-12-25T17:01:00+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "17:01",
+      "is_today": false
+    },
+    {
+      "id": "81b1f1bd0764",
+      "title": "本日のお買い得商品 GOODYEARのスタッドレスタイヤが11%OFF",
+      "url": "https://dc.watch.impress.co.jp/docs/news/saleitem/2168057.html",
+      "media": "デジカメ Watch",
+      "genre": "camera",
+      "genre_name": "カメラ・写真",
+      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2168/057/01.jpg",
+      "summary": "GOODYEARのスタッドレスタイヤ「ICE NAVI 7」（155/65R13 73Q）の4本セットが、Amazonで11%OFFのセールとなっている。12月25日（金）現在、参考価格が2万2,321円のところ、1万9,977円で購入可能だ。",
+      "summary_bullets": [
+        "GOODYEARのスタッドレスタイヤ「ICE NAVI 7」（155/65R13 73Q）の4本セットが、Amazonで11%OFFのセールとなっている。12月25日（金）現在、参考価格が2万2,321円のところ、1万9,977円で購入可能だ。"
+      ],
+      "published_at": "2026-12-25T17:00:00+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "17:00",
+      "is_today": false
+    },
+    {
+      "id": "1471c3c3b7d9",
+      "title": "空間オーディオをもっと手軽に録れる時代へ。Shureの新作マイク「MV360」を試してみた",
+      "url": "https://www.gizmodo.jp/article/shure-mv360/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/15/6dbcbe6d-45f9-4f28-9b10-2c9232c614a1/original.png?w=1200",
+      "summary": "360度から音が聞こえてくるような空間オーディオ。かつては映画館や設備の整ったホームシアターなどで味わうものでしたが、今ではサウンドバーやイヤホンでも手軽に楽しめるようになりました。一方、録音はというと、相変わらず録りたい音のほうにマイクを…",
+      "summary_bullets": [
+        "360度から音が聞こえてくるような空間オーディオ。かつては映画館や設備の整ったホームシアターなどで味わうものでしたが、今ではサウンドバーやイヤホンでも手軽に楽しめるようになりました。一方、録音はというと、相変わらず録りたい音のほうにマイクを…"
+      ],
+      "published_at": "2026-12-25T17:00:00+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "17:00",
+      "is_today": false
+    },
+    {
+      "id": "2e9e02352af5",
+      "title": "パソコン工房、2027年元日から初売り。自作PC向け組立キット福袋の抽選販売も",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2168048.html",
+      "media": "PC Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2168/048/01.jpg",
+      "summary": "ユニットコムは、パソコン工房およびグッドウィルにて、2027年1月1日から1月11日にかけて「超 笑門来福 初売りセール」を実施する。これに先立って「組立キット福袋」の抽選販売を2026年12月24日より順次開始した。",
+      "summary_bullets": [
+        "ユニットコムは、パソコン工房およびグッドウィルにて、2027年1月1日から1月11日にかけて「超 笑門来福 初売りセール」を実施する。これに先立って「組立キット福袋」の抽選販売を2026年12月24日より順次開始した。"
+      ],
+      "published_at": "2026-12-25T16:45:45+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "16:45",
+      "is_today": false
+    },
+    {
+      "id": "2e7b4a248600",
+      "title": "「Rhinoceros」の国内普及を支えてきたアプリクラフト買収",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news089.html",
+      "media": "ITmedia Top",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://image.itmedia.co.jp/mn/articles/2612/25/cover_news089.jpg",
+      "summary": "マイクロニティは、3D CAD「Rhinoceros」の国内販売や技術支援を手掛けるアプリクラフトの全株式を取得し、同社の事業を承継した。今後は、AIを活用したサービスの高度化や受託開発／導入支援体制の強化に取り組む。",
+      "summary_bullets": [
+        "マイクロニティは、3D CAD「Rhinoceros」の国内販売や技術支援を手掛けるアプリクラフトの全株式を取得し、同社の事業を承継した。今後は、AIを活用したサービスの高度化や受託開発／導入支援体制の強化に取り組む。"
+      ],
+      "published_at": "2026-12-25T16:45:00+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "16:45",
+      "is_today": false
+    },
+    {
+      "id": "3f3e40f072d4",
+      "title": "「iPad mini（A20 Pro）」の実力検証　有機EL採用でスマホ並みの軽さに、11万9800円～の価値はある？",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/25/news092.html",
+      "media": "ITmedia Top",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/25/cover_news092.jpg",
+      "summary": "iPad mini（A20 Pro）は約5年ぶりに刷新され、有機EL採用により薄型・軽量化を果たした。リフレッシュレート60HzやTouch IDのみの仕様は惜しいが、A20 Pro搭載で高い処理能力を備える。価格は11万9800円からと上がったものの、携帯性とPC並みの快適さを両立した本格派の1台だ。",
+      "summary_bullets": [
+        "iPad mini（A20 Pro）は約5年ぶりに刷新され、有機EL採用により薄型・軽量化を果たした。リフレッシュレート60HzやTouch IDのみの仕様は惜しいが、A20 Pro搭載で高い処理能力を備える。価格は11万9800円からと上がったものの、携帯性とPC並みの快適さを両立した本格派の1台だ。"
+      ],
+      "published_at": "2026-12-25T16:36:00+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "16:36",
+      "is_today": false
+    },
+    {
+      "id": "332db6bd05dd",
+      "title": "ソフトバンクとY!mobileで「MIVE ケースマ」「REDMAGIC 12 Pro」発売　5000ポイント還元も",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/25/news086.html",
+      "media": "ITmedia Mobile",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
+      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/25/l_asa_SBYmobile_01.jpg",
+      "summary": "ソフトバンクは、12月25日に「SoftBank Free Style」「Y!mobile Free Style」で「MIVE ケースマ」「REDMAGIC 12 Pro」を順次発売。MIVE ケースマの価格は各3万4800円、REDMAGIC 12 Pro（Y!mobile）の価格は19万9824円。",
+      "summary_bullets": [
+        "ソフトバンクは、12月25日に「SoftBank Free Style」「Y!mobile Free Style」で「MIVE ケースマ」「REDMAGIC 12 Pro」を順次発売。MIVE ケースマの価格は各3万4800円、REDMAGIC 12 Pro（Y!mobile）の価格は19万9824円。"
+      ],
+      "published_at": "2026-12-25T16:32:00+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "16:32",
+      "is_today": false
+    },
+    {
+      "id": "44daea63ba36",
+      "title": "カメラ付きレイバン、オランダで販売ストップの裁判所命令",
+      "url": "https://www.gizmodo.jp/article/2612-ray-ban-meta-sales-ban-netherlands/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/25/de4dc688-3fe8-4baf-b308-a75021a2c16d/original.jpg?w=1200",
+      "summary": "オランダの裁判所が、Meta製スマートグラスの国内販売禁止を命令。プライバシー対策が不十分というのが理由で、制裁金もあり。",
+      "summary_bullets": [
+        "オランダの裁判所が、Meta製スマートグラスの国内販売禁止を命令。プライバシー対策が不十分というのが理由で、制裁金もあり。"
+      ],
+      "published_at": "2026-12-25T16:30:00+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "16:30",
+      "is_today": false
+    },
+    {
+      "id": "7f38a3145a77",
+      "title": "17型ノートPC「LG gram Pro」に新モデル　重さ1,199gの16型も　DCI-P3を99%カバー",
+      "url": "https://dc.watch.impress.co.jp/docs/news/2168127.html",
+      "media": "デジカメ Watch",
+      "genre": "camera",
+      "genre_name": "カメラ・写真",
+      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2168/127/01.jpg",
+      "summary": "LGエレクトロニクス・ジャパン株式会社は12月24日（木）、モバイルノートPC「LG gram Pro」シリーズの新モデルを発表した。17型と16型ディスプレイの計3機種で、2027年1月中旬より順次発売する。",
+      "summary_bullets": [
+        "LGエレクトロニクス・ジャパン株式会社は12月24日（木）、モバイルノートPC「LG gram Pro」シリーズの新モデルを発表した。17型と16型ディスプレイの計3機種で、2027年1月中旬より順次発売する。"
+      ],
+      "published_at": "2026-12-25T16:00:00+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "16:00",
+      "is_today": false
+    },
+    {
+      "id": "308a177175c5",
+      "title": "近所にデータセンターができたら、うるさい？暑い？ 国が対策に動き出した",
+      "url": "https://www.gizmodo.jp/article/data-center-noise-heat-measures/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/24/c08bd59f-11b5-4a94-8240-9ee2775c6fe8/original.jpg?w=1200",
+      "summary": "12月17日に政府が決定したアクションプランにより、住宅地周辺のデータセンターに対する騒音規制の適用や、2027年度からの排熱影響調査が実施されることになった。",
+      "summary_bullets": [
+        "12月17日に政府が決定したアクションプランにより、住宅地周辺のデータセンターに対する騒音規制の適用や、2027年度からの排熱影響調査が実施されることになった。"
+      ],
+      "published_at": "2026-12-25T16:00:00+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "16:00",
+      "is_today": false
+    },
+    {
+      "id": "64a1d054970c",
+      "title": "OpenAI、コード生成と3Dツール活用で編集可能なアニメを作る「Animating worlds」のプレビューを公開",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2168144.html",
+      "media": "AI Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2168/144/00.jpg",
+      "summary": "OpenAIは米国時間12月23日、同社のAIモデルを活用し、編集可能なアニメーションを制作・洗練させる方法のプレビュー「Animating worlds」を公開した。",
+      "summary_bullets": [
+        "OpenAIは米国時間12月23日、同社のAIモデルを活用し、編集可能なアニメーションを制作・洗練させる方法のプレビュー「Animating worlds」を公開した。"
+      ],
+      "published_at": "2026-12-25T15:57:54+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "15:57",
+      "is_today": false
+    },
+    {
+      "id": "f8a591123322",
+      "title": "ダムド、スズキ「スペーシア」向け新作ボディキット「SPACIA PAL」を東京オートサロン2027で初披露",
+      "url": "https://car.watch.impress.co.jp/docs/news/2168082.html",
+      "media": "Car Watch",
+      "genre": "car",
+      "genre_name": "自動車・モビリティ",
+      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2168/082/007.jpg",
+      "summary": "ダムドは12月25日、幕張メッセ（千葉県千葉市美浜区）で2027年1月15日～17日に開催される「東京オートサロン2027」の出展概要を発表した。ブースは北ホール（ホール9）No.940。",
+      "summary_bullets": [
+        "ダムドは12月25日、幕張メッセ（千葉県千葉市美浜区）で2027年1月15日～17日に開催される「東京オートサロン2027」の出展概要を発表した。ブースは北ホール（ホール9）No.940。"
+      ],
+      "published_at": "2026-12-25T15:47:16+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "15:47",
+      "is_today": false
+    },
+    {
+      "id": "ad097a5c531f",
+      "title": "マイナポータルの「電子申請システム」に不正アクセス　現時点で約30万人の情報漏えいの疑い",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/25/news087.html",
+      "media": "ITmedia Top",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/25/cover_news087.jpg",
+      "summary": "デジタル庁が運営するマイナポータルの「電子申請システム」への不正アクセス事案について、現時点で約30万人の情報漏えいの疑いがあることが分かった。そのほとんどは「基本4情報」と呼ばれる氏名／性別／住所／生年月日の漏えいとみられるが、現在精査が進められている。",
+      "summary_bullets": [
+        "デジタル庁が運営するマイナポータルの「電子申請システム」への不正アクセス事案について、現時点で約30万人の情報漏えいの疑いがあることが分かった。そのほとんどは「基本4情報」と呼ばれる氏名／性別／住所／生年月日の漏えいとみられるが、現在精査が進められている。"
+      ],
+      "published_at": "2026-12-25T15:45:00+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "15:45",
+      "is_today": false
+    },
     {
       "id": "28390815f14a",
       "title": "HKS、新型「プレリュード」用ボディキットTYPE-T「フロントバンパースポイラー」「ダックテール」を設定",
@@ -58,7 +874,7 @@
       "published_at": "2026-12-25T15:38:35+09:00",
       "published_date": "2026-12-25",
       "published_time": "15:38",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "142f527539ab",
@@ -75,7 +891,24 @@
       "published_at": "2026-12-25T15:35:03+09:00",
       "published_date": "2026-12-25",
       "published_time": "15:35",
-      "is_today": true
+      "is_today": false
+    },
+    {
+      "id": "19b9e7fd60f3",
+      "title": "「マイナポータル」に不正アクセス、約30万人分の情報漏えいか　一部はマイナンバーや口座番号も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004415/",
+      "media": "ITmedia Top",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://www.itmedia.co.jp/news/article/ogp/2612/25/2000004415/10016043/2048",
+      "summary": "デジタル庁は12月25日、「マイナポータル」から利用できる電子申請システムなどへの不正アクセスで、申請を中断した際のデータなど約30万人分の個人情報が漏えいした可能性があると発表した。停止中のサービスについては、2027年1月のできるだけ早い時期の復旧を目指す。",
+      "summary_bullets": [
+        "デジタル庁は12月25日、「マイナポータル」から利用できる電子申請システムなどへの不正アクセスで、申請を中断した際のデータなど約30万人分の個人情報が漏えいした可能性があると発表した。停止中のサービスについては、2027年1月のできるだけ早い時期の復旧を目指す。"
+      ],
+      "published_at": "2026-12-25T15:35:00+09:00",
+      "published_date": "2026-12-25",
+      "published_time": "15:35",
+      "is_today": false
     },
     {
       "id": "e12b6d88a58e",
@@ -92,7 +925,7 @@
       "published_at": "2026-12-25T15:30:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "15:30",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "855e400621df",
@@ -109,7 +942,7 @@
       "published_at": "2026-12-25T15:23:18+09:00",
       "published_date": "2026-12-25",
       "published_time": "15:23",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "24cfd46a0d70",
@@ -126,7 +959,7 @@
       "published_at": "2026-12-25T15:18:58+09:00",
       "published_date": "2026-12-25",
       "published_time": "15:18",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "467f2c388732",
@@ -143,7 +976,7 @@
       "published_at": "2026-12-25T15:15:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "15:15",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "3430f560808a",
@@ -160,7 +993,7 @@
       "published_at": "2026-12-25T15:15:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "15:15",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "52c6a638a314",
@@ -177,7 +1010,7 @@
       "published_at": "2026-12-25T15:15:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "15:15",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "83b9bd981b12",
@@ -194,7 +1027,7 @@
       "published_at": "2026-12-25T15:14:10+09:00",
       "published_date": "2026-12-25",
       "published_time": "15:14",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "f07052c85a71",
@@ -211,7 +1044,7 @@
       "published_at": "2026-12-25T15:00:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "15:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "c27ed95e631e",
@@ -228,7 +1061,7 @@
       "published_at": "2026-12-25T15:00:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "15:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "d72116622e5b",
@@ -245,7 +1078,7 @@
       "published_at": "2026-12-25T15:00:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "15:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "5fa5008340d5",
@@ -262,7 +1095,7 @@
       "published_at": "2026-12-25T14:40:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "14:40",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "ff6271248020",
@@ -279,7 +1112,7 @@
       "published_at": "2026-12-25T14:35:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "14:35",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "11419c7f326a",
@@ -296,7 +1129,7 @@
       "published_at": "2026-12-25T14:30:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "14:30",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "cd582ff2b32c",
@@ -313,7 +1146,7 @@
       "published_at": "2026-12-25T14:16:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "14:16",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "0e8d75d593d9",
@@ -330,7 +1163,7 @@
       "published_at": "2026-12-25T14:13:11+09:00",
       "published_date": "2026-12-25",
       "published_time": "14:13",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "623e79fcf269",
@@ -347,7 +1180,7 @@
       "published_at": "2026-12-25T14:04:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "14:04",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "136147871ca9",
@@ -364,7 +1197,7 @@
       "published_at": "2026-12-25T14:00:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "14:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "33627a8a833b",
@@ -381,7 +1214,7 @@
       "published_at": "2026-12-25T13:45:56+09:00",
       "published_date": "2026-12-25",
       "published_time": "13:45",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "a4ce0cd07b4f",
@@ -398,7 +1231,7 @@
       "published_at": "2026-12-25T13:45:08+09:00",
       "published_date": "2026-12-25",
       "published_time": "13:45",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "4c8e7048380d",
@@ -415,7 +1248,7 @@
       "published_at": "2026-12-25T13:28:42+09:00",
       "published_date": "2026-12-25",
       "published_time": "13:28",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "634ad5c432fa",
@@ -432,7 +1265,7 @@
       "published_at": "2026-12-25T13:28:07+09:00",
       "published_date": "2026-12-25",
       "published_time": "13:28",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "e669a1149a33",
@@ -449,7 +1282,7 @@
       "published_at": "2026-12-25T13:28:01+09:00",
       "published_date": "2026-12-25",
       "published_time": "13:28",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "70d5e08e71ff",
@@ -466,7 +1299,7 @@
       "published_at": "2026-12-25T13:24:19+09:00",
       "published_date": "2026-12-25",
       "published_time": "13:24",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "6ed4835d1fdf",
@@ -483,7 +1316,7 @@
       "published_at": "2026-12-25T13:23:14+09:00",
       "published_date": "2026-12-25",
       "published_time": "13:23",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "0a78f9a92f86",
@@ -500,7 +1333,7 @@
       "published_at": "2026-12-25T13:04:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "13:04",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "f97bf9d76d1e",
@@ -517,7 +1350,7 @@
       "published_at": "2026-12-25T13:01:14+09:00",
       "published_date": "2026-12-25",
       "published_time": "13:01",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "168bad27b088",
@@ -534,7 +1367,7 @@
       "published_at": "2026-12-25T13:00:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "13:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "6b9f4a717d55",
@@ -551,7 +1384,7 @@
       "published_at": "2026-12-25T12:52:23+09:00",
       "published_date": "2026-12-25",
       "published_time": "12:52",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "8bd2602f3c85",
@@ -568,7 +1401,7 @@
       "published_at": "2026-12-25T12:49:06+09:00",
       "published_date": "2026-12-25",
       "published_time": "12:49",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "e3cb56f19595",
@@ -585,7 +1418,7 @@
       "published_at": "2026-12-25T12:46:56+09:00",
       "published_date": "2026-12-25",
       "published_time": "12:46",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "29a6e268bcaa",
@@ -602,7 +1435,7 @@
       "published_at": "2026-12-25T12:45:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "12:45",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "745dde1d67a2",
@@ -619,7 +1452,7 @@
       "published_at": "2026-12-25T12:45:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "12:45",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "25a614b94184",
@@ -636,41 +1469,7 @@
       "published_at": "2026-12-25T12:31:05+09:00",
       "published_date": "2026-12-25",
       "published_time": "12:31",
-      "is_today": true
-    },
-    {
-      "id": "70abeb6888ae",
-      "title": "未成年だけで乗るのはNG！ カリフォルニア州でWaymoロボタクシーに罰金",
-      "url": "https://www.gizmodo.jp/article/2612-waymo-robotaxi-minors-fine-california/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/25/55818912-b61a-484a-ac55-7d4080af855d/original.jpg?w=1200",
-      "summary": "カリフォルニア州でWaymoのロボタクシーに未成年387人が不正乗車したとして、CPUCが250万ドルの罰金を申立てました。未成年の利用に対して、法整備を進める必要があるようです。",
-      "summary_bullets": [
-        "カリフォルニア州でWaymoのロボタクシーに未成年387人が不正乗車したとして、CPUCが250万ドルの罰金を申立てました。未成年の利用に対して、法整備を進める必要があるようです。"
-      ],
-      "published_at": "2026-12-25T12:30:00+09:00",
-      "published_date": "2026-12-25",
-      "published_time": "12:30",
-      "is_today": true
-    },
-    {
-      "id": "594ebc64ab85",
-      "title": "iPhone Duo 2ではカメラが「Proの顔つき」になるかも",
-      "url": "https://www.gizmodo.jp/article/iphone-duo-2-camera-plateau-rumor/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/24/f4d4dab1-dae0-42a7-a315-a5f9850001f1/original.jpg?w=1200",
-      "summary": "次の折りたたみiPhoneのカメラは、iPhone 18 Proに似たデザインになるという噂。待望の望遠カメラが載るかはまだ不明ですが、写真性能が進化するかもしれません。",
-      "summary_bullets": [
-        "次の折りたたみiPhoneのカメラは、iPhone 18 Proに似たデザインになるという噂。待望の望遠カメラが載るかはまだ不明ですが、写真性能が進化するかもしれません。"
-      ],
-      "published_at": "2026-12-25T12:30:00+09:00",
-      "published_date": "2026-12-25",
-      "published_time": "12:30",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "28ebce69a5b1",
@@ -687,7 +1486,7 @@
       "published_at": "2026-12-25T12:27:50+09:00",
       "published_date": "2026-12-25",
       "published_time": "12:27",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "3f08ae86936a",
@@ -704,7 +1503,7 @@
       "published_at": "2026-12-25T12:27:46+09:00",
       "published_date": "2026-12-25",
       "published_time": "12:27",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "a84456fafcaa",
@@ -721,7 +1520,7 @@
       "published_at": "2026-12-25T12:24:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "12:24",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "637573572d15",
@@ -738,7 +1537,7 @@
       "published_at": "2026-12-25T12:22:21+09:00",
       "published_date": "2026-12-25",
       "published_time": "12:22",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "29737bc6b90a",
@@ -755,7 +1554,7 @@
       "published_at": "2026-12-25T12:21:33+09:00",
       "published_date": "2026-12-25",
       "published_time": "12:21",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "eecec9cc3bf0",
@@ -772,7 +1571,7 @@
       "published_at": "2026-12-25T12:19:42+09:00",
       "published_date": "2026-12-25",
       "published_time": "12:19",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "cefea84418ac",
@@ -789,7 +1588,7 @@
       "published_at": "2026-12-25T12:19:37+09:00",
       "published_date": "2026-12-25",
       "published_time": "12:19",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "be3c0fcd3fef",
@@ -806,7 +1605,7 @@
       "published_at": "2026-12-25T12:16:17+09:00",
       "published_date": "2026-12-25",
       "published_time": "12:16",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "bab66a9a89eb",
@@ -823,7 +1622,7 @@
       "published_at": "2026-12-25T12:08:49+09:00",
       "published_date": "2026-12-25",
       "published_time": "12:08",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "54d324d7df34",
@@ -840,7 +1639,7 @@
       "published_at": "2026-12-25T12:07:56+09:00",
       "published_date": "2026-12-25",
       "published_time": "12:07",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "5da0d5490866",
@@ -857,7 +1656,7 @@
       "published_at": "2026-12-25T12:07:13+09:00",
       "published_date": "2026-12-25",
       "published_time": "12:07",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "bfea4505ed96",
@@ -874,7 +1673,7 @@
       "published_at": "2026-12-25T12:05:10+09:00",
       "published_date": "2026-12-25",
       "published_time": "12:05",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "176d072288b9",
@@ -891,7 +1690,7 @@
       "published_at": "2026-12-25T12:04:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "12:04",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "ae01ad0c5030",
@@ -908,7 +1707,7 @@
       "published_at": "2026-12-25T12:03:19+09:00",
       "published_date": "2026-12-25",
       "published_time": "12:03",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "7fe20204ecd7",
@@ -925,7 +1724,7 @@
       "published_at": "2026-12-25T12:02:52+09:00",
       "published_date": "2026-12-25",
       "published_time": "12:02",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "0a6bbdca7b35",
@@ -942,7 +1741,7 @@
       "published_at": "2026-12-25T12:01:45+09:00",
       "published_date": "2026-12-25",
       "published_time": "12:01",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "c528d4622dc3",
@@ -959,7 +1758,7 @@
       "published_at": "2026-12-25T12:00:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "12:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "0565c107441f",
@@ -976,7 +1775,7 @@
       "published_at": "2026-12-25T12:00:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "12:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "ff434abe245f",
@@ -993,7 +1792,7 @@
       "published_at": "2026-12-25T12:00:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "12:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "cbb1831704c8",
@@ -1010,28 +1809,11 @@
       "published_at": "2026-12-25T12:00:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "12:00",
-      "is_today": true
-    },
-    {
-      "id": "a1e8d9b8c737",
-      "title": "そんなに熱が出るの!? AIデータセンターの排熱でトマトを育てる計画、日本でも始動",
-      "url": "https://www.gizmodo.jp/article/2612-ai-data-center-tomato-fukui/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/17/96b2f4f6-f820-4824-a09a-b14e64a19313/original.png?w=1200",
-      "summary": "NINと福井和郷が福井県高浜町で進める、AIデータセンターの廃熱をトマトハウスの暖房に活用する計画。最大768基のGPUを搭載し約216億円を投資する。",
-      "summary_bullets": [
-        "NINと福井和郷が福井県高浜町で進める、AIデータセンターの廃熱をトマトハウスの暖房に活用する計画。最大768基のGPUを搭載し約216億円を投資する。"
-      ],
-      "published_at": "2026-12-25T12:00:00+09:00",
-      "published_date": "2026-12-25",
-      "published_time": "12:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "594028661f1d",
-      "title": "富士通、Google Cloudと提携し国産基盤の適合性評価を開始",
+      "title": "富士通、Google Cloudと提携し国産基盤の適合性評価を開始 「FUJITSU-MONAKA」「Fujitsu MONAKA Server」「PRIMERGY」",
       "url": "https://ai.watch.impress.co.jp/docs/news/2167983.html",
       "media": "AI Watch",
       "genre": "tech",
@@ -1044,7 +1826,7 @@
       "published_at": "2026-12-25T11:59:17+09:00",
       "published_date": "2026-12-25",
       "published_time": "11:59",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "6d95fc21196a",
@@ -1061,7 +1843,7 @@
       "published_at": "2026-12-25T11:54:08+09:00",
       "published_date": "2026-12-25",
       "published_time": "11:54",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "c1a8b45d4462",
@@ -1078,7 +1860,7 @@
       "published_at": "2026-12-25T11:46:06+09:00",
       "published_date": "2026-12-25",
       "published_time": "11:46",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "ffda30e049e8",
@@ -1095,7 +1877,7 @@
       "published_at": "2026-12-25T11:38:41+09:00",
       "published_date": "2026-12-25",
       "published_time": "11:38",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "3570710d6df4",
@@ -1112,7 +1894,7 @@
       "published_at": "2026-12-25T11:31:43+09:00",
       "published_date": "2026-12-25",
       "published_time": "11:31",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "7f8f65332e7b",
@@ -1129,24 +1911,7 @@
       "published_at": "2026-12-25T11:30:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "11:30",
-      "is_today": true
-    },
-    {
-      "id": "2093596e9f3a",
-      "title": "扱いやすさ抜群のオーケストラ・パーカッションを70種類収録、PROJECT SAM「LINEAGE PERCUSSION PRO」が25%OFF！",
-      "url": "https://computermusic.jp/2026/12/lineage-percussion-pro-2/",
-      "media": "Computer Music Japan",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://computermusic.jp/wp-content/uploads/2024/01/PSAMLPP_01.jpg",
-      "summary": "扱いやすさ抜群のオーケストラ・パーカッションを70種類収録、PROJECT SAM「LINEAGE PERCUSSION PRO」が25%OFFとなっています。 ProjectSAMではクリスマスセールを開催中です。合わ... The post 扱いやすさ抜群のオーケストラ・パーカッションを70種類収録、PROJECT SAM「LINEAGE PERCUSSION PRO」が25%OFF！ first appeared on Computer Music Japan .",
-      "summary_bullets": [
-        "扱いやすさ抜群のオーケストラ・パーカッションを70種類収録、PROJECT SAM「LINEAGE PERCUSSION PRO」が25%OFFとなっています。 ProjectSAMではクリスマスセールを開催中です。合わ... The post 扱いやすさ抜群のオーケストラ・パーカッションを70種類収録、PROJECT SAM「LINEAGE PERC..."
-      ],
-      "published_at": "2026-12-25T11:16:10+09:00",
-      "published_date": "2026-12-25",
-      "published_time": "11:16",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "cd248ec28787",
@@ -1163,7 +1928,7 @@
       "published_at": "2026-12-25T11:15:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "11:15",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "2df2e2f298ce",
@@ -1180,7 +1945,7 @@
       "published_at": "2026-12-25T11:10:19+09:00",
       "published_date": "2026-12-25",
       "published_time": "11:10",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "9fabc6741497",
@@ -1197,7 +1962,7 @@
       "published_at": "2026-12-25T11:05:27+09:00",
       "published_date": "2026-12-25",
       "published_time": "11:05",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "2107fb919147",
@@ -1214,7 +1979,7 @@
       "published_at": "2026-12-25T11:04:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "11:04",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "88e499eacd0e",
@@ -1231,41 +1996,7 @@
       "published_at": "2026-12-25T11:02:40+09:00",
       "published_date": "2026-12-25",
       "published_time": "11:02",
-      "is_today": true
-    },
-    {
-      "id": "32f442bc6fe6",
-      "title": "【12/25まで】5種類のアナログツールを搭載したアナログアウトボード、Solid State Logic「Fusion」が19,950円オフ！",
-      "url": "https://computermusic.jp/2026/12/fusion/",
-      "media": "Computer Music Japan",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://computermusic.jp/wp-content/uploads/2019/03/product_94524.jpg",
-      "summary": "5種類のアナログツールを搭載したアナログアウトボード、Solid State Logic「Fusion」が19,950円オフとなっています。 Rock oNではクリスマスファイナルセールを開催中です。合わせてチェックして... The post 【12/25まで】5種類のアナログツールを搭載したアナログアウトボード、Solid State Logic「Fusion」が19,950円オフ！ first appeared on Computer Music Japan .",
-      "summary_bullets": [
-        "5種類のアナログツールを搭載したアナログアウトボード、Solid State Logic「Fusion」が19,950円オフとなっています。 Rock oNではクリスマスファイナルセールを開催中です。合わせてチェックして... The post 【12/25まで】5種類のアナログツールを搭載したアナログアウトボード、Solid State Logic「..."
-      ],
-      "published_at": "2026-12-25T11:01:47+09:00",
-      "published_date": "2026-12-25",
-      "published_time": "11:01",
-      "is_today": true
-    },
-    {
-      "id": "6f5d3258113c",
-      "title": "牛の日よけに大量のGPUを詰め込む。米国で仰天データセンター構想",
-      "url": "https://www.gizmodo.jp/article/cow_shade_gpu_datacenter_texas/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/23/798eac12-185b-4672-acb8-8f6f042151f7/original.jpg?w=1200",
-      "summary": "米テキサス州の牧場で、牛の日よけとなる屋根にGPUを搭載したデータセンターを建設する計画が進んでいる。太陽光や風力発電を活用し、農家は土地を手放さずに収入を得られる仕組み。",
-      "summary_bullets": [
-        "米テキサス州の牧場で、牛の日よけとなる屋根にGPUを搭載したデータセンターを建設する計画が進んでいる。太陽光や風力発電を活用し、農家は土地を手放さずに収入を得られる仕組み。"
-      ],
-      "published_at": "2026-12-25T11:00:00+09:00",
-      "published_date": "2026-12-25",
-      "published_time": "11:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "09a0df8a12e4",
@@ -1282,7 +2013,7 @@
       "published_at": "2026-12-25T11:00:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "11:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "62fe151f958c",
@@ -1299,7 +2030,7 @@
       "published_at": "2026-12-25T10:59:11+09:00",
       "published_date": "2026-12-25",
       "published_time": "10:59",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "7eadb33ecffb",
@@ -1316,24 +2047,7 @@
       "published_at": "2026-12-25T10:47:48+09:00",
       "published_date": "2026-12-25",
       "published_time": "10:47",
-      "is_today": true
-    },
-    {
-      "id": "33d13be9a45a",
-      "title": "簡単操作でESP ECLIPSE Iを奏でるメタルギター音源AMPLE SOUND「AMPLE METAL ECLIPSE」が20%OFF！",
-      "url": "https://computermusic.jp/2026/12/ample-sound-ample-metal-eclipse-iii/",
-      "media": "Computer Music Japan",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://computermusic.jp/wp-content/uploads/2022/04/shot_AMPME3_1-e1650750289618.jpeg",
-      "summary": "簡単操作でESP ECLIPSE Iを奏でるメタルギター音源AMPLE SOUND「AMPLE METAL ECLIPSE」が20%OFFとなっています。 AMPLE SOUNDでは、ウインターセールを開催中です。合わせ... The post 簡単操作でESP ECLIPSE Iを奏でるメタルギター音源AMPLE SOUND「AMPLE METAL ECLIPSE」が20%OFF！ first appeared on Computer Music Japan .",
-      "summary_bullets": [
-        "簡単操作でESP ECLIPSE Iを奏でるメタルギター音源AMPLE SOUND「AMPLE METAL ECLIPSE」が20%OFFとなっています。 AMPLE SOUNDでは、ウインターセールを開催中です。合わせ... The post 簡単操作でESP ECLIPSE Iを奏でるメタルギター音源AMPLE SOUND「AMPLE METAL ..."
-      ],
-      "published_at": "2026-12-25T10:46:41+09:00",
-      "published_date": "2026-12-25",
-      "published_time": "10:46",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "f23a0fcd6fd2",
@@ -1350,24 +2064,7 @@
       "published_at": "2026-12-25T10:38:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "10:38",
-      "is_today": true
-    },
-    {
-      "id": "fb96c1a408fc",
-      "title": "iPhone Duoの内側に保護フィルムを貼ってはいけない",
-      "url": "https://www.gizmodo.jp/article/2612-iphone-duo-screen-protector-warning/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/24/43d68ada-5658-4c2e-92db-fa398e18113a/original.jpg?w=1200",
-      "summary": "iPhone Duoの内側のディスプレイ、保護したい気持ちはあるかもしれませんが、保護フィルムなどは貼らないほうがいいと、Apple公式がアナウンスしてますよ。",
-      "summary_bullets": [
-        "iPhone Duoの内側のディスプレイ、保護したい気持ちはあるかもしれませんが、保護フィルムなどは貼らないほうがいいと、Apple公式がアナウンスしてますよ。"
-      ],
-      "published_at": "2026-12-25T10:30:00+09:00",
-      "published_date": "2026-12-25",
-      "published_time": "10:30",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "a03f55ca1d1a",
@@ -1384,7 +2081,7 @@
       "published_at": "2026-12-25T10:28:19+09:00",
       "published_date": "2026-12-25",
       "published_time": "10:28",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "e0a7e79c361b",
@@ -1401,7 +2098,7 @@
       "published_at": "2026-12-25T10:21:25+09:00",
       "published_date": "2026-12-25",
       "published_time": "10:21",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "5f5855523253",
@@ -1418,7 +2115,7 @@
       "published_at": "2026-12-25T10:19:21+09:00",
       "published_date": "2026-12-25",
       "published_time": "10:19",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "bb6117c6fa74",
@@ -1435,7 +2132,7 @@
       "published_at": "2026-12-25T10:15:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "10:15",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "9918254bb11c",
@@ -1452,7 +2149,7 @@
       "published_at": "2026-12-25T10:04:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "10:04",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "b3260082787b",
@@ -1469,7 +2166,7 @@
       "published_at": "2026-12-25T10:00:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "10:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "35c65d965ae7",
@@ -1486,7 +2183,7 @@
       "published_at": "2026-12-25T10:00:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "10:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "36c833a58e4f",
@@ -1503,7 +2200,7 @@
       "published_at": "2026-12-25T10:00:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "10:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "ebfbd3ee377b",
@@ -1520,24 +2217,7 @@
       "published_at": "2026-12-25T10:00:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "10:00",
-      "is_today": true
-    },
-    {
-      "id": "589a844cc449",
-      "title": "これはゲーム機のために生まれたラック。排熱までも対策済み",
-      "url": "https://www.gizmodo.jp/article/sanwa-game-console-storage-rack/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/24/6417ee9c-523d-4da5-bea7-8a3f40c15933/original.jpg?w=1200",
-      "summary": "PS5もNintendo Switchもまとめて収納できるサンワサプライのラック。棚の高さや配置を変えられて、背面が開いているので熱もこもりにくい設計です。",
-      "summary_bullets": [
-        "PS5もNintendo Switchもまとめて収納できるサンワサプライのラック。棚の高さや配置を変えられて、背面が開いているので熱もこもりにくい設計です。"
-      ],
-      "published_at": "2026-12-25T10:00:00+09:00",
-      "published_date": "2026-12-25",
-      "published_time": "10:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "8378a526d9d1",
@@ -1554,7 +2234,7 @@
       "published_at": "2026-12-25T09:38:32+09:00",
       "published_date": "2026-12-25",
       "published_time": "09:38",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "99e984a0f828",
@@ -1571,7 +2251,7 @@
       "published_at": "2026-12-25T09:35:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "09:35",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "2af3a17ca2e3",
@@ -1588,7 +2268,7 @@
       "published_at": "2026-12-25T09:15:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "09:15",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "8cd6c3bb3eaf",
@@ -1605,7 +2285,7 @@
       "published_at": "2026-12-25T09:15:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "09:15",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "a0382b7fdce9",
@@ -1622,24 +2302,7 @@
       "published_at": "2026-12-25T09:04:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "09:04",
-      "is_today": true
-    },
-    {
-      "id": "a7c4281a9bc2",
-      "title": "20周年iPhone、フルガラスボディの夢はネジで砕けた…のかも？",
-      "url": "https://www.gizmodo.jp/article/2612-iphone-20-anniversary-glass-design-rumors/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/24/377d60e9-c61c-4fcf-8c62-ca4dda35e039/original.jpg?w=1200",
-      "summary": "2027年の20周年記念iPhone、全面ガラスボディという噂があったものの技術的課題から計画が縮小している？",
-      "summary_bullets": [
-        "2027年の20周年記念iPhone、全面ガラスボディという噂があったものの技術的課題から計画が縮小している？"
-      ],
-      "published_at": "2026-12-25T08:30:00+09:00",
-      "published_date": "2026-12-25",
-      "published_time": "08:30",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "781b28afc08c",
@@ -1656,7 +2319,7 @@
       "published_at": "2026-12-25T08:20:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "08:20",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "e71aa5d563d7",
@@ -1673,7 +2336,7 @@
       "published_at": "2026-12-25T08:04:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "08:04",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "67894c86b41d",
@@ -1690,7 +2353,7 @@
       "published_at": "2026-12-25T08:00:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "08:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "404b9fd5edc2",
@@ -1707,24 +2370,7 @@
       "published_at": "2026-12-25T08:00:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "08:00",
-      "is_today": true
-    },
-    {
-      "id": "ef9d0044571f",
-      "title": "INFOBARで15年ぶりガラケー回帰。ポチポチがなつかしいけど…けっこう戸惑う",
-      "url": "https://www.gizmodo.jp/article/infobar-zero-review/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/23/756cd870-81e1-4f4e-8558-1d33bf9da010/original.jpg?w=1200",
-      "summary": "約8年ぶりのINFOBAR新作となる「INFOBAR ZERO」が編集部にやってきました！ ひさしぶりすぎるキー操作に「どうやって使うんだっけこれ」と浦島太郎状態。ジェルのついた爪でディスプレイをカチカチ鳴らす令和ギャルたち、使いこなせるのかこれ？",
-      "summary_bullets": [
-        "約8年ぶりのINFOBAR新作となる「INFOBAR ZERO」が編集部にやってきました！ ひさしぶりすぎるキー操作に「どうやって使うんだっけこれ」と浦島太郎状態。ジェルのついた爪でディスプレイをカチカチ鳴らす令和ギャルたち、使いこなせるのかこれ？"
-      ],
-      "published_at": "2026-12-25T08:00:00+09:00",
-      "published_date": "2026-12-25",
-      "published_time": "08:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "5c04ca5a2bb8",
@@ -1741,7 +2387,7 @@
       "published_at": "2026-12-25T07:42:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "07:42",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "f1c12c5f5694",
@@ -1758,7 +2404,7 @@
       "published_at": "2026-12-25T07:30:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "07:30",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "ec9395c0d1b5",
@@ -1775,7 +2421,7 @@
       "published_at": "2026-12-25T07:30:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "07:30",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "87dbe4b4db98",
@@ -1792,7 +2438,7 @@
       "published_at": "2026-12-25T07:04:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "07:04",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "9137d04735b9",
@@ -1809,7 +2455,7 @@
       "published_at": "2026-12-25T07:00:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "07:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "7ee0c9c975c7",
@@ -1826,7 +2472,7 @@
       "published_at": "2026-12-25T07:00:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "07:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "72c293e4555c",
@@ -1843,7 +2489,7 @@
       "published_at": "2026-12-25T07:00:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "07:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "ae878966a01a",
@@ -1860,41 +2506,7 @@
       "published_at": "2026-12-25T07:00:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "07:00",
-      "is_today": true
-    },
-    {
-      "id": "80a4690017f4",
-      "title": "データセンター特需で「空調の会社」はもうかる？　ダイキンと高砂熱学、冷却技術を生かせるか",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/25/news022.html",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://image.itmedia.co.jp/business/articles/2612/25/cover_news022.jpg",
-      "summary": "データセンターでは、AIサーバなどの排熱を冷却する必要がある。そこで、冷却技術に強みを持つ「空調の会社」に商機があるのではないか。空調設備のダイキンと、空調工事の高砂熱学のビジネス動向を解剖する。",
-      "summary_bullets": [
-        "データセンターでは、AIサーバなどの排熱を冷却する必要がある。そこで、冷却技術に強みを持つ「空調の会社」に商機があるのではないか。空調設備のダイキンと、空調工事の高砂熱学のビジネス動向を解剖する。"
-      ],
-      "published_at": "2026-12-25T07:00:00+09:00",
-      "published_date": "2026-12-25",
-      "published_time": "07:00",
-      "is_today": true
-    },
-    {
-      "id": "2c0ba8bbfa3e",
-      "title": "免許不要、積める、こがなくていい。これ、普段の足にかなり良いんじゃない？",
-      "url": "https://www.gizmodo.jp/article/2612-daisharin-libymo-electric-mobility/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/24/86b13932-1f21-4788-aa62-9bd006202205/original.jpg?w=1200",
-      "summary": "ダイシャリンが開発した16歳以上免許不要の特定小型原付Libymoは、最高速度20km/hで価格16万5000円。肉厚サドルやヘルメットが入るシート下ボックスを備え、取り外し可能なバッテリーで室内充電にも対応する。",
-      "summary_bullets": [
-        "ダイシャリンが開発した16歳以上免許不要の特定小型原付Libymoは、最高速度20km/hで価格16万5000円。肉厚サドルやヘルメットが入るシート下ボックスを備え、取り外し可能なバッテリーで室内充電にも対応する。"
-      ],
-      "published_at": "2026-12-25T07:00:00+09:00",
-      "published_date": "2026-12-25",
-      "published_time": "07:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "d134eec3c831",
@@ -1911,7 +2523,7 @@
       "published_at": "2026-12-25T06:30:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "06:30",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "4eb702dbaf62",
@@ -1928,7 +2540,7 @@
       "published_at": "2026-12-25T06:21:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "06:21",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "91b5aeaa3362",
@@ -1945,7 +2557,7 @@
       "published_at": "2026-12-25T06:16:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "06:16",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "b18ec7333316",
@@ -1962,7 +2574,7 @@
       "published_at": "2026-12-25T06:11:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "06:11",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "f53a1a8144d0",
@@ -1979,7 +2591,7 @@
       "published_at": "2026-12-25T06:08:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "06:08",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "f5fbbb54115c",
@@ -1996,7 +2608,7 @@
       "published_at": "2026-12-25T06:06:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "06:06",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "87385ae6f57e",
@@ -2013,7 +2625,7 @@
       "published_at": "2026-12-25T06:03:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "06:03",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "ca6b7b123859",
@@ -2030,7 +2642,7 @@
       "published_at": "2026-12-25T06:00:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "06:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "81dc60caf6b4",
@@ -2047,41 +2659,7 @@
       "published_at": "2026-12-25T06:00:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "06:00",
-      "is_today": true
-    },
-    {
-      "id": "73fc336d0922",
-      "title": "ドローンも治具も衣装も、用途で広がる3Dプリンタの可能性",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news049.html",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://image.itmedia.co.jp/mn/articles/2612/25/cover_news049.jpg",
-      "summary": "ストラタシス・ジャパンは「TCT Japan 2026」に出展し、航空宇宙／防衛、自動車、ロボティクス、ファッションの4つの分野に向けたAMソリューションを紹介。最終部品の小ロット生産や生産工程で使用する治工具の製作、それらを支援するソフトウェアなど、用途や課題を起点とした3Dプリンタの活用を提案していた。",
-      "summary_bullets": [
-        "ストラタシス・ジャパンは「TCT Japan 2026」に出展し、航空宇宙／防衛、自動車、ロボティクス、ファッションの4つの分野に向けたAMソリューションを紹介。最終部品の小ロット生産や生産工程で使用する治工具の製作、それらを支援するソフトウェアなど、用途や課題を起点とした3Dプリンタの活用を提案していた。"
-      ],
-      "published_at": "2026-12-25T06:00:00+09:00",
-      "published_date": "2026-12-25",
-      "published_time": "06:00",
-      "is_today": true
-    },
-    {
-      "id": "4cc49f5aa7ec",
-      "title": "寄付だけでは経営者が代われば続かない　福武總一郎氏がベネッセ株8％を「創業家→財団」に移した理由",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/25/news019.html",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://image.itmedia.co.jp/business/articles/2612/25/cover_news019.jpg",
-      "summary": "かつて産業廃棄物の不法投棄や製錬所跡に苦しんだ瀬戸内海の島々を、108万人が訪れ経済効果196億円を生む「アートの聖地」へけん引したベネッセ名誉顧問の福武總一郎氏。「寄付では経営者が代われば（その営みも）終わる」と語る同氏は、設立した財団にベネッセ株約8％を移し、その配当金で事業を永続させる「公益資本主義」の仕組みを築いた。アシックスなどの事例にも触れながら、100年続く地域づくりと資本戦略の核心に迫る。",
-      "summary_bullets": [
-        "かつて産業廃棄物の不法投棄や製錬所跡に苦しんだ瀬戸内海の島々を、108万人が訪れ経済効果196億円を生む「アートの聖地」へけん引したベネッセ名誉顧問の福武總一郎氏。「寄付では経営者が代われば（その営みも）終わる」と語る同氏は、設立した財団にベネッセ株約8％を移し、その配当金で事業を永続させる「公益資本主義」の仕組みを築いた。アシックスなどの事例にも触れ..."
-      ],
-      "published_at": "2026-12-25T06:00:00+09:00",
-      "published_date": "2026-12-25",
-      "published_time": "06:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "dff24961e450",
@@ -2098,7 +2676,7 @@
       "published_at": "2026-12-25T06:00:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "06:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "6e0a2f535a7f",
@@ -2115,7 +2693,7 @@
       "published_at": "2026-12-25T00:01:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "00:01",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "c4d7dab58d2e",
@@ -2132,7 +2710,7 @@
       "published_at": "2026-12-25T00:00:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "00:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "f6cc6de475e2",
@@ -2149,7 +2727,7 @@
       "published_at": "2026-12-25T00:00:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "00:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "b66f44d7dc36",
@@ -2166,15 +2744,15 @@
       "published_at": "2026-12-25T00:00:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "00:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "5674e251bfab",
       "title": "データ通信不可の「INFOBAR ZERO」はどう使う？　最適な活用法とおすすめSIM／プランを徹底検証",
       "url": "https://www.itmedia.co.jp/mobile/articles/2612/25/news060.html",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
+      "media": "ITmedia Mobile",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
       "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/25/cover_news060.jpg",
       "summary": "データ通信非対応のINFOBAR ZEROは、仕事用サブ機や子ども・シニア向けに最適である。対応はauとpovo2.0のみだが、他社SIMの日本通信やHISモバイル、mineoも候補になる。初期費用や維持費、管理の手間を考慮すると、物理SIMのpovo2.0で運用するのがオススメだ。",
       "summary_bullets": [
@@ -2183,57 +2761,6 @@
       "published_at": "2026-12-25T00:00:00+09:00",
       "published_date": "2026-12-25",
       "published_time": "00:00",
-      "is_today": true
-    },
-    {
-      "id": "46808fcc1130",
-      "title": "東北大と三井不が都内最大級「半導体共用施設」を開設へ　フィジカルAIの研究開発と人材育成を支援",
-      "url": "https://built.itmedia.co.jp/bt/articles/2612/24/news106.html",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://image.itmedia.co.jp/bt/articles/2612/24/l_is20261224touhoku01.jpg",
-      "summary": "東北大学と三井不動産は2026年12月16日、東京都江東区にオープンユース型半導体共用施設「μSIC TOKYO」を2027年夏に開設すると発表した。半導体の設計から試作、実装、評価まで一気通貫で対応する。仙台拠点との連携や人材育成を通じて、半導体／フィジカルAI産業のエコシステム形成を目指す。",
-      "summary_bullets": [
-        "東北大学と三井不動産は2026年12月16日、東京都江東区にオープンユース型半導体共用施設「μSIC TOKYO」を2027年夏に開設すると発表した。半導体の設計から試作、実装、評価まで一気通貫で対応する。仙台拠点との連携や人材育成を通じて、半導体／フィジカルAI産業のエコシステム形成を目指す。"
-      ],
-      "published_at": "2026-12-24T23:33:00+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "23:33",
-      "is_today": false
-    },
-    {
-      "id": "81fc8c1ab2d7",
-      "title": "ホテル高すぎ……。「ローソンの駐車場」に泊まればいいじゃん",
-      "url": "https://www.gizmodo.jp/article/2612-lawson-parking-lot-car-camping/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/07/08/37d1d08a-6f44-4102-9271-21f50c9cd553/original.jpg?w=1200",
-      "summary": "ローソンが提供する車中泊サービス。サービスには、電源ドラムの貸し出しや、1袋分の生ごみの処理もサービスに含まれます。24時間営業のコンビニなら、食料や水の心配もないし、防犯の面でも安心ですね。",
-      "summary_bullets": [
-        "ローソンが提供する車中泊サービス。サービスには、電源ドラムの貸し出しや、1袋分の生ごみの処理もサービスに含まれます。24時間営業のコンビニなら、食料や水の心配もないし、防犯の面でも安心ですね。"
-      ],
-      "published_at": "2026-12-24T23:00:00+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "23:00",
-      "is_today": false
-    },
-    {
-      "id": "b821af0572eb",
-      "title": "NASAの探査機が捉えた、「太陽圏」の境界",
-      "url": "https://www.gizmodo.jp/article/nasa_imap_heliosphere_boundary/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/22/462c0cea-08bc-44b8-9478-e4bf1bb962a7/original.jpg?w=1200",
-      "summary": "NASAの探査機IMAPが2025年9月に打ち上げられ、地球から約160万キロメートル離れた場所から高エネルギー中性原子を検出して太陽圏の境界を観測した結果、これまで未知だった細い糸状のフィラメント構造が発見された。",
-      "summary_bullets": [
-        "NASAの探査機IMAPが2025年9月に打ち上げられ、地球から約160万キロメートル離れた場所から高エネルギー中性原子を検出して太陽圏の境界を観測した結果、これまで未知だった細い糸状のフィラメント構造が発見された。"
-      ],
-      "published_at": "2026-12-24T22:00:00+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "22:00",
       "is_today": false
     },
     {
@@ -2254,23 +2781,6 @@
       "is_today": false
     },
     {
-      "id": "d28ea950915f",
-      "title": "税金は素通り、蛇口からお湯…データセンターが来ると得するのは誰なの？",
-      "url": "https://www.gizmodo.jp/article/ridgeline-datacenter-coal-town/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/24/38c53d58-fc32-4a43-b50c-96e8cb02ac73/original.jpg?w=1200",
-      "summary": "米ウェストバージニア州や大阪市などで進むデータセンター計画をめぐり、税収や雇用がもたらされる一方で、住民は問題に直面している…",
-      "summary_bullets": [
-        "米ウェストバージニア州や大阪市などで進むデータセンター計画をめぐり、税収や雇用がもたらされる一方で、住民は問題に直面している…"
-      ],
-      "published_at": "2026-12-24T21:30:00+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "21:30",
-      "is_today": false
-    },
-    {
       "id": "bfc22a2aa7b7",
       "title": "Ankerの睡眠用イヤフォン「Soundcore Sleep A30」がお得に変えるチャンス　周囲のいびきに合わせて再生されるマスキング音などが特徴",
       "url": "https://www.itmedia.co.jp/mobile/articles/2612/24/news098.html",
@@ -2285,40 +2795,6 @@
       "published_at": "2026-12-24T21:07:00+09:00",
       "published_date": "2026-12-24",
       "published_time": "21:07",
-      "is_today": false
-    },
-    {
-      "id": "c6e16c44f2cb",
-      "title": "AIだけでお金は稼げるのか？ クレカを渡し、ビジネスを任せてみたら",
-      "url": "https://www.gizmodo.jp/article/2612-ai-startup-experiment-deficit/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/23/bec6e6b7-fb82-4bf7-894a-8eac50f28a8b/original.jpg?w=1200",
-      "summary": "米AI企業の研究チームがClaude Opus 5.5を用いて7つのAIエージェントに事業を起業させた結果、12日間で約544万円の赤字となった。",
-      "summary_bullets": [
-        "米AI企業の研究チームがClaude Opus 5.5を用いて7つのAIエージェントに事業を起業させた結果、12日間で約544万円の赤字となった。"
-      ],
-      "published_at": "2026-12-24T21:00:00+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "21:00",
-      "is_today": false
-    },
-    {
-      "id": "a4f85add248d",
-      "title": "スマホジンバル「Insta360 Flow 2 Pro」があれば、動き回る人物やペットをスマホで自動追尾しながら撮影できる",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/24/news092.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/24/cover_news092.jpg",
-      "summary": "Amazon.co.jpで、スマホ用ジンバル「Insta360 Flow 2 Pro」が20％オフの1万7500円で販売中だ。3軸手ブレ補正とAIによる自動追尾に対応し、三脚と自撮り棒も内蔵する。最大10時間駆動する。",
-      "summary_bullets": [
-        "Amazon.co.jpで、スマホ用ジンバル「Insta360 Flow 2 Pro」が20％オフの1万7500円で販売中だ。3軸手ブレ補正とAIによる自動追尾に対応し、三脚と自撮り棒も内蔵する。最大10時間駆動する。"
-      ],
-      "published_at": "2026-12-24T20:52:00+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "20:52",
       "is_today": false
     },
     {
@@ -2339,40 +2815,6 @@
       "is_today": false
     },
     {
-      "id": "60fee686acb9",
-      "title": "総務省がドコモに行政指導、11月の「5G SA」通信障害3件で厳重注意　「社会的影響は極めて大きい」",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/24/news090.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/24/l_st52693_somu-01.jpg",
-      "summary": "総務省は12月24日、NTTドコモに対し文書で指導を実施した。11月に計3件発生した5G SA方式の重大な通信障害について厳重に注意し、再発防止策の確実な実施を求めた。NTTドコモは2027年1月末までに具体的な実施状況を総務省へ報告する必要がある。",
-      "summary_bullets": [
-        "総務省は12月24日、NTTドコモに対し文書で指導を実施した。11月に計3件発生した5G SA方式の重大な通信障害について厳重に注意し、再発防止策の確実な実施を求めた。NTTドコモは2027年1月末までに具体的な実施状況を総務省へ報告する必要がある。"
-      ],
-      "published_at": "2026-12-24T20:43:00+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "20:43",
-      "is_today": false
-    },
-    {
-      "id": "48e7e270c9a8",
-      "title": "Wi-Fiは人感にも使えるんです／スマホのスペックアップが鈍化している？――2026年を振り返る（4月編）",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/24/news089.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/24/cover_news089.jpg",
-      "summary": "サイチが発売したコンセントプラグ型見守りデバイス「そっと見守るWi-Fiセンシングプラグ」は、その名の通りWi-Fi（無線LAN）を使っていることが特徴です。実は、Wi-Fiの電波を利用した人感技術って、意外と歴史があります。",
-      "summary_bullets": [
-        "サイチが発売したコンセントプラグ型見守りデバイス「そっと見守るWi-Fiセンシングプラグ」は、その名の通りWi-Fi（無線LAN）を使っていることが特徴です。実は、Wi-Fiの電波を利用した人感技術って、意外と歴史があります。"
-      ],
-      "published_at": "2026-12-24T20:00:00+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "20:00",
-      "is_today": false
-    },
-    {
       "id": "3af83d2b9257",
       "title": "毎年恒例、サンタさんの追跡がスタート　NORADやグーグルなど",
       "url": "https://k-tai.watch.impress.co.jp/docs/news/2167823.html",
@@ -2387,23 +2829,6 @@
       "published_at": "2026-12-24T19:38:01+09:00",
       "published_date": "2026-12-24",
       "published_time": "19:38",
-      "is_today": false
-    },
-    {
-      "id": "0509abee9e96",
-      "title": "dカードの還元率が2027年1月から0.5％に半減　これまで通り1％還元を維持する方法は？",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/24/news088.html",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/24/cover_news088.jpg",
-      "summary": "2027年1月4日から通常のdカードの決済還元率が0.5％に半減して条件付きで年会費も発生する。ただし支払い方法をdカードに設定したd払いを活用すれば、引き続き合計1％の還元率を維持できる。2027年5月からは対象カードでのスマホのタッチ決済も1％還元の対象になるため使い方の見直しが重要だ。",
-      "summary_bullets": [
-        "2027年1月4日から通常のdカードの決済還元率が0.5％に半減して条件付きで年会費も発生する。ただし支払い方法をdカードに設定したd払いを活用すれば、引き続き合計1％の還元率を維持できる。2027年5月からは対象カードでのスマホのタッチ決済も1％還元の対象になるため使い方の見直しが重要だ。"
-      ],
-      "published_at": "2026-12-24T19:00:00+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "19:00",
       "is_today": false
     },
     {
@@ -2441,23 +2866,6 @@
       "is_today": false
     },
     {
-      "id": "fa4ad732718a",
-      "title": "OCNがサービス開始30周年　ドコモが記念キャンペーン、3000ポイント当たるチャンス",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/24/news087.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/24/l_asa_docomo_01.jpg",
-      "summary": "NTTドコモは、12月25日10時から「OCN30周年感謝祭」を実施。対象のOCNサービスを契約しているユーザーの中から抽選で30万人以上に最大3000ポイントのdポイント（期間／用途限定）を進呈する。",
-      "summary_bullets": [
-        "NTTドコモは、12月25日10時から「OCN30周年感謝祭」を実施。対象のOCNサービスを契約しているユーザーの中から抽選で30万人以上に最大3000ポイントのdポイント（期間／用途限定）を進呈する。"
-      ],
-      "published_at": "2026-12-24T18:40:00+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "18:40",
-      "is_today": false
-    },
-    {
       "id": "f489d674969a",
       "title": "気象庁、アップル子会社のiTunesとマイクロソフトに天気予報の業務許可",
       "url": "https://k-tai.watch.impress.co.jp/docs/news/2167794.html",
@@ -2492,23 +2900,6 @@
       "is_today": false
     },
     {
-      "id": "3c38fe8544a5",
-      "title": "Nextorage、モバイルモニターや半固体バッテリなどアクセサリ5製品",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2167780.html",
-      "media": "PC Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2167/780/01.jpg",
-      "summary": "Nextorageは、デジタル関連製品のブランド「N/U」から、モバイルモニター、USBメモリ、モバイルバッテリ、USB充電器の4カテゴリ5製品を12月24日より順次発売する。価格はいずれもオープンプライス。",
-      "summary_bullets": [
-        "Nextorageは、デジタル関連製品のブランド「N/U」から、モバイルモニター、USBメモリ、モバイルバッテリ、USB充電器の4カテゴリ5製品を12月24日より順次発売する。価格はいずれもオープンプライス。"
-      ],
-      "published_at": "2026-12-24T18:17:55+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "18:17",
-      "is_today": false
-    },
-    {
       "id": "1c350a25cdb4",
       "title": "SB C&S、SB OAI Japanのセキュリティ診断を再販へ 3つの診断メニューで基本合意、まず「侵入可否診断」から",
       "url": "https://ai.watch.impress.co.jp/docs/news/2167810.html",
@@ -2526,91 +2917,6 @@
       "is_today": false
     },
     {
-      "id": "759bd6943e21",
-      "title": "サンワサプライ、最大風速40m/sでノズルが4種類付属の電動エアダスター",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2167817.html",
-      "media": "PC Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2167/817/01.jpg",
-      "summary": "サンワサプライは12月24日、最大風速40m/sに対応し、4種類のノズルでさまざまな場所を掃除できるAC電源式の電動エアダスター「200-CDADE009」を発売した。直販価格は5,980円。",
-      "summary_bullets": [
-        "サンワサプライは12月24日、最大風速40m/sに対応し、4種類のノズルでさまざまな場所を掃除できるAC電源式の電動エアダスター「200-CDADE009」を発売した。直販価格は5,980円。"
-      ],
-      "published_at": "2026-12-24T18:02:07+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "18:02",
-      "is_today": false
-    },
-    {
-      "id": "19b3a51edcaa",
-      "title": "キャンペーン：動画編集ソフト「Filmora」の永続ライセンスが1,500円引き　年末年始セール　AIクレジットは最大1万7,500円OFF",
-      "url": "https://dc.watch.impress.co.jp/docs/news/campaign/2167802.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2167/802/01.png",
-      "summary": "株式会社ワンダーシェアーソフトウェアが、動画編集ソフト「Filmora」の年末年始セールを開始した。買い切り型の永続ライセンスのほか、年間プランや素材サービス、AI機能で使うクレジットをセール価格で購入できる。",
-      "summary_bullets": [
-        "株式会社ワンダーシェアーソフトウェアが、動画編集ソフト「Filmora」の年末年始セールを開始した。買い切り型の永続ライセンスのほか、年間プランや素材サービス、AI機能で使うクレジットをセール価格で購入できる。"
-      ],
-      "published_at": "2026-12-24T18:00:08+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "18:00",
-      "is_today": false
-    },
-    {
-      "id": "afa69c62cad1",
-      "title": "撮影での長距離移動に。後席まで届く巻き取り式ケーブル内蔵の9in1カーチャージャー",
-      "url": "https://dc.watch.impress.co.jp/docs/news/2167773.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2167/773/01.jpg",
-      "summary": "昌騰有限会社は12月24日（木）、カー用品・バイク用品ブランド「MAXWIN」より、9in1カーチャージャー「PCA38」を発売した。",
-      "summary_bullets": [
-        "昌騰有限会社は12月24日（木）、カー用品・バイク用品ブランド「MAXWIN」より、9in1カーチャージャー「PCA38」を発売した。"
-      ],
-      "published_at": "2026-12-24T17:45:00+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "17:45",
-      "is_today": false
-    },
-    {
-      "id": "a960f14d218b",
-      "title": "厚底でクッション性を高めたGORE-TEX採用の防水レザーブーツ　米国ブーツブランド「DANNER」の別注モデル",
-      "url": "https://dc.watch.impress.co.jp/docs/news/2167750.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2167/750/01.jpg",
-      "summary": "株式会社エービーシー・マート（ABC-MART）は、米国のブーツブランド「DANNER」の別注モデル2種類を12月26日（土）に発売する。",
-      "summary_bullets": [
-        "株式会社エービーシー・マート（ABC-MART）は、米国のブーツブランド「DANNER」の別注モデル2種類を12月26日（土）に発売する。"
-      ],
-      "published_at": "2026-12-24T17:33:11+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "17:33",
-      "is_today": false
-    },
-    {
-      "id": "a35565898438",
-      "title": "Y!mobileのSIMフリー「REDMI Note 17 Pro Max 5G」、期間限定で約5万円に【スマホお得情報】",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/24/news083.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/24/l_asa_sumaotoku_01.jpg",
-      "summary": "ソフトバンクは、Y!mobileオンラインストアで「REDMI Note 17 Pro Max 5G」を安価に販売中。通常8万16円のところ、回線とセットで購入すると2万9556円割引の5万460円となる。期間は2027年1月12日14時59分まで。",
-      "summary_bullets": [
-        "ソフトバンクは、Y!mobileオンラインストアで「REDMI Note 17 Pro Max 5G」を安価に販売中。通常8万16円のところ、回線とセットで購入すると2万9556円割引の5万460円となる。期間は2027年1月12日14時59分まで。"
-      ],
-      "published_at": "2026-12-24T17:13:00+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "17:13",
-      "is_today": false
-    },
-    {
       "id": "65c111e2d67b",
       "title": "KDDIがベトナムでオンライン専用プラン「dayup」を提供開始、日本人も使える“ベトナム版povo”",
       "url": "https://k-tai.watch.impress.co.jp/docs/news/2167356.html",
@@ -2621,23 +2927,6 @@
       "summary": "KDDIとKDDI Digital Lifeは24日、ベトナム郵便電気通信グループ（VNPT）と共同で、ベトナム市場向けの新モバイルブランド「dayup」（デイアップ）を12日に開始したと発表した。",
       "summary_bullets": [
         "KDDIとKDDI Digital Lifeは24日、ベトナム郵便電気通信グループ（VNPT）と共同で、ベトナム市場向けの新モバイルブランド「dayup」（デイアップ）を12日に開始したと発表した。"
-      ],
-      "published_at": "2026-12-24T17:00:00+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "17:00",
-      "is_today": false
-    },
-    {
-      "id": "ef48da8c022d",
-      "title": "povoのノウハウを海外へ輸出、ベトナムで新ブランド「dayup」登場　povo先行の新機能「グループプラン」も",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/24/news015.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/24/cover_news015.jpg",
-      "summary": "KDDIとKDDI Digital Lifeは、ベトナム郵便電気通信グループ（VNPT）と共同でオンライン専用のデジタルモバイルブランド「dayup」をベトナムで開始した。日本のpovoで培ったノウハウを生かし、アプリ完結の契約や30日プランと短期トッピングの組み合わせ、データ繰り越しなどを提供する。両社は同ブランドを新しい施策を迅速に試す「スピードボート」と位置付け、若年層の獲得と既存ブランドへの還元を目指す。",
-      "summary_bullets": [
-        "KDDIとKDDI Digital Lifeは、ベトナム郵便電気通信グループ（VNPT）と共同でオンライン専用のデジタルモバイルブランド「dayup」をベトナムで開始した。日本のpovoで培ったノウハウを生かし、アプリ完結の契約や30日プランと短期トッピングの組み合わせ、データ繰り越しなどを提供する。両社は同ブランドを新しい施策を迅速に試す「スピードボ..."
       ],
       "published_at": "2026-12-24T17:00:00+09:00",
       "published_date": "2026-12-24",
@@ -2713,57 +3002,6 @@
       "is_today": false
     },
     {
-      "id": "0b4e1b50b2b7",
-      "title": "楽天銀行、1年もの円定期預金の特別金利を年1.90％に引き上げ",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2167697.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/697/01.jpg",
-      "summary": "楽天銀行は21日、「円定期預金 冬のボーナスキャンペーン」で、1年ものの特別金利を年1.80％から年1.90％に引き上げたと発表した。12月19日～2027年2月19日の預け入れ分に適用する。",
-      "summary_bullets": [
-        "楽天銀行は21日、「円定期預金 冬のボーナスキャンペーン」で、1年ものの特別金利を年1.80％から年1.90％に引き上げたと発表した。12月19日～2027年2月19日の預け入れ分に適用する。"
-      ],
-      "published_at": "2026-12-24T16:34:48+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "16:34",
-      "is_today": false
-    },
-    {
-      "id": "7ebbeb53b4d9",
-      "title": "メルカリモバイルが2027年6月末でサービス終了　「市場環境の変化や利用状況を踏まえて」判断、約2年3カ月で幕",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/24/news081.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/24/cover_news081.jpg",
-      "summary": "メルカリはモバイルサービス「メルカリモバイル」を2027年6月30日に終了する。新規申し込みは2026年12月24日16時で終了し、電話番号の維持には同日までのMNP転出が必要だ。乗り換え先としてインターネットイニシアティブの「IIJmio」を案内し、初期事務手数料と3カ月間の月額料金を無料とする特典を用意する。",
-      "summary_bullets": [
-        "メルカリはモバイルサービス「メルカリモバイル」を2027年6月30日に終了する。新規申し込みは2026年12月24日16時で終了し、電話番号の維持には同日までのMNP転出が必要だ。乗り換え先としてインターネットイニシアティブの「IIJmio」を案内し、初期事務手数料と3カ月間の月額料金を無料とする特典を用意する。"
-      ],
-      "published_at": "2026-12-24T16:32:00+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "16:32",
-      "is_today": false
-    },
-    {
-      "id": "9df70c4d258e",
-      "title": "ニトリ、燃えにくい半固体電池を採用したモバイルバッテリー3タイプ発売　1990円から",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/24/news078.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/24/l_asa_nitori_01.jpg",
-      "summary": "ニトリは、ガジェットの新シリーズ「life+one」第1弾として燃えにくい半固体電池を採用したモバイルバッテリー3タイプを発売。基本のスタンダードタイプ、コンパクトタイプ、薄型ワイヤレスタイプで展開する。",
-      "summary_bullets": [
-        "ニトリは、ガジェットの新シリーズ「life+one」第1弾として燃えにくい半固体電池を採用したモバイルバッテリー3タイプを発売。基本のスタンダードタイプ、コンパクトタイプ、薄型ワイヤレスタイプで展開する。"
-      ],
-      "published_at": "2026-12-24T16:27:00+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "16:27",
-      "is_today": false
-    },
-    {
       "id": "c3ef758167b6",
       "title": "HKS、ドラッグレース車両「HKS DRAG R33 GT-R」を新東名 NEOPASA駿河湾沼津（下り）に展示",
       "url": "https://car.watch.impress.co.jp/docs/news/2167757.html",
@@ -2812,40 +3050,6 @@
       "published_at": "2026-12-24T16:07:07+09:00",
       "published_date": "2026-12-24",
       "published_time": "16:07",
-      "is_today": false
-    },
-    {
-      "id": "81052ff253ce",
-      "title": "エリクソン、6G契約は2032年に5億9000万件の予測　日本など先行導入の見込み",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2167712.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/712/100.jpg",
-      "summary": "エリクソンは、モバイル通信市場における世界の最新動向と2032年までの予測をまとめた「エリクソンモビリティレポート 2026年11月版」の日本語版を公開した。",
-      "summary_bullets": [
-        "エリクソンは、モバイル通信市場における世界の最新動向と2032年までの予測をまとめた「エリクソンモビリティレポート 2026年11月版」の日本語版を公開した。"
-      ],
-      "published_at": "2026-12-24T16:03:22+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "16:03",
-      "is_today": false
-    },
-    {
-      "id": "33809ed42792",
-      "title": "iPhone「古いiOSでは広告表示だけで感染する」恐れあり、その手法を整理する",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2167704.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/704/01.jpg",
-      "summary": "古いバージョンのiOSを使い続けるiPhoneで、リンクをタップせず広告を表示しただけで不正プログラムに感染する手口が確認されている。2026年、Googleや複数のセキュリティ企業が、こうした攻撃の仕組みや悪用されている脆弱性攻撃ツール群の調査結果を相次いで公表した。",
-      "summary_bullets": [
-        "古いバージョンのiOSを使い続けるiPhoneで、リンクをタップせず広告を表示しただけで不正プログラムに感染する手口が確認されている。2026年、Googleや複数のセキュリティ企業が、こうした攻撃の仕組みや悪用されている脆弱性攻撃ツール群の調査結果を相次いで公表した。"
-      ],
-      "published_at": "2026-12-24T15:53:23+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "15:53",
       "is_today": false
     },
     {
@@ -3002,40 +3206,6 @@
       "is_today": false
     },
     {
-      "id": "aaa97e4c075e",
-      "title": "18.5型の大画面で実売3万円切り！　縦置きにも対応するユニークのモバイルディスプレイ「UQ-PM185Q」を試す",
-      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/24/news022.html",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://image.itmedia.co.jp/pcuser/articles/2612/24/cover_news022.jpg",
-      "summary": "ユニークの「UQ-PM185Q」は、18.5型の大画面を備えたモバイルディスプレイだ。14型／15.6型モデルの姉妹機という位置付けながら、直付けのスタンドやリフレッシュレート100Hz、sRGB 100％など、外見も仕様も大きく異なる。実売3万円を切る本製品の使い勝手を検証した。",
-      "summary_bullets": [
-        "ユニークの「UQ-PM185Q」は、18.5型の大画面を備えたモバイルディスプレイだ。14型／15.6型モデルの姉妹機という位置付けながら、直付けのスタンドやリフレッシュレート100Hz、sRGB 100％など、外見も仕様も大きく異なる。実売3万円を切る本製品の使い勝手を検証した。"
-      ],
-      "published_at": "2026-12-24T14:00:00+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "14:00",
-      "is_today": false
-    },
-    {
-      "id": "38ebc815c6a1",
-      "title": "ソフトバンク、聴覚障害のある社員に「スマートグラス」配布　“わずか2カ月”で実装できたワケ",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/24/news053.html",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://image.itmedia.co.jp/business/articles/2612/24/cover_news053.jpg",
-      "summary": "ソフトバンクは聴覚障害のある従業員132人にスマートグラスを配布した。プロジェクト発足から2カ月間でスマホアプリを独自に開発し、セキュリティ面などの壁を乗り越え、実装にいたったという。",
-      "summary_bullets": [
-        "ソフトバンクは聴覚障害のある従業員132人にスマートグラスを配布した。プロジェクト発足から2カ月間でスマホアプリを独自に開発し、セキュリティ面などの壁を乗り越え、実装にいたったという。"
-      ],
-      "published_at": "2026-12-24T13:50:00+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "13:50",
-      "is_today": false
-    },
-    {
       "id": "e00b2f182ca3",
       "title": "ispec、生成AIと電子カルテの標準連携API協議に参画 デジタル庁開催の「病院情報システム等の刷新に向けた協議会」",
       "url": "https://ai.watch.impress.co.jp/docs/news/2167686.html",
@@ -3070,23 +3240,6 @@
       "is_today": false
     },
     {
-      "id": "073cd8f98a31",
-      "title": "ソフトバンク、スペースXと「Starlink Mobile V2」活用で契約　2027年末までに高速データ通信など提供へ",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/24/news071.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/24/l_asa_SB_01.jpg",
-      "summary": "ソフトバンクは、スペースXと次世代衛星「Starlink Mobile V2」の活用に関する契約を締結。「Starlink Mobile V2」の国内商用展開が開始され次第、2027年末までに高速データ通信や音声通話などの対応を進めていく。",
-      "summary_bullets": [
-        "ソフトバンクは、スペースXと次世代衛星「Starlink Mobile V2」の活用に関する契約を締結。「Starlink Mobile V2」の国内商用展開が開始され次第、2027年末までに高速データ通信や音声通話などの対応を進めていく。"
-      ],
-      "published_at": "2026-12-24T13:26:00+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "13:26",
-      "is_today": false
-    },
-    {
       "id": "9d9f26739194",
       "title": "ソフトクリーム家電、ニトリ巨大クッションに注目【年間アクセスランキング・ニュース編】",
       "url": "https://kaden.watch.impress.co.jp/docs/column_special/nenmatsu/2167349.html",
@@ -3118,210 +3271,6 @@
       "published_at": "2026-12-24T12:57:35+09:00",
       "published_date": "2026-12-24",
       "published_time": "12:57",
-      "is_today": false
-    },
-    {
-      "id": "d067823ae074",
-      "title": "ホシノインパル、「エルグランド」「フェアレディZ」「キックス」の新作エアロ装着車を東京オートサロン2027で初披露",
-      "url": "https://car.watch.impress.co.jp/docs/news/2167645.html",
-      "media": "Car Watch",
-      "genre": "car",
-      "genre_name": "自動車・モビリティ",
-      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2167/645/05.jpg",
-      "summary": "ホシノインパルは12月24日、「東京オートサロン2027」（幕張メッセ：2027年1月15日～17日開催）の出展概要を発表。会場では、新型「エルグランド」（E53）、「フェアレディZ」（RZ34 マイナーチェンジ後モデル）、新型「キックス」（P16）の新作エアロダイナミクスシステム装着車3モデルが初披露される。",
-      "summary_bullets": [
-        "ホシノインパルは12月24日、「東京オートサロン2027」（幕張メッセ：2027年1月15日～17日開催）の出展概要を発表。会場では、新型「エルグランド」（E53）、「フェアレディZ」（RZ34 マイナーチェンジ後モデル）、新型「キックス」（P16）の新作エアロダイナミクスシステム装着車3モデルが初披露される。"
-      ],
-      "published_at": "2026-12-24T12:51:29+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "12:51",
-      "is_today": false
-    },
-    {
-      "id": "9a9c2c38512b",
-      "title": "アトムとルネサスがMOU締結、国産ロボの半導体開発と現場活用",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2167643.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2167/643/0.jpg",
-      "summary": "アトムとルネサス エレクトロニクスは12月24日、ヒューマノイドロボット向け半導体の開発、および半導体製造現場でのヒューマノイドロボットの活用に向けた協業に関する基本合意書（MOU）を締結した。",
-      "summary_bullets": [
-        "アトムとルネサス エレクトロニクスは12月24日、ヒューマノイドロボット向け半導体の開発、および半導体製造現場でのヒューマノイドロボットの活用に向けた協業に関する基本合意書（MOU）を締結した。"
-      ],
-      "published_at": "2026-12-24T12:31:42+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "12:31",
-      "is_today": false
-    },
-    {
-      "id": "d20d055ddf8d",
-      "title": "12月25日夜から日本海側を中心に大雪のおそれ NEXCO東日本は関越道、上信越道、磐越道の山間部や北陸道での走行に注意喚起",
-      "url": "https://car.watch.impress.co.jp/docs/news/2167632.html",
-      "media": "Car Watch",
-      "genre": "car",
-      "genre_name": "自動車・モビリティ",
-      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2167/632/001.jpg",
-      "summary": "NEXCO東日本（東日本高速道路）は12月23日17時、12月25日夜から日本海側を中心に大雪が見込まれ、降雪状況によっては高速道路が通行止めになる可能性があると発表した。NEXCO中日本（中日本高速道路）も12月23日12時時点の情報として、12月26日にかけて東名高速道路や中央自動車道、北陸自動車道などで雪が予想される区間と時間帯を公表しており、両社は出発前に最新の気象予報と道路交通情報を確認するよう呼びかけている。",
-      "summary_bullets": [
-        "NEXCO東日本（東日本高速道路）は12月23日17時、12月25日夜から日本海側を中心に大雪が見込まれ、降雪状況によっては高速道路が通行止めになる可能性があると発表した。NEXCO中日本（中日本高速道路）も12月23日12時時点の情報として、12月26日にかけて東名高速道路や中央自動車道、北陸自動車道などで雪が予想される区間と時間帯を公表しており、両..."
-      ],
-      "published_at": "2026-12-24T12:28:16+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "12:28",
-      "is_today": false
-    },
-    {
-      "id": "d9cc79998a2c",
-      "title": "トムス、「挑戦は、ここから始まる」をテーマにスペシャルカーを東京オートサロン2027で公開",
-      "url": "https://car.watch.impress.co.jp/docs/news/2167610.html",
-      "media": "Car Watch",
-      "genre": "car",
-      "genre_name": "自動車・モビリティ",
-      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2167/610/001.jpg",
-      "summary": "トムスは12月24日、「東京オートサロン2027」（幕張メッセ：2027年1月15日～17日開催）の出展概要を発表。今回の出展テーマ「Challenge Starts Here. ～挑戦は、ここから始まる～」を象徴するスペシャルカー1台を公開予定であることを明らかにした。",
-      "summary_bullets": [
-        "トムスは12月24日、「東京オートサロン2027」（幕張メッセ：2027年1月15日～17日開催）の出展概要を発表。今回の出展テーマ「Challenge Starts Here. ～挑戦は、ここから始まる～」を象徴するスペシャルカー1台を公開予定であることを明らかにした。"
-      ],
-      "published_at": "2026-12-24T12:06:08+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "12:06",
-      "is_today": false
-    },
-    {
-      "id": "a1b03baa88ca",
-      "title": "ちいかわのルームライト　むちゃでか30cm",
-      "url": "https://kaden.watch.impress.co.jp/docs/news/2167366.html",
-      "media": "家電 Watch",
-      "genre": "appliance",
-      "genre_name": "家電・ライフ",
-      "thumbnail": "https://kaden.watch.impress.co.jp/img/kdw/list/2167/366/001.jpg",
-      "summary": "シー・シー・ピーは、キャラクター家電ブランド「きゃらニクス」から、「ちいかわ」のキャラクターをモチーフにしたシリコンライトを12月下旬に発売する。「むちゃでかシリコンライト ちいかわ」、「むちゃでかシリコンライト ハチワレ」、「むちゃでかシリコンライト うさぎ」の3種類をラインナップ。価格は各12,800円。",
-      "summary_bullets": [
-        "シー・シー・ピーは、キャラクター家電ブランド「きゃらニクス」から、「ちいかわ」のキャラクターをモチーフにしたシリコンライトを12月下旬に発売する。「むちゃでかシリコンライト ちいかわ」、「むちゃでかシリコンライト ハチワレ」、「むちゃでかシリコンライト うさぎ」の3種類をラインナップ。価格は各12,800円。"
-      ],
-      "published_at": "2026-12-24T12:04:00+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "12:04",
-      "is_today": false
-    },
-    {
-      "id": "201b9aed2269",
-      "title": "ASUS、CES2027に向けROGの有機ELゲーミングモニター新ラインアップ発表",
-      "url": "https://car.watch.impress.co.jp/docs/news/2167575.html",
-      "media": "Car Watch",
-      "genre": "car",
-      "genre_name": "自動車・モビリティ",
-      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2167/575/07.jpg",
-      "summary": "ASUSは12月22日（現地時間）、「CES 2027」に向け、ゲーミングブランドROG（Republic of Gamers）から有機EL（OLED）ゲーミングモニターの新ラインアップ5モデルを発表した。フラグシップの「ROG Swift OLED PG32UCDN」はグローバルで2027年第1四半期初頭に発売予定。日本国内における発売時期および価格は未定。",
-      "summary_bullets": [
-        "ASUSは12月22日（現地時間）、「CES 2027」に向け、ゲーミングブランドROG（Republic of Gamers）から有機EL（OLED）ゲーミングモニターの新ラインアップ5モデルを発表した。フラグシップの「ROG Swift OLED PG32UCDN」はグローバルで2027年第1四半期初頭に発売予定。日本国内における発売時期および価格..."
-      ],
-      "published_at": "2026-12-24T11:34:47+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "11:34",
-      "is_today": false
-    },
-    {
-      "id": "99b6e0da5fa9",
-      "title": "30代隠れ肥満女、ゴールドジムに行く【私の2026】",
-      "url": "https://kaden.watch.impress.co.jp/docs/column_special/nenmatsu/2165879.html",
-      "media": "家電 Watch",
-      "genre": "appliance",
-      "genre_name": "家電・ライフ",
-      "thumbnail": "https://kaden.watch.impress.co.jp/img/kdw/list/2165/879/1.jpg",
-      "summary": "ジムでちょっといい体組成計にのったら「隠れ肥満」と指摘されました。お腹まわりにまるでウエストポーチのようにまとわりついた脂肪に気付かないわけはありませんでしたが、文字にして目の前に突き付けられると堪えるものがあり、本格的にダイエットすることを決心。",
-      "summary_bullets": [
-        "ジムでちょっといい体組成計にのったら「隠れ肥満」と指摘されました。お腹まわりにまるでウエストポーチのようにまとわりついた脂肪に気付かないわけはありませんでしたが、文字にして目の前に突き付けられると堪えるものがあり、本格的にダイエットすることを決心。"
-      ],
-      "published_at": "2026-12-24T11:04:00+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "11:04",
-      "is_today": false
-    },
-    {
-      "id": "c42f1d0053e5",
-      "title": "AI英語学習アプリ「Epop」、最大59％OFFの大感謝祭セールを開催",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2167541.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2167/541/00.jpg",
-      "summary": "EpopSoftは、Android/iOS用AI英語学習アプリ「Epop」において、セール「日本100万ダウンロード突破記念 大感謝祭」を12月24日より2027年1月10日まで開催する。",
-      "summary_bullets": [
-        "EpopSoftは、Android/iOS用AI英語学習アプリ「Epop」において、セール「日本100万ダウンロード突破記念 大感謝祭」を12月24日より2027年1月10日まで開催する。"
-      ],
-      "published_at": "2026-12-24T10:42:20+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "10:42",
-      "is_today": false
-    },
-    {
-      "id": "0911c6735263",
-      "title": "10万円台の手のひらサイズPCでソフトシンセ200基が同時に鳴る！Core Ultra 9搭載のGEEKOM IT13 MaxをCubaseで検証",
-      "url": "https://www.dtmstation.com/archives/82923.html",
-      "media": "DTMステーション",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://www.dtmstation.com/wp-content/uploads/2026/12/DSC_9079.jpg",
-      "summary": "前回はAMD Ryzen AI 9 HX 470を搭載したGEEKOMのフラッグシップ機、A9 Maxを紹介しましたが、今回取り上げるのは同じGEEKOMのIntel系ミニPC、IT13 Maxです。CPUはIntel […]",
-      "summary_bullets": [
-        "前回はAMD Ryzen AI 9 HX 470を搭載したGEEKOMのフラッグシップ機、A9 Maxを紹介しましたが、今回取り上げるのは同じGEEKOMのIntel系ミニPC、IT13 Maxです。CPUはIntel […]"
-      ],
-      "published_at": "2026-12-24T10:19:59+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "10:19",
-      "is_today": false
-    },
-    {
-      "id": "c8b2aa46bdd0",
-      "title": "三栄、レースシーンで磨かれるクルマたちに技術的な視点からせまる「Motorsportのテクノロジー 2026-2027」",
-      "url": "https://car.watch.impress.co.jp/docs/news/2167440.html",
-      "media": "Car Watch",
-      "genre": "car",
-      "genre_name": "自動車・モビリティ",
-      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2167/440/001.jpg",
-      "summary": "三栄は、「Motorsportのテクノロジー 2026-2027」を12月25日に発売する。価格は2500円＋税。",
-      "summary_bullets": [
-        "三栄は、「Motorsportのテクノロジー 2026-2027」を12月25日に発売する。価格は2500円＋税。"
-      ],
-      "published_at": "2026-12-24T10:10:00+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "10:10",
-      "is_today": false
-    },
-    {
-      "id": "6b2b7dd64d9a",
-      "title": "家電大賞 2026-2027中間速報、暫定1位発表! 家電が当たる読者投票1/4まで",
-      "url": "https://kaden.watch.impress.co.jp/docs/column_special/2166807.html",
-      "media": "家電 Watch",
-      "genre": "appliance",
-      "genre_name": "家電・ライフ",
-      "thumbnail": "https://kaden.watch.impress.co.jp/img/kdw/list/2166/807/top2026logo.jpg",
-      "summary": "家電と暮らしの情報サイト「家電 Watch」と、モノトレンド情報誌「GetNavi」(ワン・パブリッシング)が共同で開催している、「家電大賞 2026-2027」の中間結果が決定しました。現時点での各部門賞を1位から3位まで発表します。",
-      "summary_bullets": [
-        "家電と暮らしの情報サイト「家電 Watch」と、モノトレンド情報誌「GetNavi」(ワン・パブリッシング)が共同で開催している、「家電大賞 2026-2027」の中間結果が決定しました。現時点での各部門賞を1位から3位まで発表します。"
-      ],
-      "published_at": "2026-12-24T10:00:00+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "10:00",
-      "is_today": false
-    },
-    {
-      "id": "a927308914c9",
-      "title": "ゲンブ、日産「キャラバン（E26）」の乗り心地を向上する「チューンドリーフスプリング」",
-      "url": "https://car.watch.impress.co.jp/docs/news/2167509.html",
-      "media": "Car Watch",
-      "genre": "car",
-      "genre_name": "自動車・モビリティ",
-      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2167/509/006.jpg",
-      "summary": "ムーンフェイスは、足まわりチューニングパーツブランド「Genb（ゲンブ：玄武）」から、日産自動車「キャラバン（E26）」の乗り心地を向上する新製品「チューンドリーフスプリング」を発売した。価格は15万7300円。",
-      "summary_bullets": [
-        "ムーンフェイスは、足まわりチューニングパーツブランド「Genb（ゲンブ：玄武）」から、日産自動車「キャラバン（E26）」の乗り心地を向上する新製品「チューンドリーフスプリング」を発売した。価格は15万7300円。"
-      ],
-      "published_at": "2026-12-24T09:42:40+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "09:42",
       "is_today": false
     }
   ]
