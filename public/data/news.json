@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-26T00:54:46.384134+09:00",
-  "generated_at_formatted": "2026/12/26 00:54",
+  "generated_at": "2026-12-26T06:25:53.549621+09:00",
+  "generated_at_formatted": "2026/12/26 06:25",
   "target_date": "2026-12-26",
   "yesterday_date": "2026-12-25",
-  "total_articles": 190,
+  "total_articles": 166,
   "today_articles_count": 0,
   "genres": [
     {
       "id": "all",
       "name": "すべて",
-      "count": 190
+      "count": 166
     },
     {
       "id": "tech",
       "name": "テクノロジー・AI",
-      "count": 79
+      "count": 70
     },
     {
       "id": "mobile",
       "name": "モバイル・通信",
-      "count": 41
+      "count": 38
     },
     {
       "id": "camera",
@@ -29,17 +29,17 @@
     {
       "id": "music",
       "name": "音楽・DJ",
-      "count": 17
+      "count": 15
     },
     {
       "id": "car",
       "name": "自動車・モビリティ",
-      "count": 20
+      "count": 13
     },
     {
       "id": "appliance",
       "name": "家電・ライフ",
-      "count": 13
+      "count": 10
     }
   ],
   "articles": [
@@ -249,7 +249,7 @@
     },
     {
       "id": "a9801a0bd19f",
-      "title": "富士通、量子時代の暗号解読リスクへ備えるPQC移行計画を策定",
+      "title": "富士通、量子時代の暗号解読リスクに備えるPQC移行計画を策定",
       "url": "https://ai.watch.impress.co.jp/docs/news/2168264.html",
       "media": "AI Watch",
       "genre": "tech",
@@ -2863,414 +2863,6 @@
       "published_at": "2026-12-24T18:43:21+09:00",
       "published_date": "2026-12-24",
       "published_time": "18:43",
-      "is_today": false
-    },
-    {
-      "id": "f489d674969a",
-      "title": "気象庁、アップル子会社のiTunesとマイクロソフトに天気予報の業務許可",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2167794.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/794/01.jpg",
-      "summary": "気象庁は24日、アップルの子会社であるiTunesと、米マイクロソフトに対し、天気予報を行うための「予報業務許可」を出した。気象庁のWebサイトに掲載されている「予報業務許可事業者の一覧」に、両社の名称が追加されている。",
-      "summary_bullets": [
-        "気象庁は24日、アップルの子会社であるiTunesと、米マイクロソフトに対し、天気予報を行うための「予報業務許可」を出した。気象庁のWebサイトに掲載されている「予報業務許可事業者の一覧」に、両社の名称が追加されている。"
-      ],
-      "published_at": "2026-12-24T18:23:28+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "18:23",
-      "is_today": false
-    },
-    {
-      "id": "0fcc530fcedb",
-      "title": "LG、Core Ultra 7 355またはRyzen AI 7 450の軽量薄型16/17型ノートPC",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2167821.html",
-      "media": "PC Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2167/821/01.jpg",
-      "summary": "LGエレクトロニクス・ジャパンは、モバイルノートPC「LG gram Pro」シリーズの新モデルとして、CPUにCore Ultra 7 355を搭載した16型/17型の「16Z90U-GU89J」/「17Z90U-GU89J」と、Ryzen AI 7 450を搭載した16型の「16Z95U-GU89J」の計3機種を2027年1月中旬より順次発売する。価格はいずれもオープンプライス。",
-      "summary_bullets": [
-        "LGエレクトロニクス・ジャパンは、モバイルノートPC「LG gram Pro」シリーズの新モデルとして、CPUにCore Ultra 7 355を搭載した16型/17型の「16Z90U-GU89J」/「17Z90U-GU89J」と、Ryzen AI 7 450を搭載した16型の「16Z95U-GU89J」の計3機種を2027年1月中旬より順次発売する。..."
-      ],
-      "published_at": "2026-12-24T18:18:14+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "18:18",
-      "is_today": false
-    },
-    {
-      "id": "1c350a25cdb4",
-      "title": "SB C&S、SB OAI Japanのセキュリティ診断を再販へ 3つの診断メニューで基本合意、まず「侵入可否診断」から",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2167810.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2167/810/00.jpg",
-      "summary": "SB OAI JapanとSB C&Sは12月24日、SB OAI Japanのサイバーセキュリティ対策サービス「Patching as a Service（PaaS）」の診断メニューについて、再販に向けた協業で基本合意したと発表した。まず「侵入可否診断」を対象に、SB C&Sの販売ネットワークを通じて提供する体制を整える。",
-      "summary_bullets": [
-        "SB OAI JapanとSB C&Sは12月24日、SB OAI Japanのサイバーセキュリティ対策サービス「Patching as a Service（PaaS）」の診断メニューについて、再販に向けた協業で基本合意したと発表した。まず「侵入可否診断」を対象に、SB C&Sの販売ネットワークを通じて提供する体制を整える。"
-      ],
-      "published_at": "2026-12-24T18:02:42+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "18:02",
-      "is_today": false
-    },
-    {
-      "id": "65c111e2d67b",
-      "title": "KDDIがベトナムでオンライン専用プラン「dayup」を提供開始、日本人も使える“ベトナム版povo”",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2167356.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/356/cont1000.jpg",
-      "summary": "KDDIとKDDI Digital Lifeは24日、ベトナム郵便電気通信グループ（VNPT）と共同で、ベトナム市場向けの新モバイルブランド「dayup」（デイアップ）を12日に開始したと発表した。",
-      "summary_bullets": [
-        "KDDIとKDDI Digital Lifeは24日、ベトナム郵便電気通信グループ（VNPT）と共同で、ベトナム市場向けの新モバイルブランド「dayup」（デイアップ）を12日に開始したと発表した。"
-      ],
-      "published_at": "2026-12-24T17:00:00+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "17:00",
-      "is_today": false
-    },
-    {
-      "id": "253db9626187",
-      "title": "iZotope RXの対抗馬が大幅進化！AIノイズ除去からステム分離、マスタリングまでこなすAcoustica 8の実力",
-      "url": "https://www.dtmstation.com/archives/82805.html",
-      "media": "DTMステーション",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://www.dtmstation.com/wp-content/uploads/2026/12/acoustica8_main_l.jpg",
-      "summary": "iZotope RXの対抗馬として日本に上陸した、Acon Digitalのオーディオエディタ、Acoustica。そのAcousticaが2026年9月にメジャーバージョンアップし、Acoustica 8となって登場し […]",
-      "summary_bullets": [
-        "iZotope RXの対抗馬として日本に上陸した、Acon Digitalのオーディオエディタ、Acoustica。そのAcousticaが2026年9月にメジャーバージョンアップし、Acoustica 8となって登場し […]"
-      ],
-      "published_at": "2026-12-24T16:59:27+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "16:59",
-      "is_today": false
-    },
-    {
-      "id": "68c9f99e7a9f",
-      "title": "ボーカルのオートメーションを最短で仕上げる！ YAMAHA CC1｜それ、CC1で。#01",
-      "url": "https://sleepfreaks-dtm.com/sore-cc1-de/yamaha-cc1-volume-automation/",
-      "media": "Sleepfreaks",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://sleepfreaks-dtm.com/wordpress/wp-content/uploads/2026/12/f58ef55ff886a2ecbe5263e6155c1183.jpg?type=original",
-      "summary": "ボーカルの語尾が伴奏に埋もれる時に、YAMAHA CC1のフェーダーで音量を調整する方法を解説します。 Cubase Pro 16での書き込みから、タッチモードでの部分修正、リダクションレベルによるポイントの違いまで、実機と画面を見比べながら確認できます。",
-      "summary_bullets": [
-        "ボーカルの語尾が伴奏に埋もれる時に、YAMAHA CC1のフェーダーで音量を調整する方法を解説します。 Cubase Pro 16での書き込みから、タッチモードでの部分修正、リダクションレベルによるポイントの違いまで、実機と画面を見比べながら確認できます。"
-      ],
-      "published_at": "2026-12-24T16:55:55+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "16:55",
-      "is_today": false
-    },
-    {
-      "id": "c988d15c8366",
-      "title": "ランクルBASE、SCION BY TOYOTAのコンセプトモデル「SxS Concept」を東京オートサロン2027で日本初公開",
-      "url": "https://car.watch.impress.co.jp/docs/news/2167767.html",
-      "media": "Car Watch",
-      "genre": "car",
-      "genre_name": "自動車・モビリティ",
-      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2167/767/001.jpg",
-      "summary": "トヨタ自動車が運営するランクルBASEは12月24日、幕張メッセで2027年1月15日～17日に開催される「東京オートサロン 2027」に出展すると発表した。",
-      "summary_bullets": [
-        "トヨタ自動車が運営するランクルBASEは12月24日、幕張メッセで2027年1月15日～17日に開催される「東京オートサロン 2027」に出展すると発表した。"
-      ],
-      "published_at": "2026-12-24T16:39:56+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "16:39",
-      "is_today": false
-    },
-    {
-      "id": "34c0b05960dc",
-      "title": "「メルカリモバイル」サービス終了へ",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2167771.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/771/cont0.jpg",
-      "summary": "メルカリは24日、MVNOサービス「メルカリモバイル」を2027年6月30日をもって終了すると発表した。新規契約受付はすでに終了している。",
-      "summary_bullets": [
-        "メルカリは24日、MVNOサービス「メルカリモバイル」を2027年6月30日をもって終了すると発表した。新規契約受付はすでに終了している。"
-      ],
-      "published_at": "2026-12-24T16:34:50+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "16:34",
-      "is_today": false
-    },
-    {
-      "id": "c3ef758167b6",
-      "title": "HKS、ドラッグレース車両「HKS DRAG R33 GT-R」を新東名 NEOPASA駿河湾沼津（下り）に展示",
-      "url": "https://car.watch.impress.co.jp/docs/news/2167757.html",
-      "media": "Car Watch",
-      "genre": "car",
-      "genre_name": "自動車・モビリティ",
-      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2167/757/003.jpg",
-      "summary": "エッチ・ケー・エス（HKS）は2026年12月23日～2027年3月31日（予定）の期間、新東名高速道路のNEOPASA駿河湾沼津（下り・名古屋方面）にて、ドラッグレース車両「HKS DRAG R33 GT-R」の展示を実施する。",
-      "summary_bullets": [
-        "エッチ・ケー・エス（HKS）は2026年12月23日～2027年3月31日（予定）の期間、新東名高速道路のNEOPASA駿河湾沼津（下り・名古屋方面）にて、ドラッグレース車両「HKS DRAG R33 GT-R」の展示を実施する。"
-      ],
-      "published_at": "2026-12-24T16:18:18+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "16:18",
-      "is_today": false
-    },
-    {
-      "id": "27efa3ded0c3",
-      "title": "BBIXら3社、自然言語で設定可能な音声AI「rusubot.ai」を提供開始",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2167749.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2167/749/0.jpg",
-      "summary": "BBIXは、BBSakura NetworksおよびS and BTS Globalと連携し、電話対応をAIで支援する音声AIサービス「rusubot.ai（るすぼっと・えーあい）」の提供を12月24日に開始した。企業や自治体が抱える人手不足や営業時間外、多言語での電話対応といった課題の解決に向けたサービスとなる。",
-      "summary_bullets": [
-        "BBIXは、BBSakura NetworksおよびS and BTS Globalと連携し、電話対応をAIで支援する音声AIサービス「rusubot.ai（るすぼっと・えーあい）」の提供を12月24日に開始した。企業や自治体が抱える人手不足や営業時間外、多言語での電話対応といった課題の解決に向けたサービスとなる。"
-      ],
-      "published_at": "2026-12-24T16:12:20+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "16:12",
-      "is_today": false
-    },
-    {
-      "id": "be98be5257da",
-      "title": "Sky、サイバー攻撃に有効な「多層防御」を解説するオンラインセミナーを1月に開催",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2167730.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2167/730/00.jpg",
-      "summary": "Skyは、随時開催している「SKYSEA Client View 限定ライブ オンラインセミナー」（受講費無料）の2027年1月開催分を発表した。2027年1月14日と1月20日に開催される。",
-      "summary_bullets": [
-        "Skyは、随時開催している「SKYSEA Client View 限定ライブ オンラインセミナー」（受講費無料）の2027年1月開催分を発表した。2027年1月14日と1月20日に開催される。"
-      ],
-      "published_at": "2026-12-24T16:07:07+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "16:07",
-      "is_today": false
-    },
-    {
-      "id": "38d399936abc",
-      "title": "ダイハツ、東京オートサロン2027出展概要 「わたしにダイハツメイ博」をテーマに“感謝とおもろさ・元気さ”を表現",
-      "url": "https://car.watch.impress.co.jp/docs/news/2167729.html",
-      "media": "Car Watch",
-      "genre": "car",
-      "genre_name": "自動車・モビリティ",
-      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2167/729/001.jpg",
-      "summary": "ダイハツ工業は12月24日、幕張メッセ（千葉県千葉市美浜区）で2027年1月15日～17日に開催される「東京オートサロン2027」をグループ一丸となって盛り上げるべく、トヨタ自動車と共に北ホールに出展すると発表した。",
-      "summary_bullets": [
-        "ダイハツ工業は12月24日、幕張メッセ（千葉県千葉市美浜区）で2027年1月15日～17日に開催される「東京オートサロン2027」をグループ一丸となって盛り上げるべく、トヨタ自動車と共に北ホールに出展すると発表した。"
-      ],
-      "published_at": "2026-12-24T15:51:30+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "15:51",
-      "is_today": false
-    },
-    {
-      "id": "e53095411996",
-      "title": "工事不要のポスト一体型宅配ボックス　3cm厚のメール便も入る",
-      "url": "https://kaden.watch.impress.co.jp/docs/news/2167633.html",
-      "media": "家電 Watch",
-      "genre": "appliance",
-      "genre_name": "家電・ライフ",
-      "thumbnail": "https://kaden.watch.impress.co.jp/img/kdw/list/2167/633/1.jpg",
-      "summary": "コメリは、「K+BUILD ポスト一体型宅配ボックス」を発売した。価格は19,800円。",
-      "summary_bullets": [
-        "コメリは、「K+BUILD ポスト一体型宅配ボックス」を発売した。価格は19,800円。"
-      ],
-      "published_at": "2026-12-24T15:04:00+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "15:04",
-      "is_today": false
-    },
-    {
-      "id": "498980f88a7d",
-      "title": "小糸製作所、JAXAと月面探査用有人与圧ローバー向けLiDARの試作に着手 2030年代前半の月面探査ミッション投入を目指す",
-      "url": "https://car.watch.impress.co.jp/docs/news/2167680.html",
-      "media": "Car Watch",
-      "genre": "car",
-      "genre_name": "自動車・モビリティ",
-      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2167/680/01.jpg",
-      "summary": "小糸製作所は12月24日、JAXA（宇宙航空研究開発機構）と月面探査用有人与圧ローバー向けLiDARの開発に係る契約を締結したと発表した。",
-      "summary_bullets": [
-        "小糸製作所は12月24日、JAXA（宇宙航空研究開発機構）と月面探査用有人与圧ローバー向けLiDARの開発に係る契約を締結したと発表した。"
-      ],
-      "published_at": "2026-12-24T14:40:21+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "14:40",
-      "is_today": false
-    },
-    {
-      "id": "7ebbb96084cd",
-      "title": "AIロボット「ugo mini」、設備点検で自律巡回とAI読取を本格運用",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2167700.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2167/700/0.jpg",
-      "summary": "ugoは、丸の内熱供給およびTMESが大町プレイスビル内の大手町プレイスサブプラントで開始するAIロボット「ugo mini」の本格運用に、技術協力として参画したと発表した。",
-      "summary_bullets": [
-        "ugoは、丸の内熱供給およびTMESが大町プレイスビル内の大手町プレイスサブプラントで開始するAIロボット「ugo mini」の本格運用に、技術協力として参画したと発表した。"
-      ],
-      "published_at": "2026-12-24T14:32:04+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "14:32",
-      "is_today": false
-    },
-    {
-      "id": "37cf5d4513cf",
-      "title": "AI経営管理システム「kpiee」AIも人も操作履歴を記録するオプションを導入",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2167703.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2167/703/0201.jpg",
-      "summary": "データXは、AI経営管理システム「kpiee」において、ユーザーやAIによる経営データの操作履歴を記録し、管理者がいつでも確認・出力できる新たなオプション機能「監査ログ」の提供を開始した。",
-      "summary_bullets": [
-        "データXは、AI経営管理システム「kpiee」において、ユーザーやAIによる経営データの操作履歴を記録し、管理者がいつでも確認・出力できる新たなオプション機能「監査ログ」の提供を開始した。"
-      ],
-      "published_at": "2026-12-24T14:22:30+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "14:22",
-      "is_today": false
-    },
-    {
-      "id": "7659282b1ed8",
-      "title": "Codexでゲームを作れる携帯ゲーム機「ModRetro Chromatic: Codex Edition」を購入してみた！",
-      "url": "https://ai.watch.impress.co.jp/docs/review/2167658.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2167/658/0100.jpg",
-      "summary": "今年開催されたOpenAIの開発者カンファレンス「OpenAI DevDay 2026」においてサプライズで配布され、会場でゲームを作り始める人までいたとかいないとか……というわけで、俺的に大いに話題になったゲームボーイ互換の携帯ゲーム機「ModRetro Chromatic: Codex Edition」。",
-      "summary_bullets": [
-        "今年開催されたOpenAIの開発者カンファレンス「OpenAI DevDay 2026」においてサプライズで配布され、会場でゲームを作り始める人までいたとかいないとか……というわけで、俺的に大いに話題になったゲームボーイ互換の携帯ゲーム機「ModRetro Chromatic: Codex Edition」。"
-      ],
-      "published_at": "2026-12-24T14:20:43+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "14:20",
-      "is_today": false
-    },
-    {
-      "id": "231c9f3d637b",
-      "title": "トヨタ、「セリカ」のWRC参戦車を東京オートサロン2027で世界初公開",
-      "url": "https://car.watch.impress.co.jp/docs/news/2167695.html",
-      "media": "Car Watch",
-      "genre": "car",
-      "genre_name": "自動車・モビリティ",
-      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2167/695/001.jpg",
-      "summary": "GAZOO Racing（GR）は12月24日、2027年シーズンのWRC（FIA世界ラリー選手権）にTOYOTA RACINGから参戦する「GR Celica Rally1」を「東京オートサロン2027」（幕張メッセ：2027年1月15日〜17日開催）で世界初公開すると発表した。",
-      "summary_bullets": [
-        "GAZOO Racing（GR）は12月24日、2027年シーズンのWRC（FIA世界ラリー選手権）にTOYOTA RACINGから参戦する「GR Celica Rally1」を「東京オートサロン2027」（幕張メッセ：2027年1月15日〜17日開催）で世界初公開すると発表した。"
-      ],
-      "published_at": "2026-12-24T14:04:34+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "14:04",
-      "is_today": false
-    },
-    {
-      "id": "b60e9c534c5d",
-      "title": "Aitria、アポロ8号のコードをAI解析しPythonへ再構成",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2167692.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2167/692/00.jpg",
-      "summary": "Aitriaは12月24日、アポロ8号の司令船で使われた誘導コンピューター（AGC：Apollo Guidance Computer）のプログラム「Colossus 237」を、AI解析ツール「Argus（アルガス）」で解析・再構成したPythonコードをGitHubで公開した。",
-      "summary_bullets": [
-        "Aitriaは12月24日、アポロ8号の司令船で使われた誘導コンピューター（AGC：Apollo Guidance Computer）のプログラム「Colossus 237」を、AI解析ツール「Argus（アルガス）」で解析・再構成したPythonコードをGitHubで公開した。"
-      ],
-      "published_at": "2026-12-24T14:04:16+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "14:04",
-      "is_today": false
-    },
-    {
-      "id": "4677371954c3",
-      "title": "DAHONの折りたたみミニベロe-bikeに特別カラー　111台限定",
-      "url": "https://kaden.watch.impress.co.jp/docs/news/2163885.html",
-      "media": "家電 Watch",
-      "genre": "appliance",
-      "genre_name": "家電・ライフ",
-      "thumbnail": "https://kaden.watch.impress.co.jp/img/kdw/list/2163/885/001.jpg",
-      "summary": "アキボウは、DAHON(ダホン)ブランドの折りたたみミニベロe-bike「K-Forth Limited Edition」を2027年1月に発売する。限定111台で、価格は169,950円。",
-      "summary_bullets": [
-        "アキボウは、DAHON(ダホン)ブランドの折りたたみミニベロe-bike「K-Forth Limited Edition」を2027年1月に発売する。限定111台で、価格は169,950円。"
-      ],
-      "published_at": "2026-12-24T14:04:00+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "14:04",
-      "is_today": false
-    },
-    {
-      "id": "e00b2f182ca3",
-      "title": "ispec、生成AIと電子カルテの標準連携API協議に参画 デジタル庁開催の「病院情報システム等の刷新に向けた協議会」",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2167686.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2167/686/0.jpg",
-      "summary": "ispecは12月24日、デジタル庁が開催する「病院情報システム等の刷新に向けた協議会」の分科会C（業務効率化群連携検討）に構成員として参画したことを発表した。分科会Cは、生成AIなどの先進技術を活用した業務効率化サービスと電子カルテをつなぐ「標準連携API」について協議する場だ。",
-      "summary_bullets": [
-        "ispecは12月24日、デジタル庁が開催する「病院情報システム等の刷新に向けた協議会」の分科会C（業務効率化群連携検討）に構成員として参画したことを発表した。分科会Cは、生成AIなどの先進技術を活用した業務効率化サービスと電子カルテをつなぐ「標準連携API」について協議する場だ。"
-      ],
-      "published_at": "2026-12-24T13:43:20+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "13:43",
-      "is_today": false
-    },
-    {
-      "id": "cbc373c7afdc",
-      "title": "ビーウィズ、新店舗「調音施工スタジオ熊本」オープン",
-      "url": "https://car.watch.impress.co.jp/docs/news/2167671.html",
-      "media": "Car Watch",
-      "genre": "car",
-      "genre_name": "自動車・モビリティ",
-      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2167/671/001.jpg",
-      "summary": "ビーウィズは12月24日、走行音静粛化プログラム「調音施工（ちょうおんせこう）」の認定店ネットワーク「調音施工スタジオ」の新店舗となる「調音施工スタジオ熊本」をオープンした。",
-      "summary_bullets": [
-        "ビーウィズは12月24日、走行音静粛化プログラム「調音施工（ちょうおんせこう）」の認定店ネットワーク「調音施工スタジオ」の新店舗となる「調音施工スタジオ熊本」をオープンした。"
-      ],
-      "published_at": "2026-12-24T13:33:45+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "13:33",
-      "is_today": false
-    },
-    {
-      "id": "9d9f26739194",
-      "title": "ソフトクリーム家電、ニトリ巨大クッションに注目【年間アクセスランキング・ニュース編】",
-      "url": "https://kaden.watch.impress.co.jp/docs/column_special/nenmatsu/2167349.html",
-      "media": "家電 Watch",
-      "genre": "appliance",
-      "genre_name": "家電・ライフ",
-      "thumbnail": "https://kaden.watch.impress.co.jp/img/kdw/list/2167/349/news2026_001.jpg",
-      "summary": "2026年に公開したニュースのなかで最も読まれたのは、「家でソフトクリーム作れる家電」。エアフライヤーなどのキッチン家電でお馴染みのクイジナートが7月に発売した「フローズンドリンク&ソフトクリームメーカー ICE-200J」。冷やしておいた材料を入れてボタンを押すだけで、自宅で簡単にソフトクリームやフローズンドリンクが作れる製品です。今年の夏も暑かったので惹かれた人も多かったのではないでしょうか。",
-      "summary_bullets": [
-        "2026年に公開したニュースのなかで最も読まれたのは、「家でソフトクリーム作れる家電」。エアフライヤーなどのキッチン家電でお馴染みのクイジナートが7月に発売した「フローズンドリンク&ソフトクリームメーカー ICE-200J」。冷やしておいた材料を入れてボタンを押すだけで、自宅で簡単にソフトクリームやフローズンドリンクが作れる製品です。今年の夏も暑かった..."
-      ],
-      "published_at": "2026-12-24T13:04:00+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "13:04",
-      "is_today": false
-    },
-    {
-      "id": "e86acba98aeb",
-      "title": "スズキの軽乗用EV「e SKY」に日本製鉄のハイテン 従来からエプロンサイドメンバーを15％、フロントバンパーメンバーを21％軽量化",
-      "url": "https://car.watch.impress.co.jp/docs/news/2167653.html",
-      "media": "Car Watch",
-      "genre": "car",
-      "genre_name": "自動車・モビリティ",
-      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2167/653/001.jpg",
-      "summary": "日本製鉄は12月24日、スズキの新型軽乗用EV（電気自動車）「e SKY」に2種類の高張力鋼板（ハイテン）が採用されたと発表した。採用部位は前面衝突時のエネルギーを吸収する「エプロンサイドメンバー」と、衝突時の荷重を受ける「フロントバンパーメンバー」。従来材を使った場合に比べ、それぞれ15％、21％の軽量化を実現したという。",
-      "summary_bullets": [
-        "日本製鉄は12月24日、スズキの新型軽乗用EV（電気自動車）「e SKY」に2種類の高張力鋼板（ハイテン）が採用されたと発表した。採用部位は前面衝突時のエネルギーを吸収する「エプロンサイドメンバー」と、衝突時の荷重を受ける「フロントバンパーメンバー」。従来材を使った場合に比べ、それぞれ15％、21％の軽量化を実現したという。"
-      ],
-      "published_at": "2026-12-24T12:57:35+09:00",
-      "published_date": "2026-12-24",
-      "published_time": "12:57",
       "is_today": false
     }
   ]
