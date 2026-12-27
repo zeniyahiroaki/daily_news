@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-28T02:03:11.647744+09:00",
-  "generated_at_formatted": "2026/12/28 02:03",
+  "generated_at": "2026-12-28T07:34:06.325567+09:00",
+  "generated_at_formatted": "2026/12/28 07:34",
   "target_date": "2026-12-28",
   "yesterday_date": "2026-12-27",
-  "total_articles": 59,
-  "today_articles_count": 6,
+  "total_articles": 67,
+  "today_articles_count": 19,
   "genres": [
     {
       "id": "all",
       "name": "すべて",
-      "count": 59
+      "count": 67
     },
     {
       "id": "tech",
       "name": "テクノロジー・AI",
-      "count": 28
+      "count": 35
     },
     {
       "id": "mobile",
@@ -24,25 +24,246 @@
     {
       "id": "camera",
       "name": "カメラ・写真",
-      "count": 5
+      "count": 6
     },
     {
       "id": "music",
       "name": "音楽・DJ",
-      "count": 13
+      "count": 11
     },
     {
       "id": "car",
       "name": "自動車・モビリティ",
-      "count": 1
+      "count": 2
     },
     {
       "id": "appliance",
       "name": "家電・ライフ",
-      "count": 0
+      "count": 1
     }
   ],
   "articles": [
+    {
+      "id": "81657edd6b65",
+      "title": "風呂のカビ取りもう試行錯誤せずに済む? リンレイのジェルスプレー使ってほしい",
+      "url": "https://kaden.watch.impress.co.jp/docs/column/kaji/2167791.html",
+      "media": "家電 Watch",
+      "genre": "appliance",
+      "genre_name": "家電・ライフ",
+      "thumbnail": "https://kaden.watch.impress.co.jp/img/kdw/list/2167/791/1.jpg",
+      "summary": "人類は2種類に分けることができる。風呂のカビ取りをしたことがある人と、一度もその経験のない人とにだ。",
+      "summary_bullets": [
+        "人類は2種類に分けることができる。風呂のカビ取りをしたことがある人と、一度もその経験のない人とにだ。"
+      ],
+      "published_at": "2026-12-28T07:04:00+09:00",
+      "published_date": "2026-12-28",
+      "published_time": "07:04",
+      "is_today": true
+    },
+    {
+      "id": "f74e95dc4cbe",
+      "title": "岡嶋和幸の「あとで買う」 2,068点目：進化し続けるニコンZシリーズの魅力を再発見 - デジカメ Watch",
+      "url": "https://dc.watch.impress.co.jp/docs/column/okajima/2168393.html",
+      "media": "デジカメ Watch",
+      "genre": "camera",
+      "genre_name": "カメラ・写真",
+      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2168/393/01.jpg",
+      "summary": "ネットショップのカートの中にある「あとで買う」には、様子見をしているなど気になるアイテムがたくさん入っています。この連載では、フォトライフに関連する製品を中心にその中身をお届けします。どのような物に興味を持ち、どのような視点で選んでいるのかなど、日々の物欲をお楽しみください。",
+      "summary_bullets": [
+        "ネットショップのカートの中にある「あとで買う」には、様子見をしているなど気になるアイテムがたくさん入っています。この連載では、フォトライフに関連する製品を中心にその中身をお届けします。どのような物に興味を持ち、どのような視点で選んでいるのかなど、日々の物欲をお楽しみください。"
+      ],
+      "published_at": "2026-12-28T07:00:00+09:00",
+      "published_date": "2026-12-28",
+      "published_time": "07:00",
+      "is_today": true
+    },
+    {
+      "id": "962d8c53ffe3",
+      "title": "私はこれを買いました！：撮影現場の雰囲気をつくるスピーカー　Beosound A5（吉村永）",
+      "url": "https://dc.watch.impress.co.jp/docs/review/buy/2168209.html",
+      "media": "デジカメ Watch",
+      "genre": "camera",
+      "genre_name": "カメラ・写真",
+      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2168/209/01.jpg",
+      "summary": "年末恒例のお買い物企画として、写真家・ライターの皆さんに、2026年に購入したアイテムを1つだけ紹介していただきました。（編集部）",
+      "summary_bullets": [
+        "年末恒例のお買い物企画として、写真家・ライターの皆さんに、2026年に購入したアイテムを1つだけ紹介していただきました。（編集部）"
+      ],
+      "published_at": "2026-12-28T07:00:00+09:00",
+      "published_date": "2026-12-28",
+      "published_time": "07:00",
+      "is_today": true
+    },
+    {
+      "id": "6f42dbdc8756",
+      "title": "タバコ休憩の代わりにアイマスク？　JT子会社が展開する瞬間リラックス製品の秘密",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/28/news003.html",
+      "media": "ITmedia Top",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://image.itmedia.co.jp/mn/articles/2612/28/cover_news003.jpg",
+      "summary": "職場の禁煙化で「タバコ休憩」が消えた現代。そんな中、仕事の合間の5～10分で“急速充電”できる製品として注目を集めるのが「Relaxonic Cover」だ。温熱とハイレゾ音域を超える“聞こえない音”で瞬間リラックスをかなえるアイマスクは、JT子会社の新規事業探索からどのようにして誕生したのか。その舞台裏を小寺信良氏が伝える。",
+      "summary_bullets": [
+        "職場の禁煙化で「タバコ休憩」が消えた現代。そんな中、仕事の合間の5～10分で“急速充電”できる製品として注目を集めるのが「Relaxonic Cover」だ。温熱とハイレゾ音域を超える“聞こえない音”で瞬間リラックスをかなえるアイマスクは、JT子会社の新規事業探索からどのようにして誕生したのか。その舞台裏を小寺信良氏が伝える。"
+      ],
+      "published_at": "2026-12-28T07:00:00+09:00",
+      "published_date": "2026-12-28",
+      "published_time": "07:00",
+      "is_today": true
+    },
+    {
+      "id": "9d31a1b96b54",
+      "title": "AI主要3社が2026年に発表したモデルを振り返る　「Mythos発表」「Fable提供停止」「Gemini巻き返し」など話題の尽きない1年",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004429/",
+      "media": "ITmedia Top",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/28/2000004429/10016069/2048",
+      "summary": "OpenAI、Anthropic、Googleは2026年、主要なAIモデルを計40回発表した。「Fable 5」の提供停止、開発減速を巡る騒動、Geminiの巻き返しなど、話題の尽きなかった1年を振り返り、2027年を展望する。",
+      "summary_bullets": [
+        "OpenAI、Anthropic、Googleは2026年、主要なAIモデルを計40回発表した。「Fable 5」の提供停止、開発減速を巡る騒動、Geminiの巻き返しなど、話題の尽きなかった1年を振り返り、2027年を展望する。"
+      ],
+      "published_at": "2026-12-28T07:00:00+09:00",
+      "published_date": "2026-12-28",
+      "published_time": "07:00",
+      "is_today": true
+    },
+    {
+      "id": "c01c2eb4ca4f",
+      "title": "GoogleもMicrosoftも出資。水を一滴も消費せずにデータセンターを冷やす技術",
+      "url": "https://www.gizmodo.jp/article/2612-waterless-datacenter-cooling-co2/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/21/dd2483a8-0033-4425-929b-e55286ebe3e2/original.jpg?w=1200",
+      "summary": "米カーマン・インダストリーズが水を一滴も使わないデータセンター冷却装置の量産を開始する。グーグルやマイクロソフトが出資し、2027年夏の初出荷を予定しています。",
+      "summary_bullets": [
+        "米カーマン・インダストリーズが水を一滴も使わないデータセンター冷却装置の量産を開始する。グーグルやマイクロソフトが出資し、2027年夏の初出荷を予定しています。"
+      ],
+      "published_at": "2026-12-28T07:00:00+09:00",
+      "published_date": "2026-12-28",
+      "published_time": "07:00",
+      "is_today": true
+    },
+    {
+      "id": "512821bccb52",
+      "title": "駅のホームで30分会議してもクリア、デルに聞くAI時代の周辺機器 [Sponsored]",
+      "url": "https://pc.watch.impress.co.jp/docs/topic/special/2165093.html",
+      "media": "PC Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2165/093/01.jpg",
+      "summary": "AI時代になり、PCの使い方が変わりつつある。たとえば資料を作りながらAIに書類の作成や翻訳を依頼したり、AIにデータを分析させながらメールに返信したりと、AIと同時進行で仕事を進める機会が増えてきた方も多いだろう。",
+      "summary_bullets": [
+        "AI時代になり、PCの使い方が変わりつつある。たとえば資料を作りながらAIに書類の作成や翻訳を依頼したり、AIにデータを分析させながらメールに返信したりと、AIと同時進行で仕事を進める機会が増えてきた方も多いだろう。"
+      ],
+      "published_at": "2026-12-28T06:30:00+09:00",
+      "published_date": "2026-12-28",
+      "published_time": "06:30",
+      "is_today": true
+    },
+    {
+      "id": "ddbd5cb1e12e",
+      "title": "ATOKが間違えた文章も正しく変換。AI対応IMEが話題らしいので試してみた",
+      "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2167818.html",
+      "media": "PC Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2167/818/001.jpg",
+      "summary": "高度なAIコーディングが可能になったためか、最近では「IME」の個人開発も活発になってきているようだ。",
+      "summary_bullets": [
+        "高度なAIコーディングが可能になったためか、最近では「IME」の個人開発も活発になってきているようだ。"
+      ],
+      "published_at": "2026-12-28T06:21:00+09:00",
+      "published_date": "2026-12-28",
+      "published_time": "06:21",
+      "is_today": true
+    },
+    {
+      "id": "60153a94bc5a",
+      "title": "【AIこんな感じで使ってます】大原はあんまり使ってません……いえ、控えめにAIを使ってます",
+      "url": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2168326.html",
+      "media": "PC Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2168/326/1.jpg",
+      "summary": "編集部から「『自分はAIをこう使っている』という記事を1本ずつ書いていただきたく」というお題を頂いたのだが、さて困った。ぶっちゃけると、使っていることは使っているが、極めて限定的である。",
+      "summary_bullets": [
+        "編集部から「『自分はAIをこう使っている』という記事を1本ずつ書いていただきたく」というお題を頂いたのだが、さて困った。ぶっちゃけると、使っていることは使っているが、極めて限定的である。"
+      ],
+      "published_at": "2026-12-28T06:12:00+09:00",
+      "published_date": "2026-12-28",
+      "published_time": "06:12",
+      "is_today": true
+    },
+    {
+      "id": "4c88cd888d20",
+      "title": "【ギア推し】手が小さくても、浅く持っても収まる。世界王者と開発したゲーミングマウスの実力は？",
+      "url": "https://pc.watch.impress.co.jp/docs/column/gamingdevice/2168269.html",
+      "media": "PC Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2168/269/01.jpg",
+      "summary": "「ROG Harpe II Ace Mini」は、ASUSのゲーミングブランドROGが手がける重量47gのコンパクトな無線マウスだ。今回メインで取り上げる「ROG Harpe II Ace Mini Demon1 Edition」は、プロゲーマーのDemon1氏の名前を冠したモデルである。",
+      "summary_bullets": [
+        "「ROG Harpe II Ace Mini」は、ASUSのゲーミングブランドROGが手がける重量47gのコンパクトな無線マウスだ。今回メインで取り上げる「ROG Harpe II Ace Mini Demon1 Edition」は、プロゲーマーのDemon1氏の名前を冠したモデルである。"
+      ],
+      "published_at": "2026-12-28T06:08:00+09:00",
+      "published_date": "2026-12-28",
+      "published_time": "06:08",
+      "is_today": true
+    },
+    {
+      "id": "f92205dc3d1d",
+      "title": "【Hothotレビュー】バイオUと同じサイズ感で最新3Dゲームがゴリゴリ動く「GPD WIN Mini Ultra」",
+      "url": "https://pc.watch.impress.co.jp/docs/column/hothot/2167884.html",
+      "media": "PC Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2167/884/28.jpg",
+      "summary": "【Hothotレビュー】バイオUと同じサイズ感で最新3Dゲームがゴリゴリ動く「GPD WIN Mini Ultra」",
+      "summary_bullets": [
+        "（本文リンク先をご覧ください）"
+      ],
+      "published_at": "2026-12-28T06:03:00+09:00",
+      "published_date": "2026-12-28",
+      "published_time": "06:03",
+      "is_today": true
+    },
+    {
+      "id": "18c81a082c4f",
+      "title": "au/KDDI、スーパーGTとスーパーフォーミュラサポートチームファン感謝祭 坪井翔/山下健太選手や小林可夢偉/小林利徠斗選手らと交流",
+      "url": "https://car.watch.impress.co.jp/docs/news/2168435.html",
+      "media": "Car Watch",
+      "genre": "car",
+      "genre_name": "自動車・モビリティ",
+      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2168/435/001.jpg",
+      "summary": "KDDIは12月26日、同社がauブランドでサポートしているTGR TEAM au TOM'S（スーパーGT）と、KDDIブランドでサポートしている KDDI TGMGP TGR-DC（スーパーフォーミュラ）の2チームのファン向けイベント「au TOM'S ＆ KDDI TGMGP TGR-DCファン感謝祭2026」を、同社施設「LINK FOREST」（東京都多摩市）において開催した。",
+      "summary_bullets": [
+        "KDDIは12月26日、同社がauブランドでサポートしているTGR TEAM au TOM'S（スーパーGT）と、KDDIブランドでサポートしている KDDI TGMGP TGR-DC（スーパーフォーミュラ）の2チームのファン向けイベント「au TOM'S ＆ KDDI TGMGP TGR-DCファン感謝祭2026」を、同社施設「LINK FOREST..."
+      ],
+      "published_at": "2026-12-28T05:39:00+09:00",
+      "published_date": "2026-12-28",
+      "published_time": "05:39",
+      "is_today": true
+    },
+    {
+      "id": "a1aa2adce4f3",
+      "title": "ラピダスがNVIDIAと挑む「世界で最も速い半導体製造」、どう実現する？　その構想は",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/28/news044.html",
+      "media": "ITmedia Top",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://image.itmedia.co.jp/business/articles/2612/28/cover_news044.jpg",
+      "summary": "最先端半導体の量産を目指すラピダスは、新戦略「Rapidus CORE」と仮想工場構想「Rapidus DREAM」を発表した。NVIDIAとの連携や、完成品に近い600ミリ角パネルの初公開など、設計から製造までを一体化する「世界最短」への戦略を追う。",
+      "summary_bullets": [
+        "最先端半導体の量産を目指すラピダスは、新戦略「Rapidus CORE」と仮想工場構想「Rapidus DREAM」を発表した。NVIDIAとの連携や、完成品に近い600ミリ角パネルの初公開など、設計から製造までを一体化する「世界最短」への戦略を追う。"
+      ],
+      "published_at": "2026-12-28T05:30:00+09:00",
+      "published_date": "2026-12-28",
+      "published_time": "05:30",
+      "is_today": true
+    },
     {
       "id": "55c93df32595",
       "title": "[みんなのケータイ]他社スマホでも使えるリモートシャッターが欲しくて「Xiaomi Watch S5 46mm」を買った",
@@ -959,91 +1180,6 @@
       "published_at": "2026-12-27T06:00:00+09:00",
       "published_date": "2026-12-27",
       "published_time": "06:00",
-      "is_today": false
-    },
-    {
-      "id": "0dd12d8576ca",
-      "title": "来年のApple初売りには「ブラインドボックス」があるぞ",
-      "url": "https://www.gizmodo.jp/article/apple-hatsuuri-2027-daruma/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/25/721c2b34-e3e7-4744-b533-cbd2896890c4/original.jpg?w=1200",
-      "summary": "2027年1月2日から5日まで開催されるAppleの初売り、 今回はいつもとちょっと違う様子…？ 最大4万8000円分のギフトカード還元に加え、新年限定の「ブラインドボックス」が登場。対象店舗や購入方法などをまとめました。",
-      "summary_bullets": [
-        "2027年1月2日から5日まで開催されるAppleの初売り、 今回はいつもとちょっと違う様子…？ 最大4万8000円分のギフトカード還元に加え、新年限定の「ブラインドボックス」が登場。対象店舗や購入方法などをまとめました。"
-      ],
-      "published_at": "2026-12-27T01:00:00+09:00",
-      "published_date": "2026-12-27",
-      "published_time": "01:00",
-      "is_today": false
-    },
-    {
-      "id": "4dd39134535e",
-      "title": "スマホカメラの「シャッター音」を消したいけれど、消されるのも不安かも――2026年を振り返る（6月編）",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/26/news015.html",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/26/cover_news015.jpg",
-      "summary": "日本で販売されるほぼ全てのスマートフォンは、カメラ撮影時に必ずシャッター音が鳴るように設定されています。実はこれ、世界的に珍しいことなんですよ……。",
-      "summary_bullets": [
-        "日本で販売されるほぼ全てのスマートフォンは、カメラ撮影時に必ずシャッター音が鳴るように設定されています。実はこれ、世界的に珍しいことなんですよ……。"
-      ],
-      "published_at": "2026-12-26T19:06:00+09:00",
-      "published_date": "2026-12-26",
-      "published_time": "19:06",
-      "is_today": false
-    },
-    {
-      "id": "19081b87f8aa",
-      "title": "14種類の木管楽器を物理モデリングで再現して1,500円！Mac/iPhone/iPad対応の音源、KQ Phonelle Woodsが登場",
-      "url": "https://www.dtmstation.com/archives/83017.html",
-      "media": "DTMステーション",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://www.dtmstation.com/wp-content/uploads/2026/12/IMG_0193.png",
-      "summary": "サックス、クラリネット、フルート、オーボエ……といった木管楽器の音を、サンプリングではなく計算で作り出すiPhone/iPad/macOS用の音源アプリ、KQ Phonelle Woodsが12月23日にリリースされまし […]",
-      "summary_bullets": [
-        "サックス、クラリネット、フルート、オーボエ……といった木管楽器の音を、サンプリングではなく計算で作り出すiPhone/iPad/macOS用の音源アプリ、KQ Phonelle Woodsが12月23日にリリースされまし […]"
-      ],
-      "published_at": "2026-12-26T18:15:25+09:00",
-      "published_date": "2026-12-26",
-      "published_time": "18:15",
-      "is_today": false
-    },
-    {
-      "id": "6fb1677f263d",
-      "title": "MOTUのオーディオインターフェイス9機種を比較！ あなたに合うのはどれ？",
-      "url": "https://sleepfreaks-dtm.com/dtm-materials/motu-audio-interfaces-9/",
-      "media": "Sleepfreaks",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://sleepfreaks-dtm.com/wordpress/wp-content/uploads/2026/12/motu-9-slider-7f998a037707.jpg?type=original",
-      "summary": "音質の高さに定評のあるMOTUのオーディオインターフェイス全9機種をお借りし、スリープフリークスで試してみました。歌や楽器の録音、ヘッドホンでのモニター、外部機材の接続など、普段の使い方に合わせた選び方をご紹介します。",
-      "summary_bullets": [
-        "音質の高さに定評のあるMOTUのオーディオインターフェイス全9機種をお借りし、スリープフリークスで試してみました。歌や楽器の録音、ヘッドホンでのモニター、外部機材の接続など、普段の使い方に合わせた選び方をご紹介します。"
-      ],
-      "published_at": "2026-12-26T18:03:23+09:00",
-      "published_date": "2026-12-26",
-      "published_time": "18:03",
-      "is_today": false
-    },
-    {
-      "id": "a10ca80d2f57",
-      "title": "私はこれを買いました！：可変絞りより驚いたのは標準カメラの写り　iPhone 18 Pro Max（中原一雄）",
-      "url": "https://dc.watch.impress.co.jp/docs/review/buy/2166200.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2166/200/01.jpg",
-      "summary": "年末恒例のお買い物企画として、写真家・ライターの皆さんに、2026年に購入したアイテムを1つだけ紹介していただきました。（編集部）",
-      "summary_bullets": [
-        "年末恒例のお買い物企画として、写真家・ライターの皆さんに、2026年に購入したアイテムを1つだけ紹介していただきました。（編集部）"
-      ],
-      "published_at": "2026-12-26T15:00:00+09:00",
-      "published_date": "2026-12-26",
-      "published_time": "15:00",
       "is_today": false
     }
   ]
