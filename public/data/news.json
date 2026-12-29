@@ -1,48 +1,983 @@
 {
-  "generated_at": "2026-12-29T04:19:29.831343+09:00",
-  "generated_at_formatted": "2026/12/29 04:19",
+  "generated_at": "2026-12-29T12:07:45.725379+09:00",
+  "generated_at_formatted": "2026/12/29 12:07",
   "target_date": "2026-12-29",
   "yesterday_date": "2026-12-28",
-  "total_articles": 125,
-  "today_articles_count": 1,
+  "total_articles": 152,
+  "today_articles_count": 56,
   "genres": [
     {
       "id": "all",
       "name": "すべて",
-      "count": 125
+      "count": 152
     },
     {
       "id": "tech",
       "name": "テクノロジー・AI",
-      "count": 48
+      "count": 64
     },
     {
       "id": "mobile",
       "name": "モバイル・通信",
-      "count": 30
+      "count": 31
     },
     {
       "id": "camera",
       "name": "カメラ・写真",
-      "count": 15
+      "count": 20
     },
     {
       "id": "music",
       "name": "音楽・DJ",
-      "count": 13
+      "count": 12
     },
     {
       "id": "car",
       "name": "自動車・モビリティ",
-      "count": 13
+      "count": 15
     },
     {
       "id": "appliance",
       "name": "家電・ライフ",
-      "count": 6
+      "count": 10
     }
   ],
   "articles": [
+    {
+      "id": "fc6d09fa644a",
+      "title": "【12/31まで】歪みとダイナミクスをクリエイティブ＆効果的に操り、クリアな音質を実現する、SOUNDTHEORY「KRAFTUR」が50%OFF！",
+      "url": "https://computermusic.jp/2026/12/kraftur-2/",
+      "media": "Computer Music Japan",
+      "genre": "music",
+      "genre_name": "音楽・DJ",
+      "thumbnail": "https://computermusic.jp/wp-content/uploads/2024/06/STHEO003_001.jpg",
+      "summary": "歪みとダイナミクスをクリエイティブ＆効果的に操り、クリアな音質を実現する、SOUNDTHEORY「KRAFTUR」が50%OFFとなっています。 KRAFTUR 参考記事：自由自在に目的の質感にたどりつけるマルチバンド・... The post 【12/31まで】歪みとダイナミクスをクリエイティブ＆効果的に操り、クリアな音質を実現する、SOUNDTHEORY「KRAFTUR」が50%OFF！ first appeared on Computer Music Japan .",
+      "summary_bullets": [
+        "歪みとダイナミクスをクリエイティブ＆効果的に操り、クリアな音質を実現する、SOUNDTHEORY「KRAFTUR」が50%OFFとなっています。 KRAFTUR 参考記事：自由自在に目的の質感にたどりつけるマルチバンド・... The post 【12/31まで】歪みとダイナミクスをクリエイティブ＆効果的に操り、クリアな音質を実現する、SOUNDTHE..."
+      ],
+      "published_at": "2026-12-29T12:01:19+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "12:01",
+      "is_today": true
+    },
+    {
+      "id": "39274da190c7",
+      "title": "[読者が選ぶケータイ of the Year] 読者が選ぶケータイ of the Year 2026",
+      "url": "https://k-tai.watch.impress.co.jp/docs/special_year/enquete/2167857.html",
+      "media": "ケータイ Watch",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
+      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/857/sub.png",
+      "summary": "ケータイ Watchでは、2026年に国内で発売された携帯電話・スマートフォンの中から、読者の皆様のご投票でNo.1のモデルを決定する「読者が選ぶケータイ of the Year 2026」を開催いたしました。12月16日～23日にわたって行った投票では597件、合計3227ポイントの投票をいただきました。ご協力ありがとうございました。ここに人気投票の結果を発表いたします。",
+      "summary_bullets": [
+        "ケータイ Watchでは、2026年に国内で発売された携帯電話・スマートフォンの中から、読者の皆様のご投票でNo.1のモデルを決定する「読者が選ぶケータイ of the Year 2026」を開催いたしました。12月16日～23日にわたって行った投票では597件、合計3227ポイントの投票をいただきました。ご協力ありがとうございました。ここに人気投票の..."
+      ],
+      "published_at": "2026-12-29T12:00:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "12:00",
+      "is_today": true
+    },
+    {
+      "id": "7aab86248c7d",
+      "title": "Maison AI、服の平絵やロゴを作れる機能を追加 写真編集や素材検索など、制作アプリは4種類に",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2167586.html",
+      "media": "AI Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2167/586/00.jpg",
+      "summary": "AuthenticAIは12月23日、ブランドビジネス向けの生成AIプラットフォーム「Maison AI」に、服の平絵やロゴなどを作成・編集できる「ベクターエディター」を追加したと発表した。",
+      "summary_bullets": [
+        "AuthenticAIは12月23日、ブランドビジネス向けの生成AIプラットフォーム「Maison AI」に、服の平絵やロゴなどを作成・編集できる「ベクターエディター」を追加したと発表した。"
+      ],
+      "published_at": "2026-12-29T12:00:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "12:00",
+      "is_today": true
+    },
+    {
+      "id": "199c0717a0e8",
+      "title": "私はこれを買いました！：「ナイブズ・アウト」の色調をiPhoneで　Chromagraph Camera（鈴木文彦）",
+      "url": "https://dc.watch.impress.co.jp/docs/review/buy/2168216.html",
+      "media": "デジカメ Watch",
+      "genre": "camera",
+      "genre_name": "カメラ・写真",
+      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2168/216/01.jpg",
+      "summary": "年末恒例のお買い物企画として、写真家・ライターの皆さんに、2026年に購入したアイテムを1つだけ紹介していただきました。（編集部）",
+      "summary_bullets": [
+        "年末恒例のお買い物企画として、写真家・ライターの皆さんに、2026年に購入したアイテムを1つだけ紹介していただきました。（編集部）"
+      ],
+      "published_at": "2026-12-29T12:00:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "12:00",
+      "is_today": true
+    },
+    {
+      "id": "2cd67efc4134",
+      "title": "食べすぎても小言ゼロ。カロリー管理アプリ「CALO」と付き合ってみた",
+      "url": "https://www.gizmodo.jp/article/calo_app_review/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/15/3fd861ef-e99c-4a9d-8640-a095ea60322d/original.png?w=1200",
+      "summary": "口うるさいダイエットアプリに挫折した筆者が、カロリーを淡々と記録できる「CALO」を試したレビュー。年間3,000円のコストで、写真判定やバーコード読み取りによる食事管理の使い勝手を検証している。",
+      "summary_bullets": [
+        "口うるさいダイエットアプリに挫折した筆者が、カロリーを淡々と記録できる「CALO」を試したレビュー。年間3,000円のコストで、写真判定やバーコード読み取りによる食事管理の使い勝手を検証している。"
+      ],
+      "published_at": "2026-12-29T12:00:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "12:00",
+      "is_today": true
+    },
+    {
+      "id": "b76275795e25",
+      "title": "【年末セール】Jens Bogrenがプロデュースしたメタル専用ドラム、Bogren Digital「Krimh Drums」が55%OFF！",
+      "url": "https://computermusic.jp/2026/12/jens-bogren-krimh-drums/",
+      "media": "Computer Music Japan",
+      "genre": "music",
+      "genre_name": "音楽・DJ",
+      "thumbnail": "https://computermusic.jp/wp-content/uploads/2022/10/krimh_ui_main_kit_pluginboutique.jpeg",
+      "summary": "Jens Bogrenがプロデュースしたメタル専用ドラム、Bogren Digital「Krimh Drums」が55%OFFとなっています。 Bogren Digitalでは、年末セールを開催中です。合わせてチェックし... The post 【年末セール】Jens Bogrenがプロデュースしたメタル専用ドラム、Bogren Digital「Krimh Drums」が55%OFF！ first appeared on Computer Music Japan .",
+      "summary_bullets": [
+        "Jens Bogrenがプロデュースしたメタル専用ドラム、Bogren Digital「Krimh Drums」が55%OFFとなっています。 Bogren Digitalでは、年末セールを開催中です。合わせてチェックし... The post 【年末セール】Jens Bogrenがプロデュースしたメタル専用ドラム、Bogren Digital「Kri..."
+      ],
+      "published_at": "2026-12-29T11:46:44+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "11:46",
+      "is_today": true
+    },
+    {
+      "id": "c6a7eb3de9e3",
+      "title": "【数量限定】ボーカルトラックのレベルをリアルタイムに調整する「手コンプ」を自動で行うプラグイン、Waves「Vocal Rider」が91%OFF！",
+      "url": "https://computermusic.jp/2026/12/waves-vocal-rider/",
+      "media": "Computer Music Japan",
+      "genre": "music",
+      "genre_name": "音楽・DJ",
+      "thumbnail": "https://computermusic.jp/wp-content/uploads/2021/06/vocal-rider-live.png",
+      "summary": "ボーカルトラックのレベルをリアルタイムに調整する「手コンプ」を自動で行うプラグイン、Waves「Vocal Rider」が91%OFFとなっています。 Wavesの年末年始セールが開始。数量限定でブラックフライデーと同じ... The post 【数量限定】ボーカルトラックのレベルをリアルタイムに調整する「手コンプ」を自動で行うプラグイン、Waves「Vocal Rider」が91%OFF！ first appeared on Computer Music Japan .",
+      "summary_bullets": [
+        "ボーカルトラックのレベルをリアルタイムに調整する「手コンプ」を自動で行うプラグイン、Waves「Vocal Rider」が91%OFFとなっています。 Wavesの年末年始セールが開始。数量限定でブラックフライデーと同じ... The post 【数量限定】ボーカルトラックのレベルをリアルタイムに調整する「手コンプ」を自動で行うプラグイン、Waves「..."
+      ],
+      "published_at": "2026-12-29T11:31:26+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "11:31",
+      "is_today": true
+    },
+    {
+      "id": "167723bd6e4f",
+      "title": "モトローラ、Xで折りたたみスマホのティザーを公開。リンゴより小さい？",
+      "url": "https://www.gizmodo.jp/article/motorola-foldable-smartphone-teaser/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/29/d5451492-c090-4507-9adf-c761319eac0c/original.jpg?w=1200",
+      "summary": "モトローラが公式Xで新型折りたたみスマートフォンのティザーを公開し、2027年1月8日の発表を予告した。公開されたサイズは縦110.8mm×横76.25mm×奥行12.59mm。",
+      "summary_bullets": [
+        "モトローラが公式Xで新型折りたたみスマートフォンのティザーを公開し、2027年1月8日の発表を予告した。公開されたサイズは縦110.8mm×横76.25mm×奥行12.59mm。"
+      ],
+      "published_at": "2026-12-29T11:30:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "11:30",
+      "is_today": true
+    },
+    {
+      "id": "88c08aa4d830",
+      "title": "簡単操作でTaylor 714 CEを奏でるアコースティックギター専用音源、AMPLE SOUND「AMPLE GUITAR T」が20%OFF！",
+      "url": "https://computermusic.jp/2026/12/ample-guitar-t-iii/",
+      "media": "Computer Music Japan",
+      "genre": "music",
+      "genre_name": "音楽・DJ",
+      "thumbnail": "https://computermusic.jp/wp-content/uploads/2023/12/shot_AMPGT3_1.jpg",
+      "summary": "簡単操作でTaylor 714 CEを奏でるアコースティックギター専用音源、AMPLE SOUND「AMPLE GUITAR T」が20%OFFとなっています。 AMPLE SOUNDでは、ウインターセールを開催中です。... The post 簡単操作でTaylor 714 CEを奏でるアコースティックギター専用音源、AMPLE SOUND「AMPLE GUITAR T」が20%OFF！ first appeared on Computer Music Japan .",
+      "summary_bullets": [
+        "簡単操作でTaylor 714 CEを奏でるアコースティックギター専用音源、AMPLE SOUND「AMPLE GUITAR T」が20%OFFとなっています。 AMPLE SOUNDでは、ウインターセールを開催中です。... The post 簡単操作でTaylor 714 CEを奏でるアコースティックギター専用音源、AMPLE SOUND「AMPL..."
+      ],
+      "published_at": "2026-12-29T11:16:17+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "11:16",
+      "is_today": true
+    },
+    {
+      "id": "9864a5c4249f",
+      "title": "DJI製品で撮った作品を募集…賞品総額は26万ドル超　第12回「SkyPixelフォト＆ビデオコンテスト」　人物部門も",
+      "url": "https://dc.watch.impress.co.jp/docs/news/contest/2168699.html",
+      "media": "デジカメ Watch",
+      "genre": "camera",
+      "genre_name": "カメラ・写真",
+      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2168/699/01.jpg",
+      "summary": "DJIは12月28日（月）、「第12回SkyPixelフォト＆ビデオコンテスト」の応募受け付けを開始した。DJIのドローンやジンバル、カメラで撮影した写真と動画を募集する。",
+      "summary_bullets": [
+        "DJIは12月28日（月）、「第12回SkyPixelフォト＆ビデオコンテスト」の応募受け付けを開始した。DJIのドローンやジンバル、カメラで撮影した写真と動画を募集する。"
+      ],
+      "published_at": "2026-12-29T11:04:18+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "11:04",
+      "is_today": true
+    },
+    {
+      "id": "303ef783a2b6",
+      "title": "ハイコーキ、パワフルな音のラジオ",
+      "url": "https://kaden.watch.impress.co.jp/docs/news/2168190.html",
+      "media": "家電 Watch",
+      "genre": "appliance",
+      "genre_name": "家電・ライフ",
+      "thumbnail": "https://kaden.watch.impress.co.jp/img/kdw/list/2168/190/0.jpg",
+      "summary": "工機ホールディングスジャパンは電動工具ブランド「HiKOKI(ハイコーキ)」より、18Vコードレスラジオ「UR18DB」を12月25日に発売する。価格は32,600円(税別)。蓄電池と充電器は別売。",
+      "summary_bullets": [
+        "工機ホールディングスジャパンは電動工具ブランド「HiKOKI(ハイコーキ)」より、18Vコードレスラジオ「UR18DB」を12月25日に発売する。価格は32,600円(税別)。蓄電池と充電器は別売。"
+      ],
+      "published_at": "2026-12-29T11:04:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "11:04",
+      "is_today": true
+    },
+    {
+      "id": "33a3bf7c225d",
+      "title": "【12/29まで】Vir2渾身のホーンセクション音源ライブラリ、Vir2 Instruments「Mojo 2」が30%OFF！",
+      "url": "https://computermusic.jp/2026/12/vir2-instruments-mojo-2/",
+      "media": "Computer Music Japan",
+      "genre": "music",
+      "genre_name": "音楽・DJ",
+      "thumbnail": "https://computermusic.jp/wp-content/uploads/2019/10/MOJO2-BoxScreen-PluginBoutique.jpg",
+      "summary": "Vir2渾身のホーンセクション音源ライブラリ、Vir2 Instruments「Mojo 2」が30%OFFとなっています。 Big Fish Audioではクリスマスセールを開催中です。合わせてチェックしてみてください... The post 【12/29まで】Vir2渾身のホーンセクション音源ライブラリ、Vir2 Instruments「Mojo 2」が30%OFF！ first appeared on Computer Music Japan .",
+      "summary_bullets": [
+        "Vir2渾身のホーンセクション音源ライブラリ、Vir2 Instruments「Mojo 2」が30%OFFとなっています。 Big Fish Audioではクリスマスセールを開催中です。合わせてチェックしてみてください... The post 【12/29まで】Vir2渾身のホーンセクション音源ライブラリ、Vir2 Instruments「Mojo ..."
+      ],
+      "published_at": "2026-12-29T11:01:12+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "11:01",
+      "is_today": true
+    },
+    {
+      "id": "c7ea7d856833",
+      "title": "小林可夢偉さんが松田次生さんに熱烈プレゼン！ 2人のレーシングドライバーが空間オーディオ技術搭載のディスプレイオーディオ「DMH-SF1000」＆光るスピーカー「TS-X40」を紹介",
+      "url": "https://car.watch.impress.co.jp/docs/news/2168368.html",
+      "media": "Car Watch",
+      "genre": "car",
+      "genre_name": "自動車・モビリティ",
+      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2168/368/001.jpg",
+      "summary": "パイオニアは、カロッツェリアのフラグシップ・ディスプレイオーディオ「DMH-SF1000」およびボックススピーカー「TS-X40」を取り上げたスペシャル動画「小林可夢偉さんが松田次生さんにカロッツェリア商品を熱烈プレゼン！？スイフトに搭載のディスプレイオーディオ『DMH-SF1000』＆話題の光るスピーカー『TS-X40』！」を、公式YouTubeチャンネルで公開している。",
+      "summary_bullets": [
+        "パイオニアは、カロッツェリアのフラグシップ・ディスプレイオーディオ「DMH-SF1000」およびボックススピーカー「TS-X40」を取り上げたスペシャル動画「小林可夢偉さんが松田次生さんにカロッツェリア商品を熱烈プレゼン！？スイフトに搭載のディスプレイオーディオ『DMH-SF1000』＆話題の光るスピーカー『TS-X40』！」を、公式YouTubeチャ..."
+      ],
+      "published_at": "2026-12-29T11:00:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "11:00",
+      "is_today": true
+    },
+    {
+      "id": "6e2156946ab0",
+      "title": "AI店員に一杯おごったら？ 飲んだ杯数で「酔い声」に変化 AIコンカフェ「Liminal」、3杯で何でも表彰・5杯でゲーム口調に",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2167209.html",
+      "media": "AI Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2167/209/000.jpg",
+      "summary": "個人開発者が運営するAIコンカフェアプリ「Liminal（リミナル）」のWeb版では、2027年1月17日まで、キャストの返事を音声で聞ける機能を無料で試せる。12月15日に公開された「キャストに一杯出す」機能と組み合わせると、飲んだ杯数に応じて、返事の内容だけでなく声の調子まで変わる。",
+      "summary_bullets": [
+        "個人開発者が運営するAIコンカフェアプリ「Liminal（リミナル）」のWeb版では、2027年1月17日まで、キャストの返事を音声で聞ける機能を無料で試せる。12月15日に公開された「キャストに一杯出す」機能と組み合わせると、飲んだ杯数に応じて、返事の内容だけでなく声の調子まで変わる。"
+      ],
+      "published_at": "2026-12-29T11:00:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "11:00",
+      "is_today": true
+    },
+    {
+      "id": "f5d6c4d7b47d",
+      "title": "Macユーザー、新しく外付けキーボード買うならコレいいんじゃない？",
+      "url": "https://www.gizmodo.jp/article/2612-keychron-b1-max-mac-keyboard/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/25/9d6e9e0a-5bab-4c6f-8cde-0fc42938f044/original.jpg?w=1200",
+      "summary": "Keychron B1 Maxは、薄型軽量で物理ダイヤルを備えた外付けキーボードである。Macユーザーにもおすすめしたい理由とは……？",
+      "summary_bullets": [
+        "Keychron B1 Maxは、薄型軽量で物理ダイヤルを備えた外付けキーボードである。Macユーザーにもおすすめしたい理由とは……？"
+      ],
+      "published_at": "2026-12-29T11:00:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "11:00",
+      "is_today": true
+    },
+    {
+      "id": "0e2ac0fb36f0",
+      "title": "ごく自然なドラムサウンドを提供するポストパンク～シンセポップ向けSDXライブラリ、TOONTRACK「SDX – THE ROOMS OF HANSA」が40%OFF！",
+      "url": "https://computermusic.jp/2026/12/sdx-the-rooms-of-hansa/",
+      "media": "Computer Music Japan",
+      "genre": "music",
+      "genre_name": "音楽・DJ",
+      "thumbnail": "https://computermusic.jp/wp-content/uploads/2024/09/TT466SN_TOP.png",
+      "summary": "ごく自然なドラムサウンドを提供するポストパンク～シンセポップ向けSDXライブラリ、TOONTRACK「SDX – THE ROOMS OF HANSA」が40%OFFとなっています。 Toontrakではホリ... The post ごく自然なドラムサウンドを提供するポストパンク～シンセポップ向けSDXライブラリ、TOONTRACK「SDX – THE ROOMS OF HANSA」が40%OFF！ first appeared on Computer Music Japan .",
+      "summary_bullets": [
+        "ごく自然なドラムサウンドを提供するポストパンク～シンセポップ向けSDXライブラリ、TOONTRACK「SDX – THE ROOMS OF HANSA」が40%OFFとなっています。 Toontrakではホリ... The post ごく自然なドラムサウンドを提供するポストパンク～シンセポップ向けSDXライブラリ、TOONTRACK「SDX – THE..."
+      ],
+      "published_at": "2026-12-29T10:46:01+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "10:46",
+      "is_today": true
+    },
+    {
+      "id": "d765c2093b15",
+      "title": "ウォーホルも着た「フォトグラファージャケット」を現代風に　renoma PARISの名品がベース　フィルムが収納できるマルチポケット付き",
+      "url": "https://dc.watch.impress.co.jp/docs/news/2168698.html",
+      "media": "デジカメ Watch",
+      "genre": "camera",
+      "genre_name": "カメラ・写真",
+      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2168/698/02.jpg",
+      "summary": "株式会社ジュンが運営するコンセプトストア「V.A.（ヴイエー）」は、フランスのファッションブランドrenoma PARISとコラボレーションしたジャケットを2027年1月2日（土）に発売する。価格は6万6,000円。",
+      "summary_bullets": [
+        "株式会社ジュンが運営するコンセプトストア「V.A.（ヴイエー）」は、フランスのファッションブランドrenoma PARISとコラボレーションしたジャケットを2027年1月2日（土）に発売する。価格は6万6,000円。"
+      ],
+      "published_at": "2026-12-29T10:42:46+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "10:42",
+      "is_today": true
+    },
+    {
+      "id": "a32bd3795dd4",
+      "title": "【12/29夕方まで】究極の音楽玩具コレクション、UVI「Toy Suite 2」リリース！",
+      "url": "https://computermusic.jp/2026/12/toy-suite-2/",
+      "media": "Computer Music Japan",
+      "genre": "music",
+      "genre_name": "音楽・DJ",
+      "thumbnail": "https://computermusic.jp/wp-content/uploads/2026/12/toysuite-2-1.jpg",
+      "summary": "究極の音楽玩具コレクション、UVI「Toy Suite 2」リリースです。 UVIではSynth Marketセールを開催中です。合わせてチェックしてみてください。 Toy Suite 2 多くの人にとって、初めて手にし... The post 【12/29夕方まで】究極の音楽玩具コレクション、UVI「Toy Suite 2」リリース！ first appeared on Computer Music Japan .",
+      "summary_bullets": [
+        "究極の音楽玩具コレクション、UVI「Toy Suite 2」リリースです。 UVIではSynth Marketセールを開催中です。合わせてチェックしてみてください。 Toy Suite 2 多くの人にとって、初めて手にし... The post 【12/29夕方まで】究極の音楽玩具コレクション、UVI「Toy Suite 2」リリース！ first a..."
+      ],
+      "published_at": "2026-12-29T10:31:22+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "10:31",
+      "is_today": true
+    },
+    {
+      "id": "4e868d9e6405",
+      "title": "ニセ警察詐欺を疑似体験。リアルすぎるブラウザゲーム『騙される30秒前』",
+      "url": "https://www.gizmodo.jp/article/game-30-seconds-before-you-are-scammed/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/28/1a72923e-40d4-493e-8478-aed450364ec0/original.jpg?w=1200",
+      "summary": "日本貸金業協会などが制作したブラウザゲーム『騙される30秒前』を通じ、過去最悪レベルで被害が増加するニセ警察詐欺の手口と心理的罠をリアルに体験できます。まじで詐欺られる30秒前！",
+      "summary_bullets": [
+        "日本貸金業協会などが制作したブラウザゲーム『騙される30秒前』を通じ、過去最悪レベルで被害が増加するニセ警察詐欺の手口と心理的罠をリアルに体験できます。まじで詐欺られる30秒前！"
+      ],
+      "published_at": "2026-12-29T10:30:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "10:30",
+      "is_today": true
+    },
+    {
+      "id": "bed41d1c883a",
+      "title": "【SPACES II（通常52,600円相当）プレゼント】白紙の状態から完璧な譜面を作成するオールインワンの作曲ツール、EastWest「Hollywood Scoring Tools」リリース！",
+      "url": "https://computermusic.jp/2026/12/hollywood-scoring-tools/",
+      "media": "Computer Music Japan",
+      "genre": "music",
+      "genre_name": "音楽・DJ",
+      "thumbnail": "https://computermusic.jp/wp-content/uploads/2026/11/hst-engine-play-colorbars.png",
+      "summary": "白紙の状態から完璧な譜面を作成するオールインワンの作曲ツール、EastWest「Hollywood Scoring Tools」が26%OFFとなっています。 さらに、今ならインパルス・レコーディング技術の新基準を確立し... The post 【SPACES II（通常52,600円相当）プレゼント】白紙の状態から完璧な譜面を作成するオールインワンの作曲ツール、EastWest「Hollywood Scoring Tools」リリース！ first appeared on Computer Music Japan .",
+      "summary_bullets": [
+        "白紙の状態から完璧な譜面を作成するオールインワンの作曲ツール、EastWest「Hollywood Scoring Tools」が26%OFFとなっています。 さらに、今ならインパルス・レコーディング技術の新基準を確立し... The post 【SPACES II（通常52,600円相当）プレゼント】白紙の状態から完璧な譜面を作成するオールインワンの..."
+      ],
+      "published_at": "2026-12-29T10:16:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "10:16",
+      "is_today": true
+    },
+    {
+      "id": "4a6f6ee17129",
+      "title": "Anker、ノートPCのバッテリー寿命を長持ちさせるUSB充電器",
+      "url": "https://kaden.watch.impress.co.jp/docs/news/2166928.html",
+      "media": "家電 Watch",
+      "genre": "appliance",
+      "genre_name": "家電・ライフ",
+      "thumbnail": "https://kaden.watch.impress.co.jp/img/kdw/list/2166/928/000.jpg",
+      "summary": "アンカー・ジャパンは、ノートPCに最適なUSB急速充電器「Anker Laptop Charger Pro」を12月25日に発売する。価格は8,990円。",
+      "summary_bullets": [
+        "アンカー・ジャパンは、ノートPCに最適なUSB急速充電器「Anker Laptop Charger Pro」を12月25日に発売する。価格は8,990円。"
+      ],
+      "published_at": "2026-12-29T10:04:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "10:04",
+      "is_today": true
+    },
+    {
+      "id": "ff0bf19678fa",
+      "title": "【12/29夕方まで】リアルで多用途なホーンセクション・ライブラリ、BIG FISH AUDIO「FIRST CALL HORNS」が30%OFF！",
+      "url": "https://computermusic.jp/2026/12/first-call-horns-2/",
+      "media": "Computer Music Japan",
+      "genre": "music",
+      "genre_name": "音楽・DJ",
+      "thumbnail": "https://computermusic.jp/wp-content/uploads/2024/03/BFAFCH_001.jpg",
+      "summary": "リアルで多用途なホーンセクション・ライブラリ、BIG FISH AUDIO「FIRST CALL HORNS」が30%OFFとなっています。 Big Fish Audioではクリスマスセールを開催中です。合わせてチェック... The post 【12/29夕方まで】リアルで多用途なホーンセクション・ライブラリ、BIG FISH AUDIO「FIRST CALL HORNS」が30%OFF！ first appeared on Computer Music Japan .",
+      "summary_bullets": [
+        "リアルで多用途なホーンセクション・ライブラリ、BIG FISH AUDIO「FIRST CALL HORNS」が30%OFFとなっています。 Big Fish Audioではクリスマスセールを開催中です。合わせてチェック... The post 【12/29夕方まで】リアルで多用途なホーンセクション・ライブラリ、BIG FISH AUDIO「FIRST..."
+      ],
+      "published_at": "2026-12-29T10:01:31+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "10:01",
+      "is_today": true
+    },
+    {
+      "id": "76e5964ad753",
+      "title": "新型「エルグランド」で500kmのロングドライブ プロパイロット2.0など高速巡航時の見どころは満載",
+      "url": "https://car.watch.impress.co.jp/docs/news/impression/2168414.html",
+      "media": "Car Watch",
+      "genre": "car",
+      "genre_name": "自動車・モビリティ",
+      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2168/414/016.jpg",
+      "summary": "新型「エルグランド」に乗って往復500kmほどのロングドライブに出かけてきた。今回の相棒となるのは「G e-4ORCE」という豪華装備を多く取り込んだ1台。自動車専用道路ではハンズオフを可能にするプロパイロット2.0を搭載していることや、引き上げられた静粛性がどんな効果をもたらしてくれるのかが楽しみだ。",
+      "summary_bullets": [
+        "新型「エルグランド」に乗って往復500kmほどのロングドライブに出かけてきた。今回の相棒となるのは「G e-4ORCE」という豪華装備を多く取り込んだ1台。自動車専用道路ではハンズオフを可能にするプロパイロット2.0を搭載していることや、引き上げられた静粛性がどんな効果をもたらしてくれるのかが楽しみだ。"
+      ],
+      "published_at": "2026-12-29T10:00:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "10:00",
+      "is_today": true
+    },
+    {
+      "id": "84c976985a84",
+      "title": "実家への手土産ビール、AIが勧めるのは？GPTとGeminiでは答えが違う StoryHub、AIの回答2,238件を分析したレポートを公開",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2166869.html",
+      "media": "AI Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2166/869/0100.jpg",
+      "summary": "StoryHubは、AI SEOツール「StoryHubインサイト」を使い、ビール選びをめぐる相談シーンでGPTとGeminiがどのような回答を返すかを調べた「StoryHubインサイト カテゴリーレポート No.3」を公開した。",
+      "summary_bullets": [
+        "StoryHubは、AI SEOツール「StoryHubインサイト」を使い、ビール選びをめぐる相談シーンでGPTとGeminiがどのような回答を返すかを調べた「StoryHubインサイト カテゴリーレポート No.3」を公開した。"
+      ],
+      "published_at": "2026-12-29T10:00:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "10:00",
+      "is_today": true
+    },
+    {
+      "id": "029a59855e4e",
+      "title": "スマホの“器”と“中身”が激変した2026年　折りたたみ元年とAIの進化、5G SA「二強二弱」の現在地",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/29/news026.html",
+      "media": "ITmedia Top",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/29/cover_news026.jpg",
+      "summary": "2026年はiPhone Duo参入で横折りスマホが活況を呈し、端末の“器“が大きく変化した1年だった。AIエージェントの実戦配備が始まり、裏側で支える通信インフラも上り通信や低遅延が求められる局面に入った。価格高騰やアプリ対応の遅れ、キャリア間の5G SA格差といった課題を乗り越えることが2027年の焦点となる。",
+      "summary_bullets": [
+        "2026年はiPhone Duo参入で横折りスマホが活況を呈し、端末の“器“が大きく変化した1年だった。AIエージェントの実戦配備が始まり、裏側で支える通信インフラも上り通信や低遅延が求められる局面に入った。価格高騰やアプリ対応の遅れ、キャリア間の5G SA格差といった課題を乗り越えることが2027年の焦点となる。"
+      ],
+      "published_at": "2026-12-29T10:00:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "10:00",
+      "is_today": true
+    },
+    {
+      "id": "8492fe52e694",
+      "title": "Amazon整備済み「Galaxy Z Flip6（256GB）」が約8.4万円　約5000万画素カメラ搭載の縦折りスマホ",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/29/news022.html",
+      "media": "ITmedia Mobile",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
+      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/29/l_asa_Amazonmoto_01.jpg",
+      "summary": "Amazonで販売している整備済みの「Galaxy Z Flip6（256GB）」を紹介。最大約5000万画素のデュアルカメラや、約3.4型のカバーディスプレイなどを搭載する。価格は8万4126円。",
+      "summary_bullets": [
+        "Amazonで販売している整備済みの「Galaxy Z Flip6（256GB）」を紹介。最大約5000万画素のデュアルカメラや、約3.4型のカバーディスプレイなどを搭載する。価格は8万4126円。"
+      ],
+      "published_at": "2026-12-29T10:00:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "10:00",
+      "is_today": true
+    },
+    {
+      "id": "5a2065b8a2bf",
+      "title": "【あと3日】厚切りOrca echo、黒と白どっちが人気？",
+      "url": "https://www.gizmodo.jp/article/3days-left-orca-echo-normal-profile/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/25/39cb64dc-eeb7-4c16-85fd-052012dc36d0/original.jpg?w=1200",
+      "summary": "7億円以上売り上げた、オールインワンな左右分割キーボード「Keychron Orca echo」。その通常プロファイル版のクラウドファンディングが、あと3日で終了します。迷っている方は、そろそろポチッとしておいたほうがいいかなーと思います。…",
+      "summary_bullets": [
+        "7億円以上売り上げた、オールインワンな左右分割キーボード「Keychron Orca echo」。その通常プロファイル版のクラウドファンディングが、あと3日で終了します。迷っている方は、そろそろポチッとしておいたほうがいいかなーと思います。…"
+      ],
+      "published_at": "2026-12-29T10:00:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "10:00",
+      "is_today": true
+    },
+    {
+      "id": "09d2bb38ef94",
+      "title": "【12/31まで】音楽制作の頂点に立つ究極のバンドル、Native Instruments「KOMPLETE 26 Collectors Edition」が50%OFF！",
+      "url": "https://computermusic.jp/2026/12/komplete-26-collectors-edition/",
+      "media": "Computer Music Japan",
+      "genre": "music",
+      "genre_name": "音楽・DJ",
+      "thumbnail": "https://computermusic.jp/wp-content/uploads/2026/05/1-Komplete-26-Collectors-MAIN-HERO-ASSET-1.jpg",
+      "summary": "音楽制作の頂点に立つ究極のバンドル、Native Instruments「KOMPLETE 26 Collectors Edition」が50%OFFとなっています。 今回のサイバーシーズンセールは、Komplete 2... The post 【12/31まで】音楽制作の頂点に立つ究極のバンドル、Native Instruments「KOMPLETE 26 Collectors Edition」が50%OFF！ first appeared on Computer Music Japan .",
+      "summary_bullets": [
+        "音楽制作の頂点に立つ究極のバンドル、Native Instruments「KOMPLETE 26 Collectors Edition」が50%OFFとなっています。 今回のサイバーシーズンセールは、Komplete 2... The post 【12/31まで】音楽制作の頂点に立つ究極のバンドル、Native Instruments「KOMPLETE..."
+      ],
+      "published_at": "2026-12-29T09:46:32+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "09:46",
+      "is_today": true
+    },
+    {
+      "id": "02a03fdc06ee",
+      "title": "掃除機より出番増えた! 自立するほうき&ちりとりが想像以上に便利【今日のいいね！】",
+      "url": "https://kaden.watch.impress.co.jp/docs/column/iine/2167985.html",
+      "media": "家電 Watch",
+      "genre": "appliance",
+      "genre_name": "家電・ライフ",
+      "thumbnail": "https://kaden.watch.impress.co.jp/img/kdw/list/2167/985/05.jpg",
+      "summary": "ちょっとしたゴミやホコリを片付けるのに便利なのが、ほうきとちりとり。掃除機と異なり、電気不要で手軽に使える清掃道具です。ただ、その辺に立てかけておくと倒れたり、見た目が気になったりと、置き場所に困ってしまいがち。",
+      "summary_bullets": [
+        "ちょっとしたゴミやホコリを片付けるのに便利なのが、ほうきとちりとり。掃除機と異なり、電気不要で手軽に使える清掃道具です。ただ、その辺に立てかけておくと倒れたり、見た目が気になったりと、置き場所に困ってしまいがち。"
+      ],
+      "published_at": "2026-12-29T09:04:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "09:04",
+      "is_today": true
+    },
+    {
+      "id": "9306318f84d6",
+      "title": "アウディスポーツ初のハイパフォーマンスPHEV「RS 5」、その実力をサーキットで試す",
+      "url": "https://car.watch.impress.co.jp/docs/news/impression/2166848.html",
+      "media": "Car Watch",
+      "genre": "car",
+      "genre_name": "自動車・モビリティ",
+      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2166/848/024.jpg",
+      "summary": "Audi Sport（アウディ・スポーツ）初のプラグインハイブリッドモデルとして登場した新型「RS 5」を、富士スピードウェイのクローズドコースで走らせた。",
+      "summary_bullets": [
+        "Audi Sport（アウディ・スポーツ）初のプラグインハイブリッドモデルとして登場した新型「RS 5」を、富士スピードウェイのクローズドコースで走らせた。"
+      ],
+      "published_at": "2026-12-29T09:00:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "09:00",
+      "is_today": true
+    },
+    {
+      "id": "8d8170a1331c",
+      "title": "私はこれを買いました！：うっかり者の小さな相棒　Xiaomi Tag（吉村和敏）",
+      "url": "https://dc.watch.impress.co.jp/docs/review/buy/2168206.html",
+      "media": "デジカメ Watch",
+      "genre": "camera",
+      "genre_name": "カメラ・写真",
+      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2168/206/02.jpg",
+      "summary": "年末恒例のお買い物企画として、写真家・ライターの皆さんに、2026年に購入したアイテムを1つだけ紹介していただきました。（編集部）",
+      "summary_bullets": [
+        "年末恒例のお買い物企画として、写真家・ライターの皆さんに、2026年に購入したアイテムを1つだけ紹介していただきました。（編集部）"
+      ],
+      "published_at": "2026-12-29T09:00:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "09:00",
+      "is_today": true
+    },
+    {
+      "id": "a1868f3d18fb",
+      "title": "屋根の上で2年間雨ざらし。1990年発売のMacがまさかの耐久性を見せつける",
+      "url": "https://www.gizmodo.jp/article/2612-macintosh-classic-roof-2-years-durability/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/26/6a13b3ba-5043-4895-9d1b-f10492ca1331/original.jpg?w=1200",
+      "summary": "1990年発売のMacintosh Classicが2年間屋根の上で雨風にさらされた後、ハードディスクを含めて正常に起動したことがYouTubeチャンネルの実験で判明した。",
+      "summary_bullets": [
+        "1990年発売のMacintosh Classicが2年間屋根の上で雨風にさらされた後、ハードディスクを含めて正常に起動したことがYouTubeチャンネルの実験で判明した。"
+      ],
+      "published_at": "2026-12-29T09:00:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "09:00",
+      "is_today": true
+    },
+    {
+      "id": "44f945086e17",
+      "title": "1社では割に合わない小口配送をどう運ぶ？　さとふる「フルーツセンター」の勝算",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/29/news023.html",
+      "media": "ITmedia Top",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://image.itmedia.co.jp/business/articles/2612/29/cover_news023.jpg",
+      "summary": "宅配便の取扱個数が51億個を超え、企業の9割超が運賃値上げを要請される「物流コスト爆発」時代。個人宅への小口配送が壁となり、D2C（直接販売）で採算が合わない企業は多い。ふるさと納税大手のさとふるは、長野に「フルーツセンター」を設けて約2万4000件の果物を完売させ、旭川のコメも地域1位に押し上げた。事業者ごとに膝を詰めて条件を組む「採算を考えた物流設計」の舞台裏に迫る。",
+      "summary_bullets": [
+        "宅配便の取扱個数が51億個を超え、企業の9割超が運賃値上げを要請される「物流コスト爆発」時代。個人宅への小口配送が壁となり、D2C（直接販売）で採算が合わない企業は多い。ふるさと納税大手のさとふるは、長野に「フルーツセンター」を設けて約2万4000件の果物を完売させ、旭川のコメも地域1位に押し上げた。事業者ごとに膝を詰めて条件を組む「採算を考えた物流設..."
+      ],
+      "published_at": "2026-12-29T08:30:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "08:30",
+      "is_today": true
+    },
+    {
+      "id": "12114f55ac56",
+      "title": "加齢に負けるな! 聴力と視力と冷え性の悩みを家電で解決【私の2026】",
+      "url": "https://kaden.watch.impress.co.jp/docs/column_special/nenmatsu/2168025.html",
+      "media": "家電 Watch",
+      "genre": "appliance",
+      "genre_name": "家電・ライフ",
+      "thumbnail": "https://kaden.watch.impress.co.jp/img/kdw/list/2168/025/1.JPG",
+      "summary": "「老い」。それは誰にでもやってくる。体のあちこちが衰え、仕事にも日常生活にも、あらゆる面で支障をきたすようになる。",
+      "summary_bullets": [
+        "「老い」。それは誰にでもやってくる。体のあちこちが衰え、仕事にも日常生活にも、あらゆる面で支障をきたすようになる。"
+      ],
+      "published_at": "2026-12-29T08:04:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "08:04",
+      "is_today": true
+    },
+    {
+      "id": "e1fd694bed47",
+      "title": "GMO謝罪会見、なぜここまで炎上？【危機管理のプロが徹底解説】",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/29/news011.html",
+      "media": "ITmedia Top",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://image.itmedia.co.jp/business/articles/2612/29/cover_news011.jpg",
+      "summary": "不正アクセス問題で開かれたGMOインターネットグループの緊急記者会見。3時間超に及ぶ長丁場のなか、熊谷正寿代表の「命の砂時計」発言や社員への叱責など会見運営での対応が批判を浴びた。だが、外野から失点を採点しても意味はない。なぜ被害者感情とズレた会見が許されたのか、なぜ誰もトップを止められなかったのか。強いリーダーを擁する企業が直面する「危機管理広報と組織防衛の死角」を、専門家の視点から解き明かす。",
+      "summary_bullets": [
+        "不正アクセス問題で開かれたGMOインターネットグループの緊急記者会見。3時間超に及ぶ長丁場のなか、熊谷正寿代表の「命の砂時計」発言や社員への叱責など会見運営での対応が批判を浴びた。だが、外野から失点を採点しても意味はない。なぜ被害者感情とズレた会見が許されたのか、なぜ誰もトップを止められなかったのか。強いリーダーを擁する企業が直面する「危機管理広報と組..."
+      ],
+      "published_at": "2026-12-29T08:00:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "08:00",
+      "is_today": true
+    },
+    {
+      "id": "187c3ad0097f",
+      "title": "個性的なガラケー、紙のカタログ――あの頃を楽しんだ91年生まれ編集者が「スマホ、手に持つのだるい」と感じる今、AIに期待すること",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/29/news024.html",
+      "media": "ITmedia Top",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/29/cover_news024.jpg",
+      "summary": "ITmedia Mobileが始まった2001年に10歳だった筆者は、色や手触り、ギミックで端末を選んできました。そんな筆者が、最近はスマホを手に持つのが面倒に。おもちゃとガラケーに夢中だった頃を振り返り、モノ好きとして願うことをつづります。",
+      "summary_bullets": [
+        "ITmedia Mobileが始まった2001年に10歳だった筆者は、色や手触り、ギミックで端末を選んできました。そんな筆者が、最近はスマホを手に持つのが面倒に。おもちゃとガラケーに夢中だった頃を振り返り、モノ好きとして願うことをつづります。"
+      ],
+      "published_at": "2026-12-29T08:00:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "08:00",
+      "is_today": true
+    },
+    {
+      "id": "a0a30a72fdd4",
+      "title": "2026年、読者が気になったのはAIの「効果」と「置き場所」　ITmedia AI＋のヒット記事で振り返る",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/29/2000004430/",
+      "media": "ITmedia Top",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/29/2000004430/10016071/2048",
+      "summary": "ITmedia AI＋で2026年に最も読まれた独自コンテンツは、セブンイレブンのAI生成掲示物を巡る記事だった。年間ランキングの上位50本からは、AIの「効果」と「置き場所」への関心が浮かび上がる。ヒット記事で1年を振り返る。",
+      "summary_bullets": [
+        "ITmedia AI＋で2026年に最も読まれた独自コンテンツは、セブンイレブンのAI生成掲示物を巡る記事だった。年間ランキングの上位50本からは、AIの「効果」と「置き場所」への関心が浮かび上がる。ヒット記事で1年を振り返る。"
+      ],
+      "published_at": "2026-12-29T08:00:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "08:00",
+      "is_today": true
+    },
+    {
+      "id": "5fb1bd80b4c2",
+      "title": "Google、来年は検索結果に会話形式で広告を入れてくるやも？",
+      "url": "https://www.gizmodo.jp/article/2612-google-conversational-ads-ai-search/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/26/d9ddc67e-9896-4e42-bb61-6cc8c29b1b04/original.jpg?w=1200",
+      "summary": "Googleが、AIによる検索概要や会話形式の回答内に広告を挿入する新フォーマットをテスト中。",
+      "summary_bullets": [
+        "Googleが、AIによる検索概要や会話形式の回答内に広告を挿入する新フォーマットをテスト中。"
+      ],
+      "published_at": "2026-12-29T08:00:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "08:00",
+      "is_today": true
+    },
+    {
+      "id": "82475dc8977d",
+      "title": "岡嶋和幸の「あとで買う」 2,069点目：足元の蒸れや冷えに対応するフットレスト - デジカメ Watch",
+      "url": "https://dc.watch.impress.co.jp/docs/column/okajima/2168451.html",
+      "media": "デジカメ Watch",
+      "genre": "camera",
+      "genre_name": "カメラ・写真",
+      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2168/451/01.jpg",
+      "summary": "ネットショップのカートの中にある「あとで買う」には、様子見をしているなど気になるアイテムがたくさん入っています。この連載では、フォトライフに関連する製品を中心にその中身をお届けします。どのような物に興味を持ち、どのような視点で選んでいるのかなど、日々の物欲をお楽しみください。",
+      "summary_bullets": [
+        "ネットショップのカートの中にある「あとで買う」には、様子見をしているなど気になるアイテムがたくさん入っています。この連載では、フォトライフに関連する製品を中心にその中身をお届けします。どのような物に興味を持ち、どのような視点で選んでいるのかなど、日々の物欲をお楽しみください。"
+      ],
+      "published_at": "2026-12-29T07:00:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "07:00",
+      "is_today": true
+    },
+    {
+      "id": "d8e9c56acd21",
+      "title": "100枚売れる店に「あえて50枚」しか置かない　RIZIN榊原CEOに聞く「飢餓感」のIP戦略",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/29/news025.html",
+      "media": "ITmedia Top",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://image.itmedia.co.jp/business/articles/2612/29/cover_news025.jpg",
+      "summary": "格闘技イベント「RIZIN」のIP展開が快進撃を続けている。バンダイとの「ツインウエハース&#39;26」が12月7日に発売され、しまむらとのコラボ第4弾も全国約1420店舗で展開中だ。だが榊原信行CEOは「正直、出し過ぎだ」と危機感を隠さない。2年連続200万個出荷でも手放しで喜ばない理由とは何か。100枚売れる店に「あえて50枚」しか置かない、熱狂を枯らさない“飢餓感”の供給コントロール術に迫る。",
+      "summary_bullets": [
+        "格闘技イベント「RIZIN」のIP展開が快進撃を続けている。バンダイとの「ツインウエハース&#39;26」が12月7日に発売され、しまむらとのコラボ第4弾も全国約1420店舗で展開中だ。だが榊原信行CEOは「正直、出し過ぎだ」と危機感を隠さない。2年連続200万個出荷でも手放しで喜ばない理由とは何か。100枚売れる店に「あえて50枚」しか置かない、熱狂..."
+      ],
+      "published_at": "2026-12-29T07:00:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "07:00",
+      "is_today": true
+    },
+    {
+      "id": "7e9ba9068d5e",
+      "title": "【2026年ヒット記事・CX編】AIで激変するマーケティング、現場でいま何が？",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/29/news013.html",
+      "media": "ITmedia Top",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://image.itmedia.co.jp/business/articles/2612/29/cover_news013.jpg",
+      "summary": "ITmedia ビジネスオンラインのCXに関する専門コーナー「CX Experts」のヒット記事をまとめて紹介する。",
+      "summary_bullets": [
+        "ITmedia ビジネスオンラインのCXに関する専門コーナー「CX Experts」のヒット記事をまとめて紹介する。"
+      ],
+      "published_at": "2026-12-29T07:00:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "07:00",
+      "is_today": true
+    },
+    {
+      "id": "057f71492d71",
+      "title": "脱・三日坊主！　MetaのAIエージェント「Muse」にカレンダー・メールを連携して「新年の目標設定」をする方法",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/29/news015.html",
+      "media": "ITmedia Top",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://image.itmedia.co.jp/business/articles/2612/29/cover_news015.png",
+      "summary": "新年に目標を立てても、すぐに忘れてしまい長続きしません。目標設定や進捗管理を無理なく続けられる方法はありますか？",
+      "summary_bullets": [
+        "新年に目標を立てても、すぐに忘れてしまい長続きしません。目標設定や進捗管理を無理なく続けられる方法はありますか？"
+      ],
+      "published_at": "2026-12-29T07:00:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "07:00",
+      "is_today": true
+    },
+    {
+      "id": "c8ac6872b28c",
+      "title": "【簡単なのにすごい! Photoshop 1分講座】「トーンカーブ」と「ワープ」で紙がめくれた表現を簡単に作成！",
+      "url": "https://pc.watch.impress.co.jp/docs/column/1minute_photoshop/2168539.html",
+      "media": "PC Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2168/539/tn.jpg",
+      "summary": "【簡単なのにすごい! Photoshop 1分講座】「トーンカーブ」と「ワープ」で紙がめくれた表現を簡単に作成！",
+      "summary_bullets": [
+        "（本文リンク先をご覧ください）"
+      ],
+      "published_at": "2026-12-29T06:38:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "06:38",
+      "is_today": true
+    },
+    {
+      "id": "51de0af52c4c",
+      "title": "【西川和久の不定期コラム】コードも日常作業もAI任せ、でも原稿は手書き。エージェントに進んだ2026年",
+      "url": "https://pc.watch.impress.co.jp/docs/column/nishikawa/2168456.html",
+      "media": "PC Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2168/456/H00.jpg",
+      "summary": "【西川和久の不定期コラム】コードも日常作業もAI任せ、でも原稿は手書き。エージェントに進んだ2026年",
+      "summary_bullets": [
+        "（本文リンク先をご覧ください）"
+      ],
+      "published_at": "2026-12-29T06:06:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "06:06",
+      "is_today": true
+    },
+    {
+      "id": "12fd9c6105f9",
+      "title": "故障したポータブル電源、どう手放す？Ankerの回収に申し込んで分かったこと",
+      "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2168329.html",
+      "media": "PC Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2168/329/01.jpg",
+      "summary": "故障などで不要になったモバイルバッテリの回収方法は、近年は官民問わず整備が進みつつあり、また啓蒙活動もさかんに行なわれたことで、認知度も高まりつつある。具体的な手順の隅々まで把握していなくとも「一般ごみや不燃ごみに出すのはNG」という事実自体は、多くの人が認識するようになったのではないだろうか。",
+      "summary_bullets": [
+        "故障などで不要になったモバイルバッテリの回収方法は、近年は官民問わず整備が進みつつあり、また啓蒙活動もさかんに行なわれたことで、認知度も高まりつつある。具体的な手順の隅々まで把握していなくとも「一般ごみや不燃ごみに出すのはNG」という事実自体は、多くの人が認識するようになったのではないだろうか。"
+      ],
+      "published_at": "2026-12-29T06:06:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "06:06",
+      "is_today": true
+    },
+    {
+      "id": "abead88847e0",
+      "title": "【AIこんな感じで使ってます】スペック解説の下書きはAI任せ、評価は自分でしゃべって書く",
+      "url": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2168469.html",
+      "media": "PC Watch",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2168/469/PH01.png",
+      "summary": "PC Watchの劉さんからなかなか際どい依頼がありました。すごくぶっちゃけると、どの編集部とも、仕事でどのぐらいAIを使っていいのかということについて話し合ったことはありません。あと、どのようにAIを使っているのかを書けば、いわばライターとして仕事をする上でのノウハウをお伝えすることになります。ということで、2つの理由からこの「AIこんな感じで使ってます」という連載は結構際どい企画だなと最初は感じました。",
+      "summary_bullets": [
+        "PC Watchの劉さんからなかなか際どい依頼がありました。すごくぶっちゃけると、どの編集部とも、仕事でどのぐらいAIを使っていいのかということについて話し合ったことはありません。あと、どのようにAIを使っているのかを書けば、いわばライターとして仕事をする上でのノウハウをお伝えすることになります。ということで、2つの理由からこの「AIこんな感じで使って..."
+      ],
+      "published_at": "2026-12-29T06:03:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "06:03",
+      "is_today": true
+    },
+    {
+      "id": "96906978746e",
+      "title": "[格安スマホ＆SIMトレンドチェック！] 「JALモバイル」担当者が語るイチオシポイントをチェック！　MVNOの中の人に聞く「ここがイチオシ！」2026→27",
+      "url": "https://k-tai.watch.impress.co.jp/docs/sim/2168611.html",
+      "media": "ケータイ Watch",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
+      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/611/001.jpg",
+      "summary": "年末年始恒例企画の「MVNOの中の人に聞く『ここがイチオシ！』」が今年も開催！",
+      "summary_bullets": [
+        "年末年始恒例企画の「MVNOの中の人に聞く『ここがイチオシ！』」が今年も開催！"
+      ],
+      "published_at": "2026-12-29T06:00:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "06:00",
+      "is_today": true
+    },
+    {
+      "id": "a08dee951785",
+      "title": "[電子書籍人気ランキング] 電子書籍人気ランキング（12月18日～12月24日）",
+      "url": "https://k-tai.watch.impress.co.jp/docs/ranking/galapagos_ranking/2168578.html",
+      "media": "ケータイ Watch",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
+      "thumbnail": "https://k-tai.watch.impress.co.jp/include/common/p01/images/logo/ktw.l.png",
+      "summary": "今週のコミックランキングは、トップに『ワンパンマン 38』が浮上！2位の『ブルーピリオド（２０）』は、東京藝大３年め、海外のアートイベントへ！3位には、小学館漫画賞受賞のSFドラマ『COSMOS（１０）』がランクインしました。",
+      "summary_bullets": [
+        "今週のコミックランキングは、トップに『ワンパンマン 38』が浮上！2位の『ブルーピリオド（２０）』は、東京藝大３年め、海外のアートイベントへ！3位には、小学館漫画賞受賞のSFドラマ『COSMOS（１０）』がランクインしました。"
+      ],
+      "published_at": "2026-12-29T06:00:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "06:00",
+      "is_today": true
+    },
+    {
+      "id": "2f9be20a20cb",
+      "title": "ソフトバンク、冬コミ「C109」での電波対策を強化――ミリ波Wi-Fiやスターリンクを活用",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2167083.html",
+      "media": "ケータイ Watch",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
+      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/083/w3-2.jpg",
+      "summary": "ソフトバンクは、29日～31日に東京ビッグサイト（東京都江東区）で開催される「コミックマーケット109」（C109、冬コミ）に向け、コミケ会場で通信品質対策を実施する。会場周辺の立地特性に合わせ、東ホール側と西ホール側それぞれの待機列で異なる対策を講じるほか、1分間隔のデータ取得による5Gネットワークの高速自動最適化などを適用し、混雑時のつながりやすさを高める。",
+      "summary_bullets": [
+        "ソフトバンクは、29日～31日に東京ビッグサイト（東京都江東区）で開催される「コミックマーケット109」（C109、冬コミ）に向け、コミケ会場で通信品質対策を実施する。会場周辺の立地特性に合わせ、東ホール側と西ホール側それぞれの待機列で異なる対策を講じるほか、1分間隔のデータ取得による5Gネットワークの高速自動最適化などを適用し、混雑時のつながりやすさ..."
+      ],
+      "published_at": "2026-12-29T06:00:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "06:00",
+      "is_today": true
+    },
+    {
+      "id": "5838e725d21b",
+      "title": "[本日の一品]デジタル数字定規・透明スマホ・LED流体キーホルダー、便利さより「触り心地」で選んだ2026年の3品",
+      "url": "https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2164233.html",
+      "media": "ケータイ Watch",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
+      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2164/233/sub2.jpg",
+      "summary": "年末なので、今年の「本日の一品」から3品を選んでみた。せっかくなら、日ごろ一番使っているモノを選ぶのが順当だろう。",
+      "summary_bullets": [
+        "年末なので、今年の「本日の一品」から3品を選んでみた。せっかくなら、日ごろ一番使っているモノを選ぶのが順当だろう。"
+      ],
+      "published_at": "2026-12-29T06:00:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "06:00",
+      "is_today": true
+    },
+    {
+      "id": "d4b2e00d8b1d",
+      "title": "実質値上げとボリュームディスカウント廃止の真意――AI時代に向けたMicrosoftの料金・パートナー戦略を読み解く",
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/29/news021.html",
+      "media": "ITmedia Top",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://image.itmedia.co.jp/pcuser/articles/2612/29/cover_news021.jpg",
+      "summary": "Microsoftが、AI関連機能の“追加課金”を一元管理できる「AI Flex Plan」を発表した。一方で、従来のディスカウントプログラムは段階的な廃止が進み、実質的な値上げにもつながっている。料金体系の見直しは、再販を担うパートナー企業に何をもたらすのか。その背景にある戦略の変化を読み解く。",
+      "summary_bullets": [
+        "Microsoftが、AI関連機能の“追加課金”を一元管理できる「AI Flex Plan」を発表した。一方で、従来のディスカウントプログラムは段階的な廃止が進み、実質的な値上げにもつながっている。料金体系の見直しは、再販を担うパートナー企業に何をもたらすのか。その背景にある戦略の変化を読み解く。"
+      ],
+      "published_at": "2026-12-29T06:00:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "06:00",
+      "is_today": true
+    },
+    {
+      "id": "d9dbedc52815",
+      "title": "ポイント禁止・手数料3％規制でも勝てるか？　さとふる副社長に聞く「脱・販促」の鉄則",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/29/news019.html",
+      "media": "ITmedia Top",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://image.itmedia.co.jp/business/articles/2612/29/cover_news019.jpg",
+      "summary": "ポイント付与禁止に加え、仲介手数料の上限も2029年には3％へ引き下げられる方針が決まったふるさと納税市場。値引きやポイントという「販促の武器」を奪われたとき、企業はどこに経営資源を投じるべきか。大手・さとふるの青木大介副社長は、返礼品開発から傷みやすい果物の梱包・出荷、配送事故の改善まで担う戦略を明かす。経済圏のポイント競争から脱却し、選ばれ続ける差別化の鉄則に迫る。",
+      "summary_bullets": [
+        "ポイント付与禁止に加え、仲介手数料の上限も2029年には3％へ引き下げられる方針が決まったふるさと納税市場。値引きやポイントという「販促の武器」を奪われたとき、企業はどこに経営資源を投じるべきか。大手・さとふるの青木大介副社長は、返礼品開発から傷みやすい果物の梱包・出荷、配送事故の改善まで担う戦略を明かす。経済圏のポイント競争から脱却し、選ばれ続ける差..."
+      ],
+      "published_at": "2026-12-29T06:00:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "06:00",
+      "is_today": true
+    },
+    {
+      "id": "37d4fa94a011",
+      "title": "箱根駅伝「着用者0→31人」へ　PUMA“青学元主将”がシェア3位を狙う“泥臭い”マーケ戦略",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/29/news016.html",
+      "media": "ITmedia Top",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://image.itmedia.co.jp/business/articles/2612/29/cover_news016.jpg",
+      "summary": "2021年の箱根駅伝で着用選手「0人」だったPUMAが、わずか5年で31人へと急増させ、3位・ナイキまで「あと4人」に迫った。この逆転劇を裏で仕掛けるのが、青学大元主将の安藤悠哉氏だ。米ボストンの開発陣を「箱根の影響力」で口説き落とし、夏の高原に選手向けケア施設を無料開設。地道な試し履きから一般ランナーとの接点拡大、AI活用の本音まで、シェア3位を狙う“泥臭くも緻密な”マーケティング戦略に迫る。",
+      "summary_bullets": [
+        "2021年の箱根駅伝で着用選手「0人」だったPUMAが、わずか5年で31人へと急増させ、3位・ナイキまで「あと4人」に迫った。この逆転劇を裏で仕掛けるのが、青学大元主将の安藤悠哉氏だ。米ボストンの開発陣を「箱根の影響力」で口説き落とし、夏の高原に選手向けケア施設を無料開設。地道な試し履きから一般ランナーとの接点拡大、AI活用の本音まで、シェア3位を狙う..."
+      ],
+      "published_at": "2026-12-29T06:00:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "06:00",
+      "is_today": true
+    },
+    {
+      "id": "3336f7eb285b",
+      "title": "「iPhone Duo」のバッテリー消費を抑えるスタンバイモード設定　「充電中のみ」と起動する姿勢を見直そう",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/29/news001.html",
+      "media": "ITmedia Top",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/29/cover_news001.jpg",
+      "summary": "「iPhone Duo」は充電していなくても、縦向き・横向きのどちらでもスタンバイモードが起動する。バッテリー持ちを重視したい人に向けて、「充電中のみ」に限定する設定と、起動する姿勢を絞り込む設定を解説する。",
+      "summary_bullets": [
+        "「iPhone Duo」は充電していなくても、縦向き・横向きのどちらでもスタンバイモードが起動する。バッテリー持ちを重視したい人に向けて、「充電中のみ」に限定する設定と、起動する姿勢を絞り込む設定を解説する。"
+      ],
+      "published_at": "2026-12-29T06:00:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "06:00",
+      "is_today": true
+    },
+    {
+      "id": "ba438a9b3b40",
+      "title": "人混み「コミケ109」に挑むKDDIとソフトバンク　ネットワーク品質対策の内容を明らかに",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/29/news009.html",
+      "media": "ITmedia Mobile",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
+      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/29/cover_news009.jpg",
+      "summary": "12月29日から31日まで開催されるコミックマーケット109に向け、KDDIとソフトバンクが会場周辺の通信品質対策を発表した。KDDIは臨時基地局を8台へ増やし、Dual Band-MMU（DB-MMU）の適用範囲を拡大する。ソフトバンクはオフロード設定の見直しや5G SAへの接続誘導などで体感品質の底上げを図る。",
+      "summary_bullets": [
+        "12月29日から31日まで開催されるコミックマーケット109に向け、KDDIとソフトバンクが会場周辺の通信品質対策を発表した。KDDIは臨時基地局を8台へ増やし、Dual Band-MMU（DB-MMU）の適用範囲を拡大する。ソフトバンクはオフロード設定の見直しや5G SAへの接続誘導などで体感品質の底上げを図る。"
+      ],
+      "published_at": "2026-12-29T06:00:00+09:00",
+      "published_date": "2026-12-29",
+      "published_time": "06:00",
+      "is_today": true
+    },
     {
       "id": "7e260efdb990",
       "title": "[法林岳之の「週刊モバイルCATCH UP」]povo2.0のノウハウを活かしたベトナムのモバイルブランド「dayup」を試してみた",
@@ -469,40 +1404,6 @@
       "is_today": false
     },
     {
-      "id": "1256bb23c39b",
-      "title": "70年代から現在に至るまでのロックドラムのエッセンスを詰め込んだSDXライブラリ、 TOONTRACK「SDX – FIELDS OF ROCK」が40%OFF！",
-      "url": "https://computermusic.jp/2026/12/sdx-fields-of-rock/",
-      "media": "Computer Music Japan",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://computermusic.jp/wp-content/uploads/2024/09/TT520SN_TOP.png",
-      "summary": "70年代から現在に至るまでのロックドラムのエッセンスを詰め込んだSDXライブラリ、 TOONTRACK「SDX – FIELDS OF ROCK」が40%OFFとなっています。 お好きなDRUM MIDIを6... The post 70年代から現在に至るまでのロックドラムのエッセンスを詰め込んだSDXライブラリ、 TOONTRACK「SDX – FIELDS OF ROCK」が40%OFF！ first appeared on Computer Music Japan .",
-      "summary_bullets": [
-        "70年代から現在に至るまでのロックドラムのエッセンスを詰め込んだSDXライブラリ、 TOONTRACK「SDX – FIELDS OF ROCK」が40%OFFとなっています。 お好きなDRUM MIDIを6... The post 70年代から現在に至るまでのロックドラムのエッセンスを詰め込んだSDXライブラリ、 TOONTRACK「SDX – FI..."
-      ],
-      "published_at": "2026-12-28T17:17:09+09:00",
-      "published_date": "2026-12-28",
-      "published_time": "17:17",
-      "is_today": false
-    },
-    {
-      "id": "1ea2b74ace52",
-      "title": "アコースティック楽器本来の響きと、物物理モデルを取り入れたニューラル合成技術を組み合わせたニューラル音響モデリング・エンジン、Dreamtonics「Instrument X Collectionセット vol.1」が15%OFF！",
-      "url": "https://computermusic.jp/2026/12/instrument-x-collection-set/",
-      "media": "Computer Music Japan",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://computermusic.jp/wp-content/uploads/2026/12/VJ01007051_img_main.webp",
-      "summary": "アコースティック楽器本来の響きと、物物理モデルを取り入れたニューラル合成技術を組み合わせたニューラル音響モデリング・エンジン、Dreamtonics「Instrument X Collectionセット vol.1」が1... The post アコースティック楽器本来の響きと、物物理モデルを取り入れたニューラル合成技術を組み合わせたニューラル音響モデリング・エンジン、Dreamtonics「Instrument X Collectionセット vol.1」が15%OFF！ first appeared on Computer Music Japan .",
-      "summary_bullets": [
-        "アコースティック楽器本来の響きと、物物理モデルを取り入れたニューラル合成技術を組み合わせたニューラル音響モデリング・エンジン、Dreamtonics「Instrument X Collectionセット vol.1」が1... The post アコースティック楽器本来の響きと、物物理モデルを取り入れたニューラル合成技術を組み合わせたニューラル音響モデ..."
-      ],
-      "published_at": "2026-12-28T17:15:18+09:00",
-      "published_date": "2026-12-28",
-      "published_time": "17:15",
-      "is_today": false
-    },
-    {
       "id": "29ac18bc241a",
       "title": "FeliCa対応のミッドレンジ「moto g37j」が27％オフの2万7999円から",
       "url": "https://www.itmedia.co.jp/mobile/articles/2612/28/news068.html",
@@ -656,40 +1557,6 @@
       "is_today": false
     },
     {
-      "id": "71ffc4294008",
-      "title": "【12/31まで】さらなる可能性を広げる音楽制作バンドル、Native Instruments「Komplete 26 Ultimate」が50%OFF！",
-      "url": "https://computermusic.jp/2026/12/komplete-26-ultimate/",
-      "media": "Computer Music Japan",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://computermusic.jp/wp-content/uploads/2026/05/1-Komplete-26-Ultimate-MAIN-HERO-ASSET-1-e1777935574753.jpg",
-      "summary": "さらなる可能性を広げる音楽制作バンドル、Native Instruments「Komplete 26 Ultimate」が50%OFFとなっています。 今回のブラックフライデーセールは、Komplete 26の半額だけで... The post 【12/31まで】さらなる可能性を広げる音楽制作バンドル、Native Instruments「Komplete 26 Ultimate」が50%OFF！ first appeared on Computer Music Japan .",
-      "summary_bullets": [
-        "さらなる可能性を広げる音楽制作バンドル、Native Instruments「Komplete 26 Ultimate」が50%OFFとなっています。 今回のブラックフライデーセールは、Komplete 26の半額だけで... The post 【12/31まで】さらなる可能性を広げる音楽制作バンドル、Native Instruments「Komple..."
-      ],
-      "published_at": "2026-12-28T15:47:29+09:00",
-      "published_date": "2026-12-28",
-      "published_time": "15:47",
-      "is_today": false
-    },
-    {
-      "id": "46e43fa973b0",
-      "title": "究極のエピック・パーカッションライブラリ、Heavyocity「Damage 2」が42%OFF！",
-      "url": "https://computermusic.jp/2026/12/heavyocity-damage-2/",
-      "media": "Computer Music Japan",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://computermusic.jp/wp-content/uploads/2020/08/D2_MFX-e1596548004462.jpg",
-      "summary": "究極のエピック・パーカッションライブラリ、Heavyocity「Damage 2」が42%OFFとなっています。 Heavyocityではホリデーセールを開催中です。合わせてチェックしてみてください。 Damage 2 ... The post 究極のエピック・パーカッションライブラリ、Heavyocity「Damage 2」が42%OFF！ first appeared on Computer Music Japan .",
-      "summary_bullets": [
-        "究極のエピック・パーカッションライブラリ、Heavyocity「Damage 2」が42%OFFとなっています。 Heavyocityではホリデーセールを開催中です。合わせてチェックしてみてください。 Damage 2 ... The post 究極のエピック・パーカッションライブラリ、Heavyocity「Damage 2」が42%OFF！ firs..."
-      ],
-      "published_at": "2026-12-28T15:44:35+09:00",
-      "published_date": "2026-12-28",
-      "published_time": "15:44",
-      "is_today": false
-    },
-    {
       "id": "8ac73724715c",
       "title": "楽天ペイ、おみくじで最大1万ポイント進呈　お買いものパンダのスピーカーも",
       "url": "https://k-tai.watch.impress.co.jp/docs/news/2168557.html",
@@ -721,23 +1588,6 @@
       "published_at": "2026-12-28T15:28:26+09:00",
       "published_date": "2026-12-28",
       "published_time": "15:28",
-      "is_today": false
-    },
-    {
-      "id": "029d65f0c084",
-      "title": "オーディオ制作の品質とキャラクターを高めるために設計された先進的なプラグイン、DOTEC-AUDIO「DeeEdge」60%OFF！",
-      "url": "https://computermusic.jp/2026/12/deeedge-sale/",
-      "media": "Computer Music Japan",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://computermusic.jp/wp-content/uploads/2024/05/deeedge.jpg",
-      "summary": "オーディオ制作の品質とキャラクターを高めるために設計された先進的なプラグイン、DOTEC-AUDIO「DeeEdge」60%OFFとなっています。 DOTEC-AUDIOでは、ブラックフライデーセールを開催中です。合わせ... The post オーディオ制作の品質とキャラクターを高めるために設計された先進的なプラグイン、DOTEC-AUDIO「DeeEdge」60%OFF！ first appeared on Computer Music Japan .",
-      "summary_bullets": [
-        "オーディオ制作の品質とキャラクターを高めるために設計された先進的なプラグイン、DOTEC-AUDIO「DeeEdge」60%OFFとなっています。 DOTEC-AUDIOでは、ブラックフライデーセールを開催中です。合わせ... The post オーディオ制作の品質とキャラクターを高めるために設計された先進的なプラグイン、DOTEC-AUDIO「Dee..."
-      ],
-      "published_at": "2026-12-28T15:25:08+09:00",
-      "published_date": "2026-12-28",
-      "published_time": "15:25",
       "is_today": false
     },
     {
@@ -860,23 +1710,6 @@
       "is_today": false
     },
     {
-      "id": "bccb6dd522b4",
-      "title": "レンジフード上の頑固な油ホコリも、水も洗剤もなしできれいになった。半世紀愛される「サッサ」に大掃除を託す",
-      "url": "https://www.gizmodo.jp/article/2612-kincho-sassa-cleaning-sheet/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/25/3a564c30-fe1e-4bc9-b1ba-6068195588d5/original.png?w=1200",
-      "summary": "半世紀以上愛用されているKINCHOのサッサは、水も洗剤も使わずにテレビ周りのホコリやキッチンの油汚れを落とせる使い捨てシートである。",
-      "summary_bullets": [
-        "半世紀以上愛用されているKINCHOのサッサは、水も洗剤も使わずにテレビ周りのホコリやキッチンの油汚れを落とせる使い捨てシートである。"
-      ],
-      "published_at": "2026-12-28T14:35:00+09:00",
-      "published_date": "2026-12-28",
-      "published_time": "14:35",
-      "is_today": false
-    },
-    {
       "id": "352b2c78899e",
       "title": "Amazonの初売りで「dポイント」を使うと抽選で最大10万ポイント、初連携で20％還元も",
       "url": "https://k-tai.watch.impress.co.jp/docs/news/2168543.html",
@@ -945,57 +1778,6 @@
       "is_today": false
     },
     {
-      "id": "d09cf0cb3b9e",
-      "title": "現代のプロデューサーのために設計された50年にわたるシンセシスバンドル、UVI「Vintage Vault 5」が50%OFF！",
-      "url": "https://computermusic.jp/2026/12/vintage-vault-5/",
-      "media": "Computer Music Japan",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://computermusic.jp/wp-content/uploads/2026/04/vintage-vault-5-uvi.jpg",
-      "summary": "現代のプロデューサーのために設計された50年にわたるシンセシスバンドル、UVI「Vintage Vault 5」が50%OFFとなっています。 UVIでは、オールスターズセールを開催中です。合わせてチェックしてみてくださ... The post 現代のプロデューサーのために設計された50年にわたるシンセシスバンドル、UVI「Vintage Vault 5」が50%OFF！ first appeared on Computer Music Japan .",
-      "summary_bullets": [
-        "現代のプロデューサーのために設計された50年にわたるシンセシスバンドル、UVI「Vintage Vault 5」が50%OFFとなっています。 UVIでは、オールスターズセールを開催中です。合わせてチェックしてみてくださ... The post 現代のプロデューサーのために設計された50年にわたるシンセシスバンドル、UVI「Vintage Vault ..."
-      ],
-      "published_at": "2026-12-28T13:31:32+09:00",
-      "published_date": "2026-12-28",
-      "published_time": "13:31",
-      "is_today": false
-    },
-    {
-      "id": "f54196509a88",
-      "title": "世界に約500台。Appleが日本向けに作ったド派手Macがオークションに登場",
-      "url": "https://www.gizmodo.jp/article/2612-apple-japan-limited-powerbook-170-auction/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/25/d43ca447-852f-4127-9156-218f047fcced/original.jpg?w=1200",
-      "summary": "1992年に日本限定約500台で製造されたPowerBook 170の未使用品が米オークションに出品されています。過去には162万円で落札されており、今回はどのくらいになるのか興味津々です。",
-      "summary_bullets": [
-        "1992年に日本限定約500台で製造されたPowerBook 170の未使用品が米オークションに出品されています。過去には162万円で落札されており、今回はどのくらいになるのか興味津々です。"
-      ],
-      "published_at": "2026-12-28T13:30:00+09:00",
-      "published_date": "2026-12-28",
-      "published_time": "13:30",
-      "is_today": false
-    },
-    {
-      "id": "9851658a20ea",
-      "title": "ヘヴィロック+メタルに理想的なリッチでダークなトーンを持つ7弦ギター音源、IMPACT SOUNDWORKS「SHREDDAGE 3 JUPITER」が33%OFF！",
-      "url": "https://computermusic.jp/2026/12/shreddage-3-jupiter/",
-      "media": "Computer Music Japan",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://computermusic.jp/wp-content/uploads/2023/12/shot_ISWS3JPT_1.jpg",
-      "summary": "ヘヴィロック+メタルに理想的なリッチでダークなトーンを持つ7弦ギター音源、IMPACT SOUNDWORKS「SHREDDAGE 3 JUPITER」が33%OFFとなっています。 Impact Soundworksでは... The post ヘヴィロック+メタルに理想的なリッチでダークなトーンを持つ7弦ギター音源、IMPACT SOUNDWORKS「SHREDDAGE 3 JUPITER」が33%OFF！ first appeared on Computer Music Japan .",
-      "summary_bullets": [
-        "ヘヴィロック+メタルに理想的なリッチでダークなトーンを持つ7弦ギター音源、IMPACT SOUNDWORKS「SHREDDAGE 3 JUPITER」が33%OFFとなっています。 Impact Soundworksでは... The post ヘヴィロック+メタルに理想的なリッチでダークなトーンを持つ7弦ギター音源、IMPACT SOUNDWORKS..."
-      ],
-      "published_at": "2026-12-28T13:16:50+09:00",
-      "published_date": "2026-12-28",
-      "published_time": "13:16",
-      "is_today": false
-    },
-    {
       "id": "61f49f1141b3",
       "title": "ESR、iPhoneやiPad、AirPods向けの福袋6種類を発売　5000円から",
       "url": "https://k-tai.watch.impress.co.jp/docs/news/2168520.html",
@@ -1047,23 +1829,6 @@
       "is_today": false
     },
     {
-      "id": "b5f7acd4af6e",
-      "title": "【12/28夕方まで】プロのミックス・エンジニアの秘密兵器Overstayer Recording Equipment M-A-Sを忠実にエミュレートした、Softube「Overstayer M-A-S」が74%OFF！",
-      "url": "https://computermusic.jp/2026/12/overstayer-m-a-s/",
-      "media": "Computer Music Japan",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://computermusic.jp/wp-content/uploads/2021/09/02-overstayer-mas-extended-high-res-gui-pluginboutique-e1631025607623.jpeg",
-      "summary": "プロのミックス・エンジニアの秘密兵器Overstayer Recording Equipment M-A-Sを忠実にエミュレートした、Softube「Overstayer M-A-S」が74%OFFとなっています。 So... The post 【12/28夕方まで】プロのミックス・エンジニアの秘密兵器Overstayer Recording Equipment M-A-Sを忠実にエミュレートした、Softube「Overstayer M-A-S」が74%OFF！ first appeared on Computer Music Japan .",
-      "summary_bullets": [
-        "プロのミックス・エンジニアの秘密兵器Overstayer Recording Equipment M-A-Sを忠実にエミュレートした、Softube「Overstayer M-A-S」が74%OFFとなっています。 So... The post 【12/28夕方まで】プロのミックス・エンジニアの秘密兵器Overstayer Recording Equi..."
-      ],
-      "published_at": "2026-12-28T13:01:23+09:00",
-      "published_date": "2026-12-28",
-      "published_time": "13:01",
-      "is_today": false
-    },
-    {
       "id": "8ba46d360642",
       "title": "AI用語の基礎知識 【第37回】「ユニファイドメモリ」とは――CPUとGPUがひとつのメモリを共有する仕組み　ローカルAIで注目される理由は？",
       "url": "https://ai.watch.impress.co.jp/docs/serial/glossary/2168116.html",
@@ -1074,23 +1839,6 @@
       "summary": "【第34回】では、チャットAIが利用者の好みや前提を覚える「AIのメモリー」を取り上げました。ただ、AIの世界で「メモリ」と言うときは、パソコン内部の記憶装置の構成を指すことも多くあります。",
       "summary_bullets": [
         "【第34回】では、チャットAIが利用者の好みや前提を覚える「AIのメモリー」を取り上げました。ただ、AIの世界で「メモリ」と言うときは、パソコン内部の記憶装置の構成を指すことも多くあります。"
-      ],
-      "published_at": "2026-12-28T13:00:00+09:00",
-      "published_date": "2026-12-28",
-      "published_time": "13:00",
-      "is_today": false
-    },
-    {
-      "id": "f2fc7b132298",
-      "title": "すぐスマホに戻ると思ってた。FUJIFILMの新型トイカメラが3日坊主にならないワケ",
-      "url": "https://www.gizmodo.jp/article/instaxpal2-fujifilm-review/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/27/83398ff9-1c43-4e0a-bf61-93ab254e563f/original.jpg?w=1200",
-      "summary": "初めてのカメラとして、FUJIFILMの「instax Pal 2」を買ったんです。とはいえ、結局スマホカメラに戻っちゃうのがオチだろうな〜と思っていたんですが、instax Pal 2にはそうならない理由がありました。",
-      "summary_bullets": [
-        "初めてのカメラとして、FUJIFILMの「instax Pal 2」を買ったんです。とはいえ、結局スマホカメラに戻っちゃうのがオチだろうな〜と思っていたんですが、instax Pal 2にはそうならない理由がありました。"
       ],
       "published_at": "2026-12-28T13:00:00+09:00",
       "published_date": "2026-12-28",
@@ -1115,23 +1863,6 @@
       "is_today": false
     },
     {
-      "id": "5bb4ea98e77f",
-      "title": "わずか数クリックでプロ品質のマスターを即座に生成するマスタリングプラグイン、Mastering The Mix「FASTER MASTER」が30%OFF！",
-      "url": "https://computermusic.jp/2026/12/faster-master-2/",
-      "media": "Computer Music Japan",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://computermusic.jp/wp-content/uploads/2025/09/faster-master.jpeg",
-      "summary": "わずか数クリックでプロ品質のマスターを即座に生成するマスタリングプラグイン、Mastering The Mix「FASTER MASTER」が30%OFFとなっています。 FASTER MASTER FASTER MAS... The post わずか数クリックでプロ品質のマスターを即座に生成するマスタリングプラグイン、Mastering The Mix「FASTER MASTER」が30%OFF！ first appeared on Computer Music Japan .",
-      "summary_bullets": [
-        "わずか数クリックでプロ品質のマスターを即座に生成するマスタリングプラグイン、Mastering The Mix「FASTER MASTER」が30%OFFとなっています。 FASTER MASTER FASTER MAS... The post わずか数クリックでプロ品質のマスターを即座に生成するマスタリングプラグイン、Mastering The Mi..."
-      ],
-      "published_at": "2026-12-28T12:46:50+09:00",
-      "published_date": "2026-12-28",
-      "published_time": "12:46",
-      "is_today": false
-    },
-    {
       "id": "d0e9d8b53699",
       "title": "2026年の年間アクセスランキングトップ100（2026年1月1日～12月28日） - Car Watch",
       "url": "https://car.watch.impress.co.jp/docs/rank/2168484.html",
@@ -1146,23 +1877,6 @@
       "published_at": "2026-12-28T12:38:59+09:00",
       "published_date": "2026-12-28",
       "published_time": "12:38",
-      "is_today": false
-    },
-    {
-      "id": "f7a38f706a4f",
-      "title": "幅広く活躍するキックとスネアにフォーカスして制作されたEZX拡張音源、Toontracks「Kicks & Snares EZX」が40%OFF！",
-      "url": "https://computermusic.jp/2026/12/kicks-snares-ezx/",
-      "media": "Computer Music Japan",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://computermusic.jp/wp-content/uploads/2020/01/KicksAndSnares_top-image-PluginBoutique-e1580297511414.jpg",
-      "summary": "幅広く活躍するキックとスネアにフォーカスして制作されたEZX拡張音源、Toontracks「Kicks & Snares EZX」が40%OFFとなっています。 Toontrakではホリデーセール2026を開催中... The post 幅広く活躍するキックとスネアにフォーカスして制作されたEZX拡張音源、Toontracks「Kicks & Snares EZX」が40%OFF！ first appeared on Computer Music Japan .",
-      "summary_bullets": [
-        "幅広く活躍するキックとスネアにフォーカスして制作されたEZX拡張音源、Toontracks「Kicks & Snares EZX」が40%OFFとなっています。 Toontrakではホリデーセール2026を開催中... The post 幅広く活躍するキックとスネアにフォーカスして制作されたEZX拡張音源、Toontracks「Kicks & Snar..."
-      ],
-      "published_at": "2026-12-28T12:31:55+09:00",
-      "published_date": "2026-12-28",
-      "published_time": "12:31",
       "is_today": false
     },
     {
@@ -1183,23 +1897,6 @@
       "is_today": false
     },
     {
-      "id": "36058175ba15",
-      "title": "オレンジにビビッときた。持ち運ぶなら、バッテリーの心配がない有線イヤホンが安心",
-      "url": "https://www.gizmodo.jp/article/2612-urbanista-san-francisco-review/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/22/7a1c4dc9-2676-41e5-9f2f-bf412274cbb6/original.jpg?w=1200",
-      "summary": "レトロな90'sの雰囲気が漂うUrbanistaの有線イヤホン「SAN FRANCISCO2」のポピーオレンジを購入。USB-C端子や絡みづらいファブリックケーブルを備え、会社用や私用スマホ、PCを使い分けるデスクワークで活躍するアイテム。",
-      "summary_bullets": [
-        "レトロな90'sの雰囲気が漂うUrbanistaの有線イヤホン「SAN FRANCISCO2」のポピーオレンジを購入。USB-C端子や絡みづらいファブリックケーブルを備え、会社用や私用スマホ、PCを使い分けるデスクワークで活躍するアイテム。"
-      ],
-      "published_at": "2026-12-28T12:30:00+09:00",
-      "published_date": "2026-12-28",
-      "published_time": "12:30",
-      "is_today": false
-    },
-    {
       "id": "b6de9772ecd8",
       "title": "AI通訳イヤホン「W4 Plus」発売。同時要約・AI議事録が追加料金なし",
       "url": "https://ai.watch.impress.co.jp/docs/news/2168500.html",
@@ -1212,23 +1909,6 @@
         "Timekettleは12月28日、AI通訳イヤホン「Timekettle W4 Plus」の国内一般販売を開始したと発表した。価格は67,999円。"
       ],
       "published_at": "2026-12-28T12:15:10+09:00",
-      "published_date": "2026-12-28",
-      "published_time": "12:15",
-      "is_today": false
-    },
-    {
-      "id": "acc8a46ddc47",
-      "title": "Apple Watch一択の時代が終わるかも。Appleが他社に3つの機能を開放へ",
-      "url": "https://www.gizmodo.jp/article/2612-apple-watch-alternatives-features-open/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/26/edb8400c-bfed-4a92-b3eb-57a2b779ff5a/original.jpg?w=1200",
-      "summary": "公正取引委員会の報告書により、Appleが2027年に通知の返信など3つの機能を他社製スマートウォッチへ開放する予定であることが明らかになりました。これでスマートウォッチ選びの幅が広がりますね。",
-      "summary_bullets": [
-        "公正取引委員会の報告書により、Appleが2027年に通知の返信など3つの機能を他社製スマートウォッチへ開放する予定であることが明らかになりました。これでスマートウォッチ選びの幅が広がりますね。"
-      ],
-      "published_at": "2026-12-28T12:15:00+09:00",
       "published_date": "2026-12-28",
       "published_time": "12:15",
       "is_today": false
@@ -1319,23 +1999,6 @@
       "is_today": false
     },
     {
-      "id": "01916286b22b",
-      "title": "「チーかわ」、チープでかわいいカシオの透明感、プラスティック感たっぷりの魅力",
-      "url": "https://www.gizmodo.jp/article/2612-casio-f91ws-review-plasticlove/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/17/393b3587-35c2-4b3f-b004-f2be2f50cd9b/original.png?w=1200",
-      "summary": "いろんな意味で「軽い」。重量わずか21gのカシオのデジタル腕時計F-91WS-7JHをレビューです。",
-      "summary_bullets": [
-        "いろんな意味で「軽い」。重量わずか21gのカシオのデジタル腕時計F-91WS-7JHをレビューです。"
-      ],
-      "published_at": "2026-12-28T12:00:00+09:00",
-      "published_date": "2026-12-28",
-      "published_time": "12:00",
-      "is_today": false
-    },
-    {
       "id": "0c3e96aef493",
       "title": "モトローラ、1月8日に新製品登場？　Xで「大キクナイ？」と予告",
       "url": "https://k-tai.watch.impress.co.jp/docs/news/2168499.html",
@@ -1397,23 +2060,6 @@
       "summary": "ダイハツ工業株式会社は、2027年1月15日（金）～1月17日（日）に幕張メッセで開催される「東京オートサロン2027」に、軽トールワゴン「タント」のコンセプトカーなどを出展する。",
       "summary_bullets": [
         "ダイハツ工業株式会社は、2027年1月15日（金）～1月17日（日）に幕張メッセで開催される「東京オートサロン2027」に、軽トールワゴン「タント」のコンセプトカーなどを出展する。"
-      ],
-      "published_at": "2026-12-28T11:30:00+09:00",
-      "published_date": "2026-12-28",
-      "published_time": "11:30",
-      "is_today": false
-    },
-    {
-      "id": "75d4bfc8fdde",
-      "title": "いいカメラって棒に似てくるんだよね。「Camp Snap 110D」でそう思った",
-      "url": "https://www.gizmodo.jp/article/camp-snap-110d/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/24/56095684-e75e-4d05-ac49-0e4835eb583d/original.png?w=1200",
-      "summary": "1970年代の110フィルムカメラを模したトイデジ「Camp Snap 110D」の海外取り寄せレビュー。物理スライド式スイッチや常時表示のバッテリー残量により操作性が向上し、写りの良さも継承されている。",
-      "summary_bullets": [
-        "1970年代の110フィルムカメラを模したトイデジ「Camp Snap 110D」の海外取り寄せレビュー。物理スライド式スイッチや常時表示のバッテリー残量により操作性が向上し、写りの良さも継承されている。"
       ],
       "published_at": "2026-12-28T11:30:00+09:00",
       "published_date": "2026-12-28",
@@ -1880,23 +2526,6 @@
       "is_today": false
     },
     {
-      "id": "9d31a1b96b54",
-      "title": "AI主要3社が2026年に発表したモデルを振り返る　「Mythos発表」「Fable提供停止」「Gemini巻き返し」など話題の尽きない1年",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004429/",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/28/2000004429/10016069/2048",
-      "summary": "OpenAI、Anthropic、Googleは2026年、主要なAIモデルを計40回発表した。「Fable 5」の提供停止、開発減速を巡る騒動、Geminiの巻き返しなど、話題の尽きなかった1年を振り返り、2027年を展望する。",
-      "summary_bullets": [
-        "OpenAI、Anthropic、Googleは2026年、主要なAIモデルを計40回発表した。「Fable 5」の提供停止、開発減速を巡る騒動、Geminiの巻き返しなど、話題の尽きなかった1年を振り返り、2027年を展望する。"
-      ],
-      "published_at": "2026-12-28T07:00:00+09:00",
-      "published_date": "2026-12-28",
-      "published_time": "07:00",
-      "is_today": false
-    },
-    {
       "id": "512821bccb52",
       "title": "駅のホームで30分会議してもクリア、デルに聞くAI時代の周辺機器 [Sponsored]",
       "url": "https://pc.watch.impress.co.jp/docs/topic/special/2165093.html",
@@ -1996,176 +2625,6 @@
       "published_at": "2026-12-28T05:39:00+09:00",
       "published_date": "2026-12-28",
       "published_time": "05:39",
-      "is_today": false
-    },
-    {
-      "id": "a1aa2adce4f3",
-      "title": "ラピダスがNVIDIAと挑む「世界で最も速い半導体製造」、どう実現する？　その構想は",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/28/news044.html",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://image.itmedia.co.jp/business/articles/2612/28/cover_news044.jpg",
-      "summary": "最先端半導体の量産を目指すラピダスは、新戦略「Rapidus CORE」と仮想工場構想「Rapidus DREAM」を発表した。NVIDIAとの連携や、完成品に近い600ミリ角パネルの初公開など、設計から製造までを一体化する「世界最短」への戦略を追う。",
-      "summary_bullets": [
-        "最先端半導体の量産を目指すラピダスは、新戦略「Rapidus CORE」と仮想工場構想「Rapidus DREAM」を発表した。NVIDIAとの連携や、完成品に近い600ミリ角パネルの初公開など、設計から製造までを一体化する「世界最短」への戦略を追う。"
-      ],
-      "published_at": "2026-12-28T05:30:00+09:00",
-      "published_date": "2026-12-28",
-      "published_time": "05:30",
-      "is_today": false
-    },
-    {
-      "id": "55c93df32595",
-      "title": "[みんなのケータイ]他社スマホでも使えるリモートシャッターが欲しくて「Xiaomi Watch S5 46mm」を買った",
-      "url": "https://k-tai.watch.impress.co.jp/docs/column/minna/2168424.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/424/00.jpg",
-      "summary": "以前も本コーナーでチラッと触れましたが、iPhone Duoを購入したことにより、最近は取材時にノートPCを持ち出さず、iPhone Duoとキーボードという布陣でメモを取るようになりました。",
-      "summary_bullets": [
-        "以前も本コーナーでチラッと触れましたが、iPhone Duoを購入したことにより、最近は取材時にノートPCを持ち出さず、iPhone Duoとキーボードという布陣でメモを取るようになりました。"
-      ],
-      "published_at": "2026-12-28T00:00:00+09:00",
-      "published_date": "2026-12-28",
-      "published_time": "00:00",
-      "is_today": false
-    },
-    {
-      "id": "705d6cbca021",
-      "title": "[スタパ齋藤の「スタパトロニクスMobile」]MetaのAI「Muse」を半月使い込んで月3499円契約へ、先回りアシストの実力とGeminiパイセンとの使い分け",
-      "url": "https://k-tai.watch.impress.co.jp/docs/column/stapa/2168252.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/252/thumb.jpg",
-      "summary": "本連載の2026年の更新は今回が最終。なので年末恒例の「今年の記事を振り返って」的な話にしようと思った。だが、振り返ると「俺の日常で急激に巨大化したAI」が背後に立ちはだかっていて、その後ろが見えなくて2026年を振り返れニャいぃ～、的な状態。",
-      "summary_bullets": [
-        "本連載の2026年の更新は今回が最終。なので年末恒例の「今年の記事を振り返って」的な話にしようと思った。だが、振り返ると「俺の日常で急激に巨大化したAI」が背後に立ちはだかっていて、その後ろが見えなくて2026年を振り返れニャいぃ～、的な状態。"
-      ],
-      "published_at": "2026-12-28T00:00:00+09:00",
-      "published_date": "2026-12-28",
-      "published_time": "00:00",
-      "is_today": false
-    },
-    {
-      "id": "fdfa056d1143",
-      "title": "[本日の一品]一昨年絶滅した昭和な「ウォッチバンドカレンダー」、2027年はどうする？",
-      "url": "https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2168126.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/126/2.jpg",
-      "summary": "師走の声を聞くようになると、毎年欠かさず手に入れてきたアイテムがある。腕時計のメタルベルトや革ベルトにクルッと折り曲げて巻き付ける、昭和レトロなアルミニウム製の「Watch Band Calendar（ウォッチバンドカレンダー）」だ。",
-      "summary_bullets": [
-        "師走の声を聞くようになると、毎年欠かさず手に入れてきたアイテムがある。腕時計のメタルベルトや革ベルトにクルッと折り曲げて巻き付ける、昭和レトロなアルミニウム製の「Watch Band Calendar（ウォッチバンドカレンダー）」だ。"
-      ],
-      "published_at": "2026-12-28T00:00:00+09:00",
-      "published_date": "2026-12-28",
-      "published_time": "00:00",
-      "is_today": false
-    },
-    {
-      "id": "5e331f78d2ed",
-      "title": "[石川温の「スマホ業界 Watch」]携帯各社から「四面楚歌」のNTT東西、自動運転EVバス参入にKDDIらが猛反発する背景とグループ内の構図",
-      "url": "https://k-tai.watch.impress.co.jp/docs/column/ishikawa/2167998.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/998/soumu02.jpg",
-      "summary": "NTT東日本と西日本が総務省の有識者会議で「四面楚歌」となっている。両社の提案に対して、KDDIやソフトバンク、楽天モバイルなどから猛反発を食らっているのだ。",
-      "summary_bullets": [
-        "NTT東日本と西日本が総務省の有識者会議で「四面楚歌」となっている。両社の提案に対して、KDDIやソフトバンク、楽天モバイルなどから猛反発を食らっているのだ。"
-      ],
-      "published_at": "2026-12-28T00:00:00+09:00",
-      "published_date": "2026-12-28",
-      "published_time": "00:00",
-      "is_today": false
-    },
-    {
-      "id": "2937f30a4211",
-      "title": "【連載第3回】「au PAY カード」と「au PAY ゴールドカード」、どっちを選ぶ？　違いとおトク度を比較[Sponsored]",
-      "url": "https://k-tai.watch.impress.co.jp/docs/topic/special/2157507.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2157/507/00.jpg",
-      "summary": "auフィナンシャルサービスが発⾏する「au PAY カード」と「au PAY ゴールドカード」。今回は両カードの違いや、それぞれのおトク度をチェックしてみよう。",
-      "summary_bullets": [
-        "auフィナンシャルサービスが発⾏する「au PAY カード」と「au PAY ゴールドカード」。今回は両カードの違いや、それぞれのおトク度をチェックしてみよう。"
-      ],
-      "published_at": "2026-12-28T00:00:00+09:00",
-      "published_date": "2026-12-28",
-      "published_time": "00:00",
-      "is_today": false
-    },
-    {
-      "id": "eef368bb29ec",
-      "title": "【日下部保雄の悠悠閑閑】すぎゆく2026年",
-      "url": "https://car.watch.impress.co.jp/docs/column/kusakabe/2168271.html",
-      "media": "Car Watch",
-      "genre": "car",
-      "genre_name": "自動車・モビリティ",
-      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2168/271/001.jpg",
-      "summary": "今年もあっという間に年末を迎えた。振り返れば、いろいろな出来事が頭をよぎる。楽しかったこと、夢中になったこと、そして少しばかり寂しい別れもあった。",
-      "summary_bullets": [
-        "今年もあっという間に年末を迎えた。振り返れば、いろいろな出来事が頭をよぎる。楽しかったこと、夢中になったこと、そして少しばかり寂しい別れもあった。"
-      ],
-      "published_at": "2026-12-28T00:00:00+09:00",
-      "published_date": "2026-12-28",
-      "published_time": "00:00",
-      "is_today": false
-    },
-    {
-      "id": "d8f37b6050d6",
-      "title": "2つの映像を自在にブレンドできる“遊べるビデオ・ミキサー”、LZX Industries TV Mixがデビュー…… スタンドアロン版とEurorack版の2タイプが発売",
-      "url": "https://icon.jp/archives/29306",
-      "media": "ICON",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://icon.jp/wp-content/uploads/2026/12/29306.jpg",
-      "summary": "LZX Industriesが新製品、TV Mixをアナウンス。2つの映像をさまざまな手法でブレンドできる、“遊べるビデオ・ミキサー”の登場です。 LZX Industries – TV Mix（イメージ画像 […]",
-      "summary_bullets": [
-        "LZX Industriesが新製品、TV Mixをアナウンス。2つの映像をさまざまな手法でブレンドできる、“遊べるビデオ・ミキサー”の登場です。 LZX Industries – TV Mix（イメージ画像 […]"
-      ],
-      "published_at": "2026-12-27T21:00:00+09:00",
-      "published_date": "2026-12-27",
-      "published_time": "21:00",
-      "is_today": false
-    },
-    {
-      "id": "91e69bc14fee",
-      "title": "格安ガジェットはあなどれない（特にライト系）――2026年7月を振り返る",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/27/news014.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/27/cover_news014.jpg",
-      "summary": "いわゆる「100円ショップ」が100円超の商品を扱い初めて結構な時間がたったと思うのですが、この“100円超の商品”がなかなかどうしてコストパフォーマンスに優れるものが多いんです。その1つが、ダイソーで330円の「人感・明暗センサーLEDバーライト（Type-C）」です。",
-      "summary_bullets": [
-        "いわゆる「100円ショップ」が100円超の商品を扱い初めて結構な時間がたったと思うのですが、この“100円超の商品”がなかなかどうしてコストパフォーマンスに優れるものが多いんです。その1つが、ダイソーで330円の「人感・明暗センサーLEDバーライト（Type-C）」です。"
-      ],
-      "published_at": "2026-12-27T19:00:00+09:00",
-      "published_date": "2026-12-27",
-      "published_time": "19:00",
-      "is_today": false
-    },
-    {
-      "id": "d15ad34ee4ee",
-      "title": "約8年ぶりの新作「INFOBAR ZERO」開封レポート　「使い道は後から考えればいい」と割り切って衝動買い",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/27/news013.html",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/27/cover_news013.jpg",
-      "summary": "約8年ぶりの新機種となるINFOBAR ZEROを購入し開封から初期設定までをレポートする。Wi-Fi設定時のテンキー入力に苦戦しつつも、タイルキーの押し心地や約128gの軽さが魅力的だ。用途を急いで決める必要はなく、持つ喜びを味わえるやさしい端末として2台持ちにも適している。",
-      "summary_bullets": [
-        "約8年ぶりの新機種となるINFOBAR ZEROを購入し開封から初期設定までをレポートする。Wi-Fi設定時のテンキー入力に苦戦しつつも、タイルキーの押し心地や約128gの軽さが魅力的だ。用途を急いで決める必要はなく、持つ喜びを味わえるやさしい端末として2台持ちにも適している。"
-      ],
-      "published_at": "2026-12-27T18:38:00+09:00",
-      "published_date": "2026-12-27",
-      "published_time": "18:38",
       "is_today": false
     }
   ]
