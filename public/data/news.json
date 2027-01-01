@@ -1,30 +1,30 @@
 {
-  "generated_at": "2027-01-01T16:27:15.178699+09:00",
-  "generated_at_formatted": "2027/01/01 16:27",
-  "target_date": "2027-01-01",
-  "yesterday_date": "2026-12-31",
-  "total_articles": 85,
-  "today_articles_count": 41,
+  "generated_at": "2027-01-02T01:51:50.553575+09:00",
+  "generated_at_formatted": "2027/01/02 01:51",
+  "target_date": "2027-01-02",
+  "yesterday_date": "2027-01-01",
+  "total_articles": 65,
+  "today_articles_count": 1,
   "genres": [
     {
       "id": "all",
       "name": "すべて",
-      "count": 85
+      "count": 65
     },
     {
       "id": "tech",
       "name": "テクノロジー・AI",
-      "count": 36
+      "count": 25
     },
     {
       "id": "mobile",
       "name": "モバイル・通信",
-      "count": 20
+      "count": 17
     },
     {
       "id": "camera",
       "name": "カメラ・写真",
-      "count": 10
+      "count": 6
     },
     {
       "id": "music",
@@ -34,7 +34,7 @@
     {
       "id": "car",
       "name": "自動車・モビリティ",
-      "count": 5
+      "count": 3
     },
     {
       "id": "appliance",
@@ -43,6 +43,176 @@
     }
   ],
   "articles": [
+    {
+      "id": "f048a4b27706",
+      "title": "ドコモ、「第103回箱根駅伝」で通信対策強化　5G設備を増強、d払いでの応援施策も",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2168063.html",
+      "media": "ケータイ Watch",
+      "genre": "mobile",
+      "genre_name": "モバイル・通信",
+      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/063/04.jpg",
+      "summary": "NTTドコモは、2027年1月2日・3日に開催される「第103回箱根駅伝」において、沿道で観戦する利用者や大会関係者の快適な通信環境を確保するため、通信ネットワークの対策を強化する。",
+      "summary_bullets": [
+        "NTTドコモは、2027年1月2日・3日に開催される「第103回箱根駅伝」において、沿道で観戦する利用者や大会関係者の快適な通信環境を確保するため、通信ネットワークの対策を強化する。"
+      ],
+      "published_at": "2027-01-02T00:00:00+09:00",
+      "published_date": "2027-01-02",
+      "published_time": "00:00",
+      "is_today": true
+    },
+    {
+      "id": "c9c2be5e5035",
+      "title": "吾輩は「未踏の島」である。名前はまだ無い",
+      "url": "https://www.gizmodo.jp/article/2612-new-uncharted-island-discovered-in-antarctica/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/gizmodo/dist/images/2026/04/13/2026-04-10_AntarcticExpeditionto%25E2%2580%2598DangerZone%25E2%2580%2599AccidentallyDiscoversPreviouslyUnchartedIsland_01_Top_Uncharted-Island-Weddell-Sea-Aerial-View.jpg?w=1200",
+      "summary": "探検隊が南極ウェッデル海で約6200平方メートルの未踏の島を発見。嵐を避ける航行中の偶然から判明したようです。",
+      "summary_bullets": [
+        "探検隊が南極ウェッデル海で約6200平方メートルの未踏の島を発見。嵐を避ける航行中の偶然から判明したようです。"
+      ],
+      "published_at": "2027-01-01T22:00:00+09:00",
+      "published_date": "2027-01-01",
+      "published_time": "22:00",
+      "is_today": false
+    },
+    {
+      "id": "c79d4d3b37cb",
+      "title": "「中国が技術を盗んでる！」と言ってたアメリカ、その逆もやってました",
+      "url": "https://www.gizmodo.jp/article/us-intelligence-sharing-ai-secrets-china/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/29/e3cf2008-f5b9-44ba-a834-8854c5754419/original.jpg?w=1200",
+      "summary": "12月8日のワシントンポスト紙によると、CIAなどの米情報機関が中国から入手した機密情報をOpenAIやGoogleなどの大手AI企業と共有している。オバマ元大統領やバイデン大統領の署名によって企業への営業秘密提供は禁じられているが、AI競争の優位性を保つために情報機関の関与が実態として行われている。",
+      "summary_bullets": [
+        "12月8日のワシントンポスト紙によると、CIAなどの米情報機関が中国から入手した機密情報をOpenAIやGoogleなどの大手AI企業と共有している。オバマ元大統領やバイデン大統領の署名によって企業への営業秘密提供は禁じられているが、AI競争の優位性を保つために情報機関の関与が実態として行われている。"
+      ],
+      "published_at": "2027-01-01T21:00:00+09:00",
+      "published_date": "2027-01-01",
+      "published_time": "21:00",
+      "is_today": false
+    },
+    {
+      "id": "464e984916c7",
+      "title": "記者たちの逆スパイ作戦。ハッカーに偽の機密資料を渡してGPSで追跡",
+      "url": "https://www.gizmodo.jp/article/journalist-reverse-spy-operation-hacker-gps/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/23/8c7d7088-b5c8-4d9e-86f9-3b9f1b6f2673/original.jpg?w=1200",
+      "summary": "米メディアの内部告発窓口乗っ取りを受け、アイスランドの記者グループがGPS付きHDDを使った逆スパイ作戦を実行。偽の機密データとして4K動画を渡して回収させ、アクセス解析から中国政府系ハッカーの関与を突き止めた。",
+      "summary_bullets": [
+        "米メディアの内部告発窓口乗っ取りを受け、アイスランドの記者グループがGPS付きHDDを使った逆スパイ作戦を実行。偽の機密データとして4K動画を渡して回収させ、アクセス解析から中国政府系ハッカーの関与を突き止めた。"
+      ],
+      "published_at": "2027-01-01T20:00:00+09:00",
+      "published_date": "2027-01-01",
+      "published_time": "20:00",
+      "is_today": false
+    },
+    {
+      "id": "8d0015fb1d5b",
+      "title": "重機をロボが動かす。建設現場へフィジカルAI導入、人材不足の解決策となるか",
+      "url": "https://www.gizmodo.jp/article/physical-ai-construction-robot/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/27/e83ebd1f-5c0e-47da-93d0-d98ace2bb569/original.jpg?w=1200",
+      "summary": "ドーナッツロボティクスと西松建設が資本業務提携を締結し、建設現場へのフィジカルAI導入に向けた共同開発を開始する。ヒューマノイドロボットが既存の油圧ショベルカーを操作する実験動画も公開されており、1年後の現場稼働を目指している。",
+      "summary_bullets": [
+        "ドーナッツロボティクスと西松建設が資本業務提携を締結し、建設現場へのフィジカルAI導入に向けた共同開発を開始する。ヒューマノイドロボットが既存の油圧ショベルカーを操作する実験動画も公開されており、1年後の現場稼働を目指している。"
+      ],
+      "published_at": "2027-01-01T19:00:00+09:00",
+      "published_date": "2027-01-01",
+      "published_time": "19:00",
+      "is_today": false
+    },
+    {
+      "id": "9325bba78bc9",
+      "title": "’80s〜’90sの宅録サウンドが得られる500 Seriesモジュール、ZON Audio CREQ & PEBX…… Mackie CRやPortastudio、BOSS BXにインスパイア",
+      "url": "https://icon.jp/archives/29368",
+      "media": "ICON",
+      "genre": "music",
+      "genre_name": "音楽・DJ",
+      "thumbnail": "https://icon.jp/wp-content/uploads/2027/01/29368.jpg",
+      "summary": "1980年代〜1990年代の“宅録サウンド”が得られる500 Seriesモジュールが登場しました。 ZON Audio – CREQ / PEBX イギリスのZON Audioというブランドから発売されたC […]",
+      "summary_bullets": [
+        "1980年代〜1990年代の“宅録サウンド”が得られる500 Seriesモジュールが登場しました。 ZON Audio – CREQ / PEBX イギリスのZON Audioというブランドから発売されたC […]"
+      ],
+      "published_at": "2027-01-01T19:00:00+09:00",
+      "published_date": "2027-01-01",
+      "published_time": "19:00",
+      "is_today": false
+    },
+    {
+      "id": "7b65d7d6b1b8",
+      "title": "今年こそ、バイブコーディングしませんか。ブラウザのページ（HTML）から始めるのがオススメ",
+      "url": "https://www.gizmodo.jp/article/2612-vibe-coding-html-browser-start/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/29/fb5ce1b9-bbd8-47a0-bf29-17541ab9e11d/original.jpg?w=1200",
+      "summary": "プログラミング未経験者でもアプリを開発できる「バイブコーディング」。その入門として、ブラウザで動くHTMLファイル1つをつくってみませんか？",
+      "summary_bullets": [
+        "プログラミング未経験者でもアプリを開発できる「バイブコーディング」。その入門として、ブラウザで動くHTMLファイル1つをつくってみませんか？"
+      ],
+      "published_at": "2027-01-01T18:00:00+09:00",
+      "published_date": "2027-01-01",
+      "published_time": "18:00",
+      "is_today": false
+    },
+    {
+      "id": "e5d098a430d7",
+      "title": "【1/2まで】テレキャスターのサウンドを忠実に再現、 IMPACT SOUNDWORKS「SHREDDAGE 3 TELOS」が31%OFF！",
+      "url": "https://computermusic.jp/2027/01/shreddage-3-telos/",
+      "media": "Computer Music Japan",
+      "genre": "music",
+      "genre_name": "音楽・DJ",
+      "thumbnail": "https://computermusic.jp/wp-content/uploads/2023/04/shot_ISWRTFS-e1682829129621.jpg",
+      "summary": "テレキャスターのサウンドを忠実に再現、 IMPACT SOUNDWORKS「SHREDDAGE 3 TELOS」が31%OFFとなっています。 Impact Soundworksでは、年末年始セールを開催中です。合わせて... The post 【1/2まで】テレキャスターのサウンドを忠実に再現、 IMPACT SOUNDWORKS「SHREDDAGE 3 TELOS」が31%OFF！ first appeared on Computer Music Japan .",
+      "summary_bullets": [
+        "テレキャスターのサウンドを忠実に再現、 IMPACT SOUNDWORKS「SHREDDAGE 3 TELOS」が31%OFFとなっています。 Impact Soundworksでは、年末年始セールを開催中です。合わせて... The post 【1/2まで】テレキャスターのサウンドを忠実に再現、 IMPACT SOUNDWORKS「SHREDDAGE..."
+      ],
+      "published_at": "2027-01-01T17:52:53+09:00",
+      "published_date": "2027-01-01",
+      "published_time": "17:52",
+      "is_today": false
+    },
+    {
+      "id": "f75ff072a3c1",
+      "title": "Omnisphere 3用の音色を1,700種類拡張するサウンドパック、Audiority「Omnisphere Total Bundle」が50％OFF！",
+      "url": "https://computermusic.jp/2027/01/omnisphere-total-bundle/",
+      "media": "Computer Music Japan",
+      "genre": "music",
+      "genre_name": "音楽・DJ",
+      "thumbnail": "https://computermusic.jp/wp-content/uploads/2019/02/OmnisphereTOTALBundle_pluginboutique.jpg",
+      "summary": "Omnisphere 3用の音色を1,700種類拡張するサウンドパック、Audiority「Omnisphere Total Bundle」が50％OFFとなっています。 Omnisphere Total Bundle ... The post Omnisphere 3用の音色を1,700種類拡張するサウンドパック、Audiority「Omnisphere Total Bundle」が50％OFF！ first appeared on Computer Music Japan .",
+      "summary_bullets": [
+        "Omnisphere 3用の音色を1,700種類拡張するサウンドパック、Audiority「Omnisphere Total Bundle」が50％OFFとなっています。 Omnisphere Total Bundle ... The post Omnisphere 3用の音色を1,700種類拡張するサウンドパック、Audiority「Omnisphe..."
+      ],
+      "published_at": "2027-01-01T17:46:05+09:00",
+      "published_date": "2027-01-01",
+      "published_time": "17:46",
+      "is_today": false
+    },
+    {
+      "id": "d605b9589739",
+      "title": "交換するだけ超簡単。ボートを「自動運転」にするハンドル",
+      "url": "https://www.gizmodo.jp/article/mobilepilot/",
+      "media": "ギズモード・ジャパン",
+      "genre": "tech",
+      "genre_name": "テクノロジー・AI",
+      "thumbnail": "https://media.loom-app.com/loom/2026/12/26/a8c199ed-12e6-49a4-84eb-d9273727c836/original.jpg?w=1200",
+      "summary": "SearebbelのMobilePilotは、ボート用のモーター内蔵ハンドルで交換は15分で完了し配線工事も不要。スマホアプリの地図で航路を指でなぞるだけで自動運転が可能になるが、センサー非搭載のため監視が必要。",
+      "summary_bullets": [
+        "SearebbelのMobilePilotは、ボート用のモーター内蔵ハンドルで交換は15分で完了し配線工事も不要。スマホアプリの地図で航路を指でなぞるだけで自動運転が可能になるが、センサー非搭載のため監視が必要。"
+      ],
+      "published_at": "2027-01-01T17:00:00+09:00",
+      "published_date": "2027-01-01",
+      "published_time": "17:00",
+      "is_today": false
+    },
     {
       "id": "7f7025e68083",
       "title": "AI「間違って全データを消してしまいました。申し訳ありません」",
@@ -58,24 +228,7 @@
       "published_at": "2027-01-01T16:00:00+09:00",
       "published_date": "2027-01-01",
       "published_time": "16:00",
-      "is_today": true
-    },
-    {
-      "id": "12527090d05f",
-      "title": "【1/1夕方5時まで】更なる進化を遂げた史上最強のドラム音源、Toontrack「Superior Drummer 3」が25%OFF！",
-      "url": "https://computermusic.jp/2027/01/superior-drummer-3/",
-      "media": "Computer Music Japan",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://computermusic.jp/wp-content/uploads/2022/10/shot_TT416SN.jpeg",
-      "summary": "更なる進化を遂げた史上最強のドラム音源、Toontrack「Superior Drummer 3」が25%OFFとなっています。 お好きなDRUM MIDIを6つ選べるバンドルセットも大変お得なので是非チェックを。 DR... The post 【1/1夕方5時まで】更なる進化を遂げた史上最強のドラム音源、Toontrack「Superior Drummer 3」が25%OFF！ first appeared on Computer Music Japan .",
-      "summary_bullets": [
-        "更なる進化を遂げた史上最強のドラム音源、Toontrack「Superior Drummer 3」が25%OFFとなっています。 お好きなDRUM MIDIを6つ選べるバンドルセットも大変お得なので是非チェックを。 DR... The post 【1/1夕方5時まで】更なる進化を遂げた史上最強のドラム音源、Toontrack「Superior Drum..."
-      ],
-      "published_at": "2027-01-01T14:31:35+09:00",
-      "published_date": "2027-01-01",
-      "published_time": "14:31",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "2a8b3b5bce27",
@@ -92,7 +245,7 @@
       "published_at": "2027-01-01T12:00:00+09:00",
       "published_date": "2027-01-01",
       "published_time": "12:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "19c8fd2c3e29",
@@ -109,7 +262,7 @@
       "published_at": "2027-01-01T12:00:00+09:00",
       "published_date": "2027-01-01",
       "published_time": "12:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "b5fd700d63b9",
@@ -126,7 +279,7 @@
       "published_at": "2027-01-01T12:00:00+09:00",
       "published_date": "2027-01-01",
       "published_time": "12:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "12bb265e149f",
@@ -143,7 +296,7 @@
       "published_at": "2027-01-01T11:46:12+09:00",
       "published_date": "2027-01-01",
       "published_time": "11:46",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "41071e336bbf",
@@ -160,7 +313,7 @@
       "published_at": "2027-01-01T11:31:49+09:00",
       "published_date": "2027-01-01",
       "published_time": "11:31",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "257785b4d839",
@@ -177,7 +330,7 @@
       "published_at": "2027-01-01T11:16:46+09:00",
       "published_date": "2027-01-01",
       "published_time": "11:16",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "e441a357cdcf",
@@ -194,7 +347,7 @@
       "published_at": "2027-01-01T11:01:24+09:00",
       "published_date": "2027-01-01",
       "published_time": "11:01",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "1ee79a8057c7",
@@ -211,24 +364,7 @@
       "published_at": "2027-01-01T10:46:06+09:00",
       "published_date": "2027-01-01",
       "published_time": "10:46",
-      "is_today": true
-    },
-    {
-      "id": "3c6890d784c2",
-      "title": "【1/1夕方5時まで】SDX人気ランキング1位！あらゆるジャンルで成功を収める“Frank Filipetti”シグネチャー・ライブラリ、 TOONTRACK「SDX – STORIES」が20%OFF！",
-      "url": "https://computermusic.jp/2027/01/sdx-stories-2/",
-      "media": "Computer Music Japan",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://computermusic.jp/wp-content/uploads/2023/09/TT620.jpg",
-      "summary": "あらゆるジャンルで成功を収める“Frank Filipetti”シグネチャー・ライブラリ、 TOONTRACK「SDX – STORIES」が20%OFFとなっています。 Toontrakではホリデーセール2... The post 【1/1夕方5時まで】SDX人気ランキング1位！あらゆるジャンルで成功を収める“Frank Filipetti”シグネチャー・ライブラリ、 TOONTRACK「SDX – STORIES」が20%OFF！ first appeared on Computer Music Japan .",
-      "summary_bullets": [
-        "あらゆるジャンルで成功を収める“Frank Filipetti”シグネチャー・ライブラリ、 TOONTRACK「SDX – STORIES」が20%OFFとなっています。 Toontrakではホリデーセール2... The post 【1/1夕方5時まで】SDX人気ランキング1位！あらゆるジャンルで成功を収める“Frank Filipetti”シグネチ..."
-      ],
-      "published_at": "2027-01-01T10:31:42+09:00",
-      "published_date": "2027-01-01",
-      "published_time": "10:31",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "d33d41da993f",
@@ -245,7 +381,7 @@
       "published_at": "2027-01-01T10:29:33+09:00",
       "published_date": "2027-01-01",
       "published_time": "10:29",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "191b0583db60",
@@ -262,7 +398,7 @@
       "published_at": "2027-01-01T10:27:31+09:00",
       "published_date": "2027-01-01",
       "published_time": "10:27",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "166b7d7a1399",
@@ -279,7 +415,7 @@
       "published_at": "2027-01-01T10:16:31+09:00",
       "published_date": "2027-01-01",
       "published_time": "10:16",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "9710f4daf64a",
@@ -296,7 +432,7 @@
       "published_at": "2027-01-01T10:01:35+09:00",
       "published_date": "2027-01-01",
       "published_time": "10:01",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "36bdba8731b5",
@@ -313,7 +449,7 @@
       "published_at": "2027-01-01T10:00:00+09:00",
       "published_date": "2027-01-01",
       "published_time": "10:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "224ab95de17d",
@@ -330,7 +466,7 @@
       "published_at": "2027-01-01T10:00:00+09:00",
       "published_date": "2027-01-01",
       "published_time": "10:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "ed8387038ca3",
@@ -347,7 +483,7 @@
       "published_at": "2027-01-01T10:00:00+09:00",
       "published_date": "2027-01-01",
       "published_time": "10:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "4f294e8477de",
@@ -364,7 +500,7 @@
       "published_at": "2027-01-01T10:00:00+09:00",
       "published_date": "2027-01-01",
       "published_time": "10:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "d2fb5517aa0d",
@@ -381,7 +517,7 @@
       "published_at": "2027-01-01T10:00:00+09:00",
       "published_date": "2027-01-01",
       "published_time": "10:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "e75687e5b69a",
@@ -398,7 +534,7 @@
       "published_at": "2027-01-01T09:46:54+09:00",
       "published_date": "2027-01-01",
       "published_time": "09:46",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "501a829455d3",
@@ -415,7 +551,7 @@
       "published_at": "2027-01-01T09:00:00+09:00",
       "published_date": "2027-01-01",
       "published_time": "09:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "a4b6fb600032",
@@ -432,7 +568,7 @@
       "published_at": "2027-01-01T09:00:00+09:00",
       "published_date": "2027-01-01",
       "published_time": "09:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "8b505bf2c454",
@@ -449,7 +585,7 @@
       "published_at": "2027-01-01T09:00:00+09:00",
       "published_date": "2027-01-01",
       "published_time": "09:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "9bd2f947a98d",
@@ -466,7 +602,7 @@
       "published_at": "2027-01-01T09:00:00+09:00",
       "published_date": "2027-01-01",
       "published_time": "09:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "f1cde68e1d84",
@@ -483,7 +619,7 @@
       "published_at": "2027-01-01T08:00:00+09:00",
       "published_date": "2027-01-01",
       "published_time": "08:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "83f0465409c0",
@@ -500,7 +636,7 @@
       "published_at": "2027-01-01T08:00:00+09:00",
       "published_date": "2027-01-01",
       "published_time": "08:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "a2c89af88dcc",
@@ -517,7 +653,7 @@
       "published_at": "2027-01-01T07:00:00+09:00",
       "published_date": "2027-01-01",
       "published_time": "07:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "f7f21e087a74",
@@ -534,7 +670,7 @@
       "published_at": "2027-01-01T06:00:00+09:00",
       "published_date": "2027-01-01",
       "published_time": "06:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "e379223dd643",
@@ -551,7 +687,7 @@
       "published_at": "2027-01-01T06:00:00+09:00",
       "published_date": "2027-01-01",
       "published_time": "06:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "57563f3dffad",
@@ -568,7 +704,7 @@
       "published_at": "2027-01-01T06:00:00+09:00",
       "published_date": "2027-01-01",
       "published_time": "06:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "0a568e8f1d89",
@@ -585,7 +721,7 @@
       "published_at": "2027-01-01T06:00:00+09:00",
       "published_date": "2027-01-01",
       "published_time": "06:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "c330cb1f342d",
@@ -602,7 +738,7 @@
       "published_at": "2027-01-01T06:00:00+09:00",
       "published_date": "2027-01-01",
       "published_time": "06:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "4820dde7f5ef",
@@ -619,7 +755,7 @@
       "published_at": "2027-01-01T06:00:00+09:00",
       "published_date": "2027-01-01",
       "published_time": "06:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "a52dd6e58e95",
@@ -636,7 +772,7 @@
       "published_at": "2027-01-01T06:00:00+09:00",
       "published_date": "2027-01-01",
       "published_time": "06:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "c5d687b23be9",
@@ -653,7 +789,7 @@
       "published_at": "2027-01-01T06:00:00+09:00",
       "published_date": "2027-01-01",
       "published_time": "06:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "39b558e0a620",
@@ -670,7 +806,7 @@
       "published_at": "2027-01-01T06:00:00+09:00",
       "published_date": "2027-01-01",
       "published_time": "06:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "e2c62a775613",
@@ -687,7 +823,7 @@
       "published_at": "2027-01-01T06:00:00+09:00",
       "published_date": "2027-01-01",
       "published_time": "06:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "e1c1518a16ba",
@@ -704,7 +840,7 @@
       "published_at": "2027-01-01T06:00:00+09:00",
       "published_date": "2027-01-01",
       "published_time": "06:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "b6cd02b604ab",
@@ -721,7 +857,7 @@
       "published_at": "2027-01-01T00:00:00+09:00",
       "published_date": "2027-01-01",
       "published_time": "00:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "0db971904105",
@@ -738,7 +874,7 @@
       "published_at": "2027-01-01T00:00:00+09:00",
       "published_date": "2027-01-01",
       "published_time": "00:00",
-      "is_today": true
+      "is_today": false
     },
     {
       "id": "c40320dfec7f",
@@ -979,40 +1115,6 @@
       "is_today": false
     },
     {
-      "id": "a49e40059e9a",
-      "title": "細腕にステンレス腕時計は似合わない？ カシオのこれ、ピッタリ。ゲットしてよかった！",
-      "url": "https://www.gizmodo.jp/article/2612-casio-a1000dn-7jr-review/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/29/8daeba9d-fa1e-4372-afa2-73402d161a94/original.jpg?w=1200",
-      "summary": "カシオPREMIUMシリーズのA1000DN-7JRをレビュー。細腕でも収まるサイズ感、ステンレスの高級感、付属のNATOバンドへの付け替えなど。著者の今年のベストバイでした！",
-      "summary_bullets": [
-        "カシオPREMIUMシリーズのA1000DN-7JRをレビュー。細腕でも収まるサイズ感、ステンレスの高級感、付属のNATOバンドへの付け替えなど。著者の今年のベストバイでした！"
-      ],
-      "published_at": "2026-12-31T17:00:00+09:00",
-      "published_date": "2026-12-31",
-      "published_time": "17:00",
-      "is_today": false
-    },
-    {
-      "id": "31ad911d6c3e",
-      "title": "第二次大戦期の超難解暗号マシン「エニグマ」に現代のAIが挑んでみた",
-      "url": "https://www.gizmodo.jp/article/2612-ai-defeats-enigma/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/gizmodo/dist/images/2025/05/16/shutterstock_2260863011.jpg?w=1200",
-      "summary": "第二次大戦期のドイツの暗号機エニグマを、現代のコンピュータやAIなら容易に解読できるらしい……なぜ？",
-      "summary_bullets": [
-        "第二次大戦期のドイツの暗号機エニグマを、現代のコンピュータやAIなら容易に解読できるらしい……なぜ？"
-      ],
-      "published_at": "2026-12-31T16:00:00+09:00",
-      "published_date": "2026-12-31",
-      "published_time": "16:00",
-      "is_today": false
-    },
-    {
       "id": "a8178c842a5a",
       "title": "交換レンズレビュー：絞り開放で常用したくなるAF単焦点レンズ　Sigma FP2に似合う小型レンズその5——SG-image AF 35mm F2.2",
       "url": "https://dc.watch.impress.co.jp/docs/review/lens_review_2/2168745.html",
@@ -1044,448 +1146,6 @@
       "published_at": "2026-12-31T14:16:53+09:00",
       "published_date": "2026-12-31",
       "published_time": "14:16",
-      "is_today": false
-    },
-    {
-      "id": "44991d9e0a36",
-      "title": "テスラの運転支援AI、慎重すぎて踏切を9分間渡れず。イーロン・マスク氏「修正中」",
-      "url": "https://www.gizmodo.jp/article/tesla-fsd-railroad-crossing-incident/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/29/03cd5a09-faa8-4210-91d5-ab926c0ceaf1/original.jpg?w=1200",
-      "summary": "米テスラの運転支援機能FSDを使用中、遮断機が上がった踏切で車が9分以上発進しなかった。CEOのイーロン・マスク氏は慎重すぎると認め、修正に取り組んでいる。",
-      "summary_bullets": [
-        "米テスラの運転支援機能FSDを使用中、遮断機が上がった踏切で車が9分以上発進しなかった。CEOのイーロン・マスク氏は慎重すぎると認め、修正に取り組んでいる。"
-      ],
-      "published_at": "2026-12-31T14:00:00+09:00",
-      "published_date": "2026-12-31",
-      "published_time": "14:00",
-      "is_today": false
-    },
-    {
-      "id": "8805475c6b96",
-      "title": "[藤岡雅宣の「モバイル技術百景」] スマホへの詐欺電話はなぜ防げない？　番号偽装やSIM悪用の6経路とiPhone／Android別対策を解説",
-      "url": "https://k-tai.watch.impress.co.jp/docs/column/fujioka/2168593.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/593/01.jpg",
-      "summary": "特殊詐欺の被害が後を絶ちません。警察庁によれば、2026年1〜11月の被害額は約3118億円で、1日当たり約9.45億円、前年同期より約12.2％増えています。なかでも警察官をかたる「ニセ警察詐欺」は、1097億円に上り、さらに増加傾向です。ニセ警察詐欺の最初の接触は9割以上が電話で、そのうち約6割がスマホへの着信です。",
-      "summary_bullets": [
-        "特殊詐欺の被害が後を絶ちません。警察庁によれば、2026年1〜11月の被害額は約3118億円で、1日当たり約9.45億円、前年同期より約12.2％増えています。なかでも警察官をかたる「ニセ警察詐欺」は、1097億円に上り、さらに増加傾向です。ニセ警察詐欺の最初の接触は9割以上が電話で、そのうち約6割がスマホへの着信です。"
-      ],
-      "published_at": "2026-12-31T13:44:53+09:00",
-      "published_date": "2026-12-31",
-      "published_time": "13:44",
-      "is_today": false
-    },
-    {
-      "id": "daa0df11edd0",
-      "title": "1曲まるごとMIDIに変換！ピアノの和音まで拾える？｜Mirelo Audio-to-MIDI 2",
-      "url": "https://sleepfreaks-dtm.com/dtm-ai/mirelo-audio-to-midi-2/",
-      "media": "Sleepfreaks",
-      "genre": "music",
-      "genre_name": "音楽・DJ",
-      "thumbnail": "https://sleepfreaks-dtm.com/wordpress/wp-content/uploads/2026/12/mirelo-am-cover-2c0913f13afe0f.jpg?type=original",
-      "summary": "白戸佑輔さん作曲の「TOMORROW」を、歌も楽器も入った1本の2ミックスからMIDIに変換。 原曲と変換後の音を聴き比べ、プレイヤーが実際に弾いたピアノのMIDIと重ねて、どこまで演奏を拾えるのかを確かめます。",
-      "summary_bullets": [
-        "白戸佑輔さん作曲の「TOMORROW」を、歌も楽器も入った1本の2ミックスからMIDIに変換。 原曲と変換後の音を聴き比べ、プレイヤーが実際に弾いたピアノのMIDIと重ねて、どこまで演奏を拾えるのかを確かめます。"
-      ],
-      "published_at": "2026-12-31T13:42:05+09:00",
-      "published_date": "2026-12-31",
-      "published_time": "13:42",
-      "is_today": false
-    },
-    {
-      "id": "98c3810ec643",
-      "title": "普段着みたいなカメラ。トイデジ「Camp Snap」シリーズと暮らして変なものが見えてきた",
-      "url": "https://www.gizmodo.jp/article/best-buy-camp-snap/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/28/2cfa8e9b-3411-4441-81fe-9cfa9b2f7165/original.png?w=1200",
-      "summary": "ギズモード編集部・内藤が選ぶ年間ベストバイはトイデジのCamp Snap。液晶なし・軽量プラスチックボディの気軽さとフィルムカメラのような体験設計が日常の撮影を楽しくする。",
-      "summary_bullets": [
-        "ギズモード編集部・内藤が選ぶ年間ベストバイはトイデジのCamp Snap。液晶なし・軽量プラスチックボディの気軽さとフィルムカメラのような体験設計が日常の撮影を楽しくする。"
-      ],
-      "published_at": "2026-12-31T13:00:00+09:00",
-      "published_date": "2026-12-31",
-      "published_time": "13:00",
-      "is_today": false
-    },
-    {
-      "id": "1e706a8a63e5",
-      "title": "【本日まで】“あったらいいな”を実現してる。王道薄型キーボードの進化形が7,920円",
-      "url": "https://www.gizmodo.jp/article/2612-keychron-b1-max-evolution/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/25/0c7b5f7a-8034-4dce-9680-1358d77ebb79/original.jpg?w=1200",
-      "summary": "薄型キーボードKeychron B1 Max。ダイヤルの追加だけでなく、スタンドやレシーバーのポケットの追加など“あったらいいな”が詰まっています。",
-      "summary_bullets": [
-        "薄型キーボードKeychron B1 Max。ダイヤルの追加だけでなく、スタンドやレシーバーのポケットの追加など“あったらいいな”が詰まっています。"
-      ],
-      "published_at": "2026-12-31T12:30:00+09:00",
-      "published_date": "2026-12-31",
-      "published_time": "12:30",
-      "is_today": false
-    },
-    {
-      "id": "f7d9a92661c3",
-      "title": "アサヒ電子、遠隔操作ロボット「kubi 2.0」が国内生産へ AIエージェント連携に対応、教育や医療での活用も想定",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2167746.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2167/746/00.jpg",
-      "summary": "iPresenceが企画・開発しアサヒ電子が試作段階から参画した卓上型AIテレプレゼンスロボット「kubi 2.0」を国内製造すると発表した。",
-      "summary_bullets": [
-        "iPresenceが企画・開発しアサヒ電子が試作段階から参画した卓上型AIテレプレゼンスロボット「kubi 2.0」を国内製造すると発表した。"
-      ],
-      "published_at": "2026-12-31T12:00:00+09:00",
-      "published_date": "2026-12-31",
-      "published_time": "12:00",
-      "is_today": false
-    },
-    {
-      "id": "90b12ef23af5",
-      "title": "私はこれを買いました！：うっかり触ったのが運の尽き　LUMIX L10（赤城耕一）",
-      "url": "https://dc.watch.impress.co.jp/docs/review/buy/2168237.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2168/237/01.jpg",
-      "summary": "年末恒例のお買い物企画として、写真家・ライターの皆さんに、2026年に購入したアイテムを1つだけ紹介していただきました。（編集部）",
-      "summary_bullets": [
-        "年末恒例のお買い物企画として、写真家・ライターの皆さんに、2026年に購入したアイテムを1つだけ紹介していただきました。（編集部）"
-      ],
-      "published_at": "2026-12-31T12:00:00+09:00",
-      "published_date": "2026-12-31",
-      "published_time": "12:00",
-      "is_today": false
-    },
-    {
-      "id": "3e84270704bc",
-      "title": "「同時充電でPCへの給電が止まる」問題を解決！　2万7500mAh／240Wモバイルバッテリーと“MagSafe重ね付け”“人感ライト付き”まで Belkinのモバイルバッテリー3製品を試す",
-      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/31/news013.html",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://image.itmedia.co.jp/pcuser/articles/2612/31/cover_news013.jpg",
-      "summary": "BelkinのノートPC向け大容量モバイルバッテリー「UltraCharge Pro 27K」を、ミニPC「GPD MicroPC 2」と「ONEXPLAYER X1 Mini」で検証した。同時充電時の電力不足を解消する実力に加え、ユニークな10Kモデル2種も紹介する。",
-      "summary_bullets": [
-        "BelkinのノートPC向け大容量モバイルバッテリー「UltraCharge Pro 27K」を、ミニPC「GPD MicroPC 2」と「ONEXPLAYER X1 Mini」で検証した。同時充電時の電力不足を解消する実力に加え、ユニークな10Kモデル2種も紹介する。"
-      ],
-      "published_at": "2026-12-31T12:00:00+09:00",
-      "published_date": "2026-12-31",
-      "published_time": "12:00",
-      "is_today": false
-    },
-    {
-      "id": "5bc706e77e82",
-      "title": "超レア種、100万匹に1匹？ 米ニューヨークで見つかった「金色の魚」",
-      "url": "https://www.gizmodo.jp/article/2612-golden-bourbot-new-york/",
-      "media": "ギズモード・ジャパン",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://media.loom-app.com/loom/2026/12/16/6cce73e7-94e5-487d-815e-9d31b08cb45e/original.jpg?w=1200",
-      "summary": "2026年10月に米ニューヨーク州のオズウィーゴ港で捕獲された、遺伝子の突然変異による「キサントクロミズム」の金色のバーボットについて解説します。",
-      "summary_bullets": [
-        "2026年10月に米ニューヨーク州のオズウィーゴ港で捕獲された、遺伝子の突然変異による「キサントクロミズム」の金色のバーボットについて解説します。"
-      ],
-      "published_at": "2026-12-31T12:00:00+09:00",
-      "published_date": "2026-12-31",
-      "published_time": "12:00",
-      "is_today": false
-    },
-    {
-      "id": "14329d5de244",
-      "title": "SpiralAI、会話型AIアプリ「HAPPY RAT」を刷新 長期記憶と音声合成を強化、声優陣のキャラクターとの対話がより自然に",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2167439.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2167/439/00.jpg",
-      "summary": "SpiralAIは12月23日、声優・梶裕貴がプロデュースする会話型友だちAIアプリ「HAPPY RAT」のAIモデルを大幅にアップデートし、新バージョンを本格リリースした。長い会話の流れを記憶する機能や音声合成エンジンを強化し、キャラクターとの対話をより自然で感情豊かにした。",
-      "summary_bullets": [
-        "SpiralAIは12月23日、声優・梶裕貴がプロデュースする会話型友だちAIアプリ「HAPPY RAT」のAIモデルを大幅にアップデートし、新バージョンを本格リリースした。長い会話の流れを記憶する機能や音声合成エンジンを強化し、キャラクターとの対話をより自然で感情豊かにした。"
-      ],
-      "published_at": "2026-12-31T11:00:00+09:00",
-      "published_date": "2026-12-31",
-      "published_time": "11:00",
-      "is_today": false
-    },
-    {
-      "id": "16de265356b1",
-      "title": "お正月に撮れる春色の「アイスチューリップ」 伊豆・城ヶ崎海岸の海を望む花壇で見頃間近に",
-      "url": "https://dc.watch.impress.co.jp/docs/news/event/2168798.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2168/798/01.jpg",
-      "summary": "静岡県伊東市のニューヨークランプミュージアム＆フラワーガーデンで、冬に咲く「アイスチューリップ」が開花した。本格的な見頃は、2027年の正月三が日ごろから、遅くとも1月第2週になる見込み。",
-      "summary_bullets": [
-        "静岡県伊東市のニューヨークランプミュージアム＆フラワーガーデンで、冬に咲く「アイスチューリップ」が開花した。本格的な見頃は、2027年の正月三が日ごろから、遅くとも1月第2週になる見込み。"
-      ],
-      "published_at": "2026-12-31T10:58:53+09:00",
-      "published_date": "2026-12-31",
-      "published_time": "10:58",
-      "is_today": false
-    },
-    {
-      "id": "3e1fcce46b3f",
-      "title": "ファイン、54歳のAI美容インフルエンサーを開発 ハトムギ商品のアンバサダーに",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2167391.html",
-      "media": "AI Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://ai.watch.impress.co.jp/img/aiw/list/2167/391/00.jpg",
-      "summary": "ファインは12月23日、同社初となるAI美容インフルエンサー「鳩麦透子（はとむぎ とうこ）」を、「金のハトムギエキスシリーズ」のアンバサダーに起用した。54歳の元美容部員という人物設定に加え、家族構成や趣味、性格、口癖まで細かく設定されたキャラクターで、AIを活用した新たなマーケティング施策として展開する。",
-      "summary_bullets": [
-        "ファインは12月23日、同社初となるAI美容インフルエンサー「鳩麦透子（はとむぎ とうこ）」を、「金のハトムギエキスシリーズ」のアンバサダーに起用した。54歳の元美容部員という人物設定に加え、家族構成や趣味、性格、口癖まで細かく設定されたキャラクターで、AIを活用した新たなマーケティング施策として展開する。"
-      ],
-      "published_at": "2026-12-31T10:00:00+09:00",
-      "published_date": "2026-12-31",
-      "published_time": "10:00",
-      "is_today": false
-    },
-    {
-      "id": "8e16ce958bf3",
-      "title": "Galaxy Z Fold8が2連覇、価格据え置きのarrows Alpha2が快挙　「スマホ・オブ・ザ・イヤー2026」全配点と講評",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/31/news011.html",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/31/cover_news011.jpg",
-      "summary": "2026年のベストスマホを決定する本企画は、ハイエンド部門とコスパ部門の2部門で審査員らが投票を行った。2026年1月1日から2026年12月14日までに発売したスマートフォンからノミネートした主要機種の中から、2026年のベストスマホを決定する。この記事では審査員の配点と好評を紹介する。",
-      "summary_bullets": [
-        "2026年のベストスマホを決定する本企画は、ハイエンド部門とコスパ部門の2部門で審査員らが投票を行った。2026年1月1日から2026年12月14日までに発売したスマートフォンからノミネートした主要機種の中から、2026年のベストスマホを決定する。この記事では審査員の配点と好評を紹介する。"
-      ],
-      "published_at": "2026-12-31T10:00:00+09:00",
-      "published_date": "2026-12-31",
-      "published_time": "10:00",
-      "is_today": false
-    },
-    {
-      "id": "e2039441a756",
-      "title": "オーディオテクニカのワイヤレスイヤフォンが9％オフで3万8000円に　最大45時間再生＆ノイキャン対応",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/31/news009.html",
-      "media": "ITmedia Mobile",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://image.itmedia.co.jp/mobile/articles/2612/31/l_asa_amazon_01.jpg",
-      "summary": "オーディオテクニカのワイヤレスイヤフォン「ATH-TWX9MK3」がAmazonで販売されている。没入型ノイズキャンセリングを備え、最大45時間再生に対応する。技適マーク認証済み商品で、現在は9％オフの3万8000円で提供中だ。",
-      "summary_bullets": [
-        "オーディオテクニカのワイヤレスイヤフォン「ATH-TWX9MK3」がAmazonで販売されている。没入型ノイズキャンセリングを備え、最大45時間再生に対応する。技適マーク認証済み商品で、現在は9％オフの3万8000円で提供中だ。"
-      ],
-      "published_at": "2026-12-31T10:00:00+09:00",
-      "published_date": "2026-12-31",
-      "published_time": "10:00",
-      "is_today": false
-    },
-    {
-      "id": "acfba1095585",
-      "title": "現行初期型オーナーの目にはどう映った？ 「フェアレディZ」マイナーチェンジモデルの出来栄えやいかに",
-      "url": "https://car.watch.impress.co.jp/docs/news/impression/2167688.html",
-      "media": "Car Watch",
-      "genre": "car",
-      "genre_name": "自動車・モビリティ",
-      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2167/688/022.jpg",
-      "summary": "「フェアレディZ」は27モデルイヤーで色々と改良を行なった。ニスモ仕様には6速MTモデルが登場。ATクーラーなどの必要がなくなったこと、そしてGT-Rと同様の2ピースローターを採用するなどし、結果的にフロントまわりを30kgも軽量化。それに合わせた足まわりやパワステ特性の変更、そしてエンジンコンピュータのリセッティングなどを行ない、タイムだけじゃなくクルマとの対話性を高めた仕上がりを展開している。",
-      "summary_bullets": [
-        "「フェアレディZ」は27モデルイヤーで色々と改良を行なった。ニスモ仕様には6速MTモデルが登場。ATクーラーなどの必要がなくなったこと、そしてGT-Rと同様の2ピースローターを採用するなどし、結果的にフロントまわりを30kgも軽量化。それに合わせた足まわりやパワステ特性の変更、そしてエンジンコンピュータのリセッティングなどを行ない、タイムだけじゃなくク..."
-      ],
-      "published_at": "2026-12-31T09:00:00+09:00",
-      "published_date": "2026-12-31",
-      "published_time": "09:00",
-      "is_today": false
-    },
-    {
-      "id": "05cf5f9e8faa",
-      "title": "Nothing、1月2日から福袋3種類を発売　初売りで「Phone (2a)」が3万3500円に",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2168660.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/660/01.jpg",
-      "summary": "Nothing Technology Japanは28日、Nothing公式サイトで「Nothing福袋＋初売りセール」を開催すると発表した。期間は2027年1月2日10時～6日。",
-      "summary_bullets": [
-        "Nothing Technology Japanは28日、Nothing公式サイトで「Nothing福袋＋初売りセール」を開催すると発表した。期間は2027年1月2日10時～6日。"
-      ],
-      "published_at": "2026-12-31T08:00:00+09:00",
-      "published_date": "2026-12-31",
-      "published_time": "08:00",
-      "is_today": false
-    },
-    {
-      "id": "5089f7e866ee",
-      "title": "ホンダ「シビックTYPE R」カスタマイズ最前線をHonda All Type R World Meetingでチェックしてみた",
-      "url": "https://car.watch.impress.co.jp/docs/news/2150902.html",
-      "media": "Car Watch",
-      "genre": "car",
-      "genre_name": "自動車・モビリティ",
-      "thumbnail": "https://car.watch.impress.co.jp/img/car/list/2150/902/097.jpg",
-      "summary": "本田技研工業のスポーツモデル「TYPE R」シリーズの、オーナーやファンが集うイベント「Honda All Type R World Meeting 2026」では、数多くのパーツメーカーやチューニングショップが出展していたので、最新のシビックTYPE Rのカスタマイズ情報をチェックしてみた。ぜひ今後のカスタマイズの参考にしていただきたい。",
-      "summary_bullets": [
-        "本田技研工業のスポーツモデル「TYPE R」シリーズの、オーナーやファンが集うイベント「Honda All Type R World Meeting 2026」では、数多くのパーツメーカーやチューニングショップが出展していたので、最新のシビックTYPE Rのカスタマイズ情報をチェックしてみた。ぜひ今後のカスタマイズの参考にしていただきたい。"
-      ],
-      "published_at": "2026-12-31T08:00:00+09:00",
-      "published_date": "2026-12-31",
-      "published_time": "08:00",
-      "is_today": false
-    },
-    {
-      "id": "4d16285d3443",
-      "title": "週刊アンケート：【結果発表】新製品、いつ買う？",
-      "url": "https://dc.watch.impress.co.jp/docs/enquete/2168583.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2168/583/261228.png",
-      "summary": "週刊アンケート：【結果発表】新製品、いつ買う？",
-      "summary_bullets": [
-        "（本文リンク先をご覧ください）"
-      ],
-      "published_at": "2026-12-31T08:00:00+09:00",
-      "published_date": "2026-12-31",
-      "published_time": "08:00",
-      "is_today": false
-    },
-    {
-      "id": "ea5a27c4ee18",
-      "title": "生成AIの「モデル」「ハーネス」「アプリ」どう違う？　知れば納得、AIシステムの仕組み",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/31/news004.html",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://image.itmedia.co.jp/business/articles/2612/31/cover_news004.jpg",
-      "summary": "一口に「生成AI」と言っても、その内側には「モデル」「ハーネス」「アプリ」という3つのレイヤーに分かれています。それぞれどのような役割なのでしょうか。",
-      "summary_bullets": [
-        "一口に「生成AI」と言っても、その内側には「モデル」「ハーネス」「アプリ」という3つのレイヤーに分かれています。それぞれどのような役割なのでしょうか。"
-      ],
-      "published_at": "2026-12-31T08:00:00+09:00",
-      "published_date": "2026-12-31",
-      "published_time": "08:00",
-      "is_today": false
-    },
-    {
-      "id": "8a04f9ef2628",
-      "title": "岡嶋和幸の「あとで買う」 2,071点目：RICOH GRシリーズ誕生30周年記念写真集 - デジカメ Watch",
-      "url": "https://dc.watch.impress.co.jp/docs/column/okajima/2168744.html",
-      "media": "デジカメ Watch",
-      "genre": "camera",
-      "genre_name": "カメラ・写真",
-      "thumbnail": "https://dc.watch.impress.co.jp/img/dcw/list/2168/744/01.jpg",
-      "summary": "ネットショップのカートの中にある「あとで買う」には、様子見をしているなど気になるアイテムがたくさん入っています。この連載では、フォトライフに関連する製品を中心にその中身をお届けします。どのような物に興味を持ち、どのような視点で選んでいるのかなど、日々の物欲をお楽しみください。",
-      "summary_bullets": [
-        "ネットショップのカートの中にある「あとで買う」には、様子見をしているなど気になるアイテムがたくさん入っています。この連載では、フォトライフに関連する製品を中心にその中身をお届けします。どのような物に興味を持ち、どのような視点で選んでいるのかなど、日々の物欲をお楽しみください。"
-      ],
-      "published_at": "2026-12-31T07:00:00+09:00",
-      "published_date": "2026-12-31",
-      "published_time": "07:00",
-      "is_today": false
-    },
-    {
-      "id": "9f64a1ad8f62",
-      "title": "スズキ「e SKY」を買ったMT派の筆者、初EVに約1カ月乗って分かった電費と走り",
-      "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2168688.html",
-      "media": "PC Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2168/688/PH01a.jpg",
-      "summary": "スズキ初の軽乗用EV「e SKY」を約322万円で購入し、11月23日に納車されました。 筆者がここ10年ぐらいで所有してきたクルマはすべてスズキ車で、いずれもマニュアルトランスミッション(MT)車です。アルトワークスからスイフトスポーツへと乗り換え、その後、安全装備がより充実したスイフトスポーツに買い替えました。",
-      "summary_bullets": [
-        "スズキ初の軽乗用EV「e SKY」を約322万円で購入し、11月23日に納車されました。 筆者がここ10年ぐらいで所有してきたクルマはすべてスズキ車で、いずれもマニュアルトランスミッション(MT)車です。アルトワークスからスイフトスポーツへと乗り換え、その後、安全装備がより充実したスイフトスポーツに買い替えました。"
-      ],
-      "published_at": "2026-12-31T06:31:00+09:00",
-      "published_date": "2026-12-31",
-      "published_time": "06:31",
-      "is_today": false
-    },
-    {
-      "id": "3a62790bbeed",
-      "title": "【大河原克行の「パソコン業界、東奔西走」】顧客満足度6割台に下がる恐れも。デル宮崎拠点がAI本格導入に慎重な理由",
-      "url": "https://pc.watch.impress.co.jp/docs/column/gyokai/2168642.html",
-      "media": "PC Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2168/642/1.jpg",
-      "summary": "【大河原克行の「パソコン業界、東奔西走」】顧客満足度6割台に下がる恐れも。デル宮崎拠点がAI本格導入に慎重な理由",
-      "summary_bullets": [
-        "（本文リンク先をご覧ください）"
-      ],
-      "published_at": "2026-12-31T06:07:00+09:00",
-      "published_date": "2026-12-31",
-      "published_time": "06:07",
-      "is_today": false
-    },
-    {
-      "id": "c8d8d6832959",
-      "title": "【AIこんな感じで使ってます】駅に着くたびAIが反応する。MuseとHermes Agentを常駐させた毎日",
-      "url": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2168677.html",
-      "media": "PC Watch",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://pc.watch.impress.co.jp/img/pcw/list/2168/677/kaimono.png",
-      "summary": "筆者のAI活用の全体像は「常駐」だ。質問したときだけ答える使い方ではなく、朝のメール要約、外出中の移動への反応、買い物の相談、締切の進捗管理まで、日常のあちこちにエージェントが入り込んでいる。コーディングもAI分担が前提。原稿は自分で書きつつAIによる校正アシストをお願いしている。",
-      "summary_bullets": [
-        "筆者のAI活用の全体像は「常駐」だ。質問したときだけ答える使い方ではなく、朝のメール要約、外出中の移動への反応、買い物の相談、締切の進捗管理まで、日常のあちこちにエージェントが入り込んでいる。コーディングもAI分担が前提。原稿は自分で書きつつAIによる校正アシストをお願いしている。"
-      ],
-      "published_at": "2026-12-31T06:03:00+09:00",
-      "published_date": "2026-12-31",
-      "published_time": "06:03",
-      "is_today": false
-    },
-    {
-      "id": "e006d0012526",
-      "title": "[本日の一品]健康アイテムがもう欠かせない2026年のワタシ",
-      "url": "https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2165455.html",
-      "media": "ケータイ Watch",
-      "genre": "mobile",
-      "genre_name": "モバイル・通信",
-      "thumbnail": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/455/001.jpg",
-      "summary": "人間の身体も半世紀近く使い続けるとあちこちに不具合が出てくるものなんですね。その意味では、2026年に本日の一品で紹介したアイテムのなかでも、健康に関わるものが地味に役立っているように思います。",
-      "summary_bullets": [
-        "人間の身体も半世紀近く使い続けるとあちこちに不具合が出てくるものなんですね。その意味では、2026年に本日の一品で紹介したアイテムのなかでも、健康に関わるものが地味に役立っているように思います。"
-      ],
-      "published_at": "2026-12-31T06:00:00+09:00",
-      "published_date": "2026-12-31",
-      "published_time": "06:00",
-      "is_today": false
-    },
-    {
-      "id": "955e789e3251",
-      "title": "散財を控えた2026年　それでも自腹で買ってよかった4製品 「Galaxy Z Fold8」「XREAL AURA」に“Claude自作アプリ”も",
-      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/31/news012.html",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://image.itmedia.co.jp/pcuser/articles/2612/31/cover_news012.jpg",
-      "summary": "2026年は、買い物のたびに「本当に使うか？」と悩むことの多い1年だった。そんな中で筆者が自腹で購入し、実際に使い続けている4製品と、AIアシスタント「Claude」で作ったアプリを振り返る。",
-      "summary_bullets": [
-        "2026年は、買い物のたびに「本当に使うか？」と悩むことの多い1年だった。そんな中で筆者が自腹で購入し、実際に使い続けている4製品と、AIアシスタント「Claude」で作ったアプリを振り返る。"
-      ],
-      "published_at": "2026-12-31T06:00:00+09:00",
-      "published_date": "2026-12-31",
-      "published_time": "06:00",
-      "is_today": false
-    },
-    {
-      "id": "4881f1468b40",
-      "title": "【若者を知る】なぜ「setlog」はこんなにヒットした？　「インスタ」「BeReal」との違い、変わるSNSの立ち位置",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/31/news005.html",
-      "media": "ITmedia Top",
-      "genre": "tech",
-      "genre_name": "テクノロジー・AI",
-      "thumbnail": "https://image.itmedia.co.jp/business/articles/2612/31/cover_news005.jpg",
-      "summary": "記録アプリ「setlog」（セットログ）がヒットしたのはなぜか。",
-      "summary_bullets": [
-        "記録アプリ「setlog」（セットログ）がヒットしたのはなぜか。"
-      ],
-      "published_at": "2026-12-31T06:00:00+09:00",
-      "published_date": "2026-12-31",
-      "published_time": "06:00",
       "is_today": false
     }
   ]
